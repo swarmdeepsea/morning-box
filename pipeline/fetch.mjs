@@ -49,9 +49,14 @@ export function makeExcerpt(html, title, sourceName = '') {
   // Some feeds repeat their own name, the headline or a team byline before the summary starts.
   for (let before; before !== s;) {
     before = s;
-    for (const p of [sourceName, title]) if (p && s.toLowerCase().startsWith(p.toLowerCase())) s = s.slice(p.length).trim();
+    for (const p of [sourceName, title]) {
+      if (!p || !s.toLowerCase().startsWith(p.toLowerCase())) continue;
+      const rest = s.slice(p.length).trim();
+      if (!/^\p{Ll}/u.test(rest)) s = rest; // lower case next: the summary's own first sentence starts this way
+    }
     s = s.replace(/^BY THE [A-Z ]+ TEAM\s+/, '');
   }
+  if (/^(?:Author Bio|About the author|This video was)\b/i.test(s)) return ''; // credits, not a summary
   return shorten(s);
 }
 

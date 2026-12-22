@@ -52,6 +52,8 @@ test('summaries are plain text, 200 characters at most, without feed boilerplate
   const title = 'Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare';
   assert.equal(makeExcerpt(`Happy Eco News ${title} Denmark ending mink fur farming shows how`, title, 'Happy Eco News'), 'Denmark ending mink fur farming shows how');
   assert.equal(makeExcerpt('<p>Short.</p><p>The post <a href="#">X</a> appeared first on <a href="#">Y</a>.</p>', 'T'), 'Short.');
+  assert.equal(makeExcerpt('Author Bio: A journalist and writer based in Bandhavgarh', 'T'), '');
+  assert.equal(makeExcerpt('Climate funding gets a boost as the fund backs it', 'Climate funding gets a boost'), 'Climate funding gets a boost as the fund backs it');
   assert.ok(makeExcerpt('word '.repeat(200), 'T').length <= 200);
 });
 
@@ -72,6 +74,10 @@ test('place: only what the text says, otherwise null', () => {
   assert.equal(place('Lebanon and Sierra Leone show how free care cuts maternal mortality'), null);
   assert.equal(place('A new park opens in Georgia'), null);
   assert.equal(place('Lutador abre mão de título e viagem à Espanha para homenagear seu mestre'), null);
+  // The excerpt's place is dropped when the headline points elsewhere
+  assert.equal(place('Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation', 'The family from the United Kingdom'), null);
+  assert.equal(place('Climate Adaptation Funding for East Africa Gets a $35 Million Boost', 'drought-resilient farming in Rwanda'), null);
+  assert.equal(place('Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo', 'o Brasil voltou ao topo'), 'Hawaii');
   // Longer names win over the shorter names inside them
   assert.equal(detectPlace('Trail opens in New Mexico', '').country, 'United States');
   assert.equal(detectPlace('Maternal and Child Healthcare in Niger State', '').country, 'Nigeria');

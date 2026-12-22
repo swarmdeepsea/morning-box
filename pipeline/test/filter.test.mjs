@@ -86,13 +86,13 @@ headlines('good-outcome: problem headlines fail everywhere', goodOutcome, {
   fail: ['Cashew boom puts sacred forests under pressure', 'A tiger’s capture exposes fault lines in wildlife conservation and communication', 'Mínimo histórico: en el Arrecife Mesoamericano la cobertura de coral se redujo al 9 %', 'Declínio da pesca ornamental expõe disputa pelos igarapés do rio Negro'],
 });
 headlines('good-outcome: mixed sources must show something going right', goodOutcome, {
-  pass: ['New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains', 'Indígenas e fazendeiros se unem para proteger corredor ecológico em MS'],
+  pass: ['New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains', 'Nova plataforma aproxima ciência e conservação de quase 190 mil espécies brasileiras', 'Indígenas e fazendeiros se unem para proteger corredor ecológico em MS'],
   fail: ['A human resource specialist in China admits men are prioritized in hiring decisions', 'Casi la mitad de los acuerdos mundiales sobre minerales críticos son secretos', 'Gatinha viajante dorme em rede no painel do caminhão e viraliza; vídeo'],
 }, { mixed: true });
 
 headlines('concrete: advice, questions, opinion and service items fail', concrete, {
   pass: ['17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier', 'After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall', 'Menino que passou 6 anos à espera de adoção é adotado e terá família neste Natal; vídeo'].map(String),
-  fail: ['Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change', 'Why Do Fresh Winter Peas Taste Sweeter? The Science Behind Every Little Pod', 'Fermented foods vs. probiotics: what your gut gets from each', 'Caribbean fish conservation must look beyond reefs (commentary)',
+  fail: ['Nature Has Been Talking All Along. We’re Finally Learning to Listen.', 'Vovó Xuxa emociona gerações no Maracanã com megashow e pede “por um mundo melhor”', 'Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change', 'Why Do Fresh Winter Peas Taste Sweeter? The Science Behind Every Little Pod', 'Fermented foods vs. probiotics: what your gut gets from each', 'Caribbean fish conservation must look beyond reefs (commentary)',
     'Can lab-grown coral save threatened reefs?', 'Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília', 'Watershed moment', 'Improved weather monitoring could help mitigate cloudburst damage', '‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine'],
 });
 test('concrete: a who or where can come from the summary', () => {

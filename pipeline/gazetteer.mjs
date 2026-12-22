@@ -205,6 +205,7 @@ Abuja|NG|9.06|7.49
 Bauchi|NG|10.31|9.84
 Niger State|NG|9.93|5.6
 Kano|NG|12|8.52
+Nasarawa|NG|8.5|8.2
 Accra|GH|5.6|-0.19
 Kigali|RW|-1.94|30.06
 Kampala|UG|0.35|32.58
@@ -376,7 +377,7 @@ California,Califórnia|US|37|-120
 Colorado|US|39|-105.5
 Connecticut|US|41.6|-72.7
 Florida,Flórida|US|28.6|-82.4
-Hawaii,Hawai‘i,Hawaiʻi|US|20.3|-156.4
+Hawaii,Hawai‘i,Hawaiʻi,Havaí|US|20.3|-156.4
 Idaho|US|44.4|-114.6
 Illinois|US|40|-89.2
 Indiana|US|39.9|-86.3
@@ -478,12 +479,27 @@ function findAll(text) {
   return hits.sort((a, b) => a.at - b.at);
 }
 
+// Nationalities never set a place, but one in the headline that disagrees with the excerpt's place cancels it.
+const PEOPLE = {
+  Australia: 'Australian', India: 'Indian', 'United Kingdom': 'British|English|Scottish|Welsh', 'United States': 'American', Canada: 'Canadian', Brazil: 'Brazilian|Brasileir[oa]s?', Mexico: 'Mexican', Argentina: 'Argentine|Argentinian',
+  Peru: 'Peruvian', Colombia: 'Colombian', Chile: 'Chilean', Kenya: 'Kenyan', Nigeria: 'Nigerian', Ghana: 'Ghanaian', 'South Africa': 'South African', Uganda: 'Ugandan', Ethiopia: 'Ethiopian', Tanzania: 'Tanzanian|Maasai', Indonesia: 'Indonesian',
+  Japan: 'Japanese', China: 'Chinese', Vietnam: 'Vietnamese', Thailand: 'Thai', Philippines: 'Filipino|Filipina', Nepal: 'Nepali|Nepalese', 'Sri Lanka': 'Sri Lankan', Germany: 'German', France: 'French', Spain: 'Spanish', Italy: 'Italian', Portugal: 'Portuguese',
+  Sweden: 'Swedish', Norway: 'Norwegian', Denmark: 'Danish', Netherlands: 'Dutch', Switzerland: 'Swiss', Ireland: 'Irish', 'New Zealand': 'Kiwi', Palestine: 'Palestinian', Israel: 'Israeli', Ukraine: 'Ukrainian',
+};
+const peopleRe = Object.entries(PEOPLE).map(([country, re]) => [country, new RegExp(`(?<!\\p{L})(?:${re})(?!\\p{L})`, 'u')]);
+// The headline is about a whole region, or the excerpt is about somewhere the person no longer is.
+const WIDE = /\b(?:East|West|North|Southern|Central) Africa\b|\bAfrica\b|\bEurope\b|\bAsia\b|\bCaribbean\b|\b(?:Latin|South|Central) America\b|\bWorldwide\b|América Latina|Latinoamérica/u;
+const ELSEWHERE = /\babroad\b|no exterior|en el extranjero/iu;
+const excerptUnsure = (title, excerpt, country) => WIDE.test(title) || ELSEWHERE.test(excerpt)
+  || peopleRe.some(([c, re]) => c !== country && re.test(title));
+
 // Title first, then excerpt. Two different countries in the same text means we do not know: null.
 export function detectPlace(title, excerpt) {
   for (const text of [title, excerpt]) {
     const hits = findAll(text || '');
     if (!hits.length) continue;
     if (new Set(hits.map((h) => h.country)).size > 1) return null;
+    if (text !== title && excerptUnsure(title, excerpt, hits[0].country)) return null;
     const local = [...new Map(hits.filter((h) => !h.isCountry).map((h) => [h.place, h])).values()];
     const { place, country, lat, lon, region } = local.length === 1 ? local[0] : { ...hits[0], ...countryOf(hits[0].country) };
     return { place, country, lat, lon, region };
