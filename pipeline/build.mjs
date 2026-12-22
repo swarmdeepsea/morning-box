@@ -1,8 +1,11 @@
-// Runs the whole pipeline: fetch, filter, merge, balance, write. `npm run refresh`
+// Runs the whole pipeline: fetch, filter, merge, translate, group, balance, write. `npm run refresh`
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { fetchAll, loadSources, shorten } from './fetch.mjs';
+import { fetchAll, loadSources } from './fetch.mjs';
 import { RULES, checkLink, runRules, sourceLink } from './filter.mjs';
+import { groupStories } from './group.mjs';
+import { updateToday } from './today.mjs';
+import { loadFixes, sentences, translateStories } from './translate.mjs';
 
 const DAY = 864e5;
 export const KEEP_DAYS = 60;
@@ -11,20 +14,37 @@ const LEAD_PER_SOURCE = 2;
 const LEAD_REGIONS = 4;
 const STORIES = new URL('../data/stories.json', import.meta.url);
 const REJECTED = new URL('../data/rejected.json', import.meta.url);
+const TRANSLATIONS = new URL('../data/translations.json', import.meta.url);
+const TODAY = new URL('../data/today.json', import.meta.url);
+
+const CAPTION = 115;
+// Joins whole sentences while they fit, and splits a sentence that is too long at a comma or a space.
+function chunks(text) {
+  const out = [];
+  for (let s of sentences(text)) {
+    const last = out.at(-1);
+    if (last && !last.endsWith('…') && last.length + s.length < CAPTION) { out[out.length - 1] = `${last} ${s}`; continue; }
+    while (s.length > CAPTION) {
+      const cut = s.slice(0, CAPTION);
+      const comma = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf('; '), cut.lastIndexOf(' – '), cut.lastIndexOf(' — '));
+      const at = comma > 45 ? comma + 1 : cut.lastIndexOf(' ');
+      out.push(s.slice(0, at).trim());
+      s = s.slice(at).trim();
+    }
+    if (s) out.push(s);
+  }
+  return out;
+}
 
 /**
- * OPTIONAL HOOK. Returns the three silent captions the TV shows for a story.
- * Today it only reuses the title, the excerpt and the source/place. To write better captions
- * later, replace the body; keep the promise that nothing is added that the source did not say.
+ * HOOK. Returns the 2 or 3 silent captions the TV shows for a story: the headline, then the summary.
+ * Only the publisher's own title and summary (or their translation) are used. Nothing is added.
  */
 export function captionsFor(story) {
-  const where = story.place ? (story.place === story.country ? story.place : `${story.place}, ${story.country}`) : null;
-  const firstSentence = story.excerpt.match(/^.{30,}?[.!?…](?=\s|$)/u)?.[0] ?? story.excerpt;
-  return [
-    shorten(story.title, 110),
-    firstSentence ? shorten(firstSentence, 140) : `Reported by ${story.source}`,
-    where ? `${where}. Source: ${story.source}` : `Source: ${story.source}`,
-  ];
+  const { title, excerpt } = story.translation ?? story;
+  const text = excerpt.replace(/^[\p{Lu}\s,.]{3,40}(?:, \p{L}+)? — /u, ''); // "JAKARTA — "
+  const rest = chunks(text).filter((c) => c.length >= 25 && c.toLowerCase() !== title.toLowerCase()).slice(0, 2);
+  return [title, ...(rest.length ? rest : [`Reported by ${story.source}`])];
 }
 
 const newestFirst = (a, b) => b.published.localeCompare(a.published) || a.id.localeCompare(b.id);
@@ -74,7 +94,7 @@ const rejection = (story, failed, now) => ({
 });
 
 // Pure apart from fetchImpl, so tests can run it end to end.
-export async function refresh({ sources, stories: existing = [], rejected: oldRejected = [], fetchImpl = fetch, now = new Date(), pauseMs = 400 }) {
+export async function refresh({ sources, stories: existing = [], rejected: oldRejected = [], translations = {}, fixes = {}, engine, today = null, fetchImpl = fetch, now = new Date(), pauseMs = 400, log }) {
   const results = await fetchAll(sources, fetchImpl);
   const mixed = new Map(sources.map((s) => [s.name, s.mixed]));
   const kept = mergeStories(existing, [], now);
@@ -96,18 +116,20 @@ export async function refresh({ sources, stories: existing = [], rejected: oldRe
     const check = { rule: 'source-link', label, ...sourceLink(s, { link: links.get(s.id) }) };
     if (!check.pass) { rejected.push(rejection(s, [check], now)); return []; }
     const checked = { ...s, addedAt: now.toISOString(), checks: s.checks.map((c) => (c.rule === 'source-link' ? check : c)) };
-    return [{ ...checked, captions: captionsFor(checked) }];
+    return [checked];
   });
 
-  const stories = balance(mergeStories(kept, passed, now));
-  const live = new Set(stories.map((s) => s.id));
+  const translated = await translateStories(mergeStories(kept, passed, now), { cache: translations, fixes, engine, log });
+  const { stories: shown, grouped } = groupStories(translated.stories);
+  const stories = balance(shown.map((s) => ({ ...s, captions: captionsFor(s) })));
+  const live = new Set([...stories, ...grouped].map((s) => s.id));
   const old = new Map(oldRejected.map((r) => [r.id, r]));
   const sameReasons = (a, b) => JSON.stringify(a?.reasons) === JSON.stringify(b.reasons);
   const byId = new Map(rejected.map((r) => [r.id, sameReasons(old.get(r.id), r) ? old.get(r.id) : r]));
   for (const r of oldRejected) if (!byId.has(r.id) && !live.has(r.id) && now - Date.parse(r.rejectedAt) <= KEEP_DAYS * DAY) byId.set(r.id, r);
   const allRejected = [...byId.values()].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? '') || a.id.localeCompare(b.id));
   const feeds = results.map(({ status }) => ({ ...status, inBox: stories.filter((s) => s.source === status.name).length }));
-  return { stories, rejected: allRejected, feeds, added: passed.length };
+  return { stories, grouped, rejected: allRejected, feeds, added: passed.length, translations: translated.cache, today: updateToday(today, stories, now) };
 }
 
 const readJson = async (url, fallback) => {
@@ -123,17 +145,21 @@ async function main() {
   const sources = await loadSources();
   const before = await readJson(STORIES, { stories: [], feeds: [] });
   const beforeRejected = await readJson(REJECTED, { rejected: [] });
-  const out = await refresh({ sources, stories: before.stories, rejected: beforeRejected.rejected });
+  const translations = await readJson(TRANSLATIONS, {});
+  const today = await readJson(TODAY, null);
+  const out = await refresh({ sources, stories: [...before.stories, ...(before.grouped ?? [])], rejected: beforeRejected.rejected, translations, fixes: await loadFixes(), today, log: console.log });
   for (const f of out.feeds) console.log(`${f.ok ? 'ok  ' : 'FAIL'} ${f.name}: ${f.ok ? `${f.items} items, ${f.inBox} in the box` : f.error}`);
   if (!out.feeds.some((f) => f.ok)) throw new Error('Every feed failed. Nothing written.');
 
-  const gist = (stories, rejected, feeds) => JSON.stringify([stories, rejected, feeds.map((f) => [f.name, f.ok])]);
-  const changed = gist(out.stories, out.rejected, out.feeds) !== gist(before.stories, beforeRejected.rejected, before.feeds);
+  const gist = (stories, grouped, rejected, feeds, day) => JSON.stringify([stories, grouped, rejected, feeds.map((f) => [f.name, f.ok]), day]);
+  const changed = gist(out.stories, out.grouped, out.rejected, out.feeds, out.today) !== gist(before.stories, before.grouped ?? [], beforeRejected.rejected, before.feeds, today);
   const count = (key) => Object.entries(Object.groupBy ? Object.groupBy(out.stories, (s) => s[key]) : {}).map(([k, v]) => `${k} ${v.length}`).join(', ');
-  console.log(`\n${out.stories.length} stories (${out.added} new), ${out.rejected.length} rejected\nRegions: ${count('region')}`);
+  console.log(`\n${out.stories.length} stories, ${out.grouped.length} more grouped with them (${out.added} new), ${out.rejected.length} rejected\nRegions: ${count('region')}`);
   if (!changed) return console.log('Nothing changed, files left as they were.');
   const generatedAt = new Date().toISOString();
-  await writeJson(STORIES, { generatedAt, feeds: out.feeds, stories: out.stories });
+  await writeJson(STORIES, { generatedAt, feeds: out.feeds, stories: out.stories, grouped: out.grouped });
+  await writeJson(TRANSLATIONS, out.translations);
+  await writeJson(TODAY, out.today);
   await writeJson(REJECTED, { generatedAt, rejected: out.rejected });
 }
 

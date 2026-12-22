@@ -508,3 +508,9 @@ export function detectPlace(title, excerpt) {
 }
 const byName = new Map([...countries.values()].map((c) => [c.name, c]));
 const countryOf = (name) => { const c = byName.get(name); return { place: c.name, lat: c.lat, lon: c.lon }; };
+
+// "Australian ranch..." does not give a place, but one single nationality in the headline does give a region.
+export function regionOfPeople(title) {
+  const found = new Set(peopleRe.filter(([, re]) => re.test(title)).map(([c]) => c));
+  return found.size === 1 ? byName.get([...found][0])?.region ?? null : null;
+}

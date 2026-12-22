@@ -198,5 +198,75 @@
     "mixed": true,
     "trust": "Non-profit network of local writers and translators across the world.",
     "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "University of Cambridge",
+    "url": "https://www.cam.ac.uk/news/feed",
+    "homepage": "https://www.cam.ac.uk",
+    "region": "Europe",
+    "language": "en",
+    "mixed": true,
+    "trust": "Research news from the university itself; each item names the researchers and the published paper.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "UK Research and Innovation",
+    "url": "https://www.ukri.org/news/feed/",
+    "homepage": "https://www.ukri.org",
+    "region": "Europe",
+    "language": "en",
+    "mixed": true,
+    "trust": "News from the UK public research funder about projects it pays for.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "WHO Africa",
+    "url": "https://www.afro.who.int/rss/featured-news.xml",
+    "homepage": "https://www.afro.who.int",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "Country health news from the World Health Organization regional office in Brazzaville.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Farmers Review Africa",
+    "url": "https://farmersreviewafrica.com/feed/",
+    "homepage": "https://farmersreviewafrica.com",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "Pan-African farming magazine with country-specific reporting.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "African Conservation Foundation",
+    "url": "https://africanconservation.org/feed/",
+    "homepage": "https://africanconservation.org",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "Conservation non-profit reporting on named projects and communities.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Space in Africa",
+    "url": "https://spaceinafrica.com/feed/",
+    "homepage": "https://spaceinafrica.com",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "Lagos-based trade newsroom covering African space and satellite programmes.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "SANBI",
+    "url": "https://www.sanbi.org/feed/",
+    "homepage": "https://www.sanbi.org",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "South African National Biodiversity Institute, the public body for the country's plants and wildlife.",
+    "robotsChecked": "2026-12-22"
   }
 ]

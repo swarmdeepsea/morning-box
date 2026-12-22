@@ -3,7 +3,7 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { XMLParser } from 'fast-xml-parser';
-import { detectPlace } from './gazetteer.mjs';
+import { detectPlace, regionOfPeople } from './gazetteer.mjs';
 
 export const USER_AGENT = 'MorningBoxBot/0.1 (good-news feed reader; reads RSS only)';
 const TIMEOUT_MS = 10_000;
@@ -115,13 +115,14 @@ export function normalise(item, source) {
   const id = storyId(url);
   const excerpt = makeExcerpt(text(item.description ?? item.summary), title, source.name);
   const where = detectPlace(title, excerpt);
+  const people = where ? null : regionOfPeople(title);
   return {
     id, slug: slugify(title, id), title, excerpt, url,
     source: source.name,
     published: parseDate(item.pubDate ?? item.published ?? item['dc:date'] ?? item.updated),
     language: source.language,
-    region: where?.region ?? source.region,
-    regionFrom: where ? 'story' : 'source',
+    region: where?.region ?? people ?? source.region,
+    regionFrom: where || people ? 'story' : 'source',
     place: where?.place ?? null, country: where?.country ?? null, lat: where?.lat ?? null, lon: where?.lon ?? null,
     topic: detectTopic(title, excerpt),
     checks: [],

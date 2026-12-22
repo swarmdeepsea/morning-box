@@ -37,14 +37,17 @@ test('balance: works with few stories', () => {
   assert.equal(balance(items.slice(0, 3)).length, 3);
 });
 
-test('captionsFor: 3 captions built only from the story', () => {
+test('captionsFor: 2 or 3 captions, only words from the title and summary', () => {
+  const flat = (x) => x.replace(/\s+/g, ' ');
   for (const s of items) {
-    const c = captionsFor({ ...s, place: null });
-    assert.equal(c.length, 3);
-    assert.ok(c.every((x) => x && x.length <= 160));
-    assert.ok(s.title.startsWith(c[0].replace(/…$/, '')));
-    assert.ok(c[2].includes(s.source));
+    const c = captionsFor(s);
+    assert.ok(c.length === 2 || c.length === 3, s.title);
+    assert.equal(c[0], s.title);
+    for (const line of c.slice(1)) assert.ok(flat(s.excerpt).includes(flat(line)) || line === `Reported by ${s.source}`, line);
+    assert.ok(c.slice(1).every((x) => x.length <= 160));
   }
+  const thin = items.find((s) => !s.excerpt);
+  assert.equal(captionsFor(thin).length, 2);
 });
 
 // End to end, with real items served by a stand-in for the network.
@@ -56,7 +59,7 @@ const network = ({ serve = items, down = [], gone = [] } = {}) => async (url) =>
   if (down.includes(feed.name)) throw new Error('ECONNRESET');
   return new Response(rss(serve.filter((i) => i.source === feed.name)));
 };
-const run = (net, prev = {}, now = NOW) => refresh({ sources, fetchImpl: network(net), now, pauseMs: 0, stories: prev.stories, rejected: prev.rejected });
+const run = (net, prev = {}, now = NOW) => refresh({ sources, fetchImpl: network(net), now, pauseMs: 0, engine: async () => null, stories: [...(prev.stories ?? []), ...(prev.grouped ?? [])], rejected: prev.rejected });
 
 test('refresh twice: no duplicates, nothing lost, identical output', async () => {
   const one = await run();

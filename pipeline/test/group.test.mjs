@@ -1,0 +1,36 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { groupStories } from '../group.mjs';
+import { items, real } from './helpers.mjs';
+
+const at = (title, source, n, extra = {}) => ({ ...real(title, `https://example.org/${n}`), id: `id${n}`, source, language: 'en', published: '2026-12-18T08:00:00.000Z', ...extra });
+const dingo = [
+  at('Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive', 'Good News Network', 1, { excerpt: 'In order to save her pup from being buried alive, a mother dingo in an Australian desert' }),
+  at('Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert', 'Sunny Skyz', 2),
+  at('Filhote de dingo fica soterrado em toca, em deserto da Austrália, e é salvo após uivos da mãe', 'Conexão Planeta', 3, { language: 'pt', translation: { title: "Dingo pup buried in its den in Australian desert is saved after its mother's howls", excerpt: '', from: 'pt' } }),
+];
+const others = items.filter((i) => !/dingo/i.test(i.title));
+
+test('one event from three outlets, one of them translated, becomes one story', () => {
+  const { stories, grouped } = groupStories([...others, ...dingo]);
+  const lead = stories.find((s) => /dingo/i.test(s.title));
+  assert.equal(lead.source, 'Good News Network');
+  assert.deepEqual(lead.alsoReportedBy.map((a) => a.source).sort(), ['Conexão Planeta', 'Sunny Skyz']);
+  assert.deepEqual(grouped.filter((g) => g.groupedInto === lead.id).map((g) => g.id).sort(), ['id2', 'id3']);
+  assert.equal(stories.length + grouped.length, others.length + 3, 'nothing lost');
+});
+
+test('grouping again changes nothing, and the lead story keeps its place', () => {
+  const one = groupStories([...others, ...dingo.slice(0, 2)]);
+  const again = groupStories([...one.stories, ...one.grouped]);
+  assert.deepEqual(again.stories, one.stories);
+  const later = groupStories([dingo[2], ...one.grouped, ...one.stories]);
+  assert.equal(later.stories.find((s) => /dingo/i.test(s.title)).id, 'id1');
+});
+
+test('different events stay apart, and so do reports more than 5 days apart', () => {
+  const far = { ...dingo[1], published: '2026-12-10T08:00:00.000Z' };
+  assert.equal(groupStories([dingo[0], far, ...others]).stories.filter((s) => /dingo/i.test(s.title)).length, 2);
+  const elephants = [at('Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say', 'Happy Eco News', 8), at('In the Peruvian Andes, women farmers protect medicinal plants from mining', 'Mongabay', 9)];
+  assert.equal(groupStories([...others.filter((o) => !/medicinal/i.test(o.title)), ...elephants]).stories.filter((s) => /medicinal/i.test(s.title)).length, 2);
+});
