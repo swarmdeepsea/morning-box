@@ -8,7 +8,7 @@ import { keysOf } from './translate.mjs';
 const at = (f) => new URL(`../data/${f}`, import.meta.url);
 const { stories, grouped = [] } = JSON.parse(await readFile(at('stories.json'), 'utf8'));
 const cache = JSON.parse(await readFile(at('translations.json'), 'utf8'));
-const waiting = [...stories, ...grouped].filter((s) => s.translation && !s.translation.corrected && !keysOf(s).every((k) => !cache[k]?.text || cache[k].reviewed));
+const waiting = [...stories, ...grouped].filter((s) => s.translation && !s.translation.reviewed);
 const [command, ...ids] = process.argv.slice(2);
 if (command === 'ok') {
   for (const id of ids) {

@@ -87,7 +87,8 @@
     "language": "en",
     "mixed": false,
     "trust": "India-based outlet reporting on named changemakers since 2009.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "homeOnly": true
   },
   {
     "name": "Village Square",
@@ -97,7 +98,8 @@
     "language": "en",
     "mixed": false,
     "trust": "India-based reporting from rural communities, bylined and place-specific.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "homeOnly": true
   },
   {
     "name": "Mongabay India",
@@ -107,7 +109,8 @@
     "language": "en",
     "mixed": true,
     "trust": "India bureau of the non-profit conservation newsroom Mongabay.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "homeOnly": true
   },
   {
     "name": "Asian Scientist",
@@ -137,7 +140,8 @@
     "language": "en",
     "mixed": true,
     "trust": "Abuja-based health journalism group known for solutions reporting.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "homeOnly": true
   },
   {
     "name": "Só Notícia Boa",
@@ -147,7 +151,8 @@
     "language": "pt",
     "mixed": true,
     "trust": "Brazilian good-news site run by journalists since 2011. Also prints service notices and celebrity items, so it is treated as mixed.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "terms": "No licence terms found on the site (checked 2026-12-22)."
   },
   {
     "name": "Conexão Planeta",
@@ -157,7 +162,8 @@
     "language": "pt",
     "mixed": true,
     "trust": "Brazilian environment and social-impact outlet run by journalists.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "terms": "No licence terms found on the site (checked 2026-12-22)."
   },
   {
     "name": "Mongabay Brasil",
@@ -167,7 +173,9 @@
     "language": "pt",
     "mixed": true,
     "trust": "Brazil bureau of the non-profit conservation newsroom Mongabay.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "translate": false,
+    "terms": "https://www.mongabay.com/terms : no derivative works without permission. Shown in the original language."
   },
   {
     "name": "Mongabay Latam",
@@ -177,7 +185,9 @@
     "language": "es",
     "mixed": true,
     "trust": "Spanish-language Latin America bureau of Mongabay.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "translate": false,
+    "terms": "https://www.mongabay.com/terms : no derivative works without permission. Shown in the original language."
   },
   {
     "name": "Mongabay",
@@ -267,6 +277,7 @@
     "language": "en",
     "mixed": true,
     "trust": "South African National Biodiversity Institute, the public body for the country's plants and wildlife.",
-    "robotsChecked": "2026-12-22"
+    "robotsChecked": "2026-12-22",
+    "homeOnly": true
   }
 ]

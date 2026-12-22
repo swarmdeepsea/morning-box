@@ -3,7 +3,8 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { XMLParser } from 'fast-xml-parser';
-import { detectPlace, regionOfPeople } from './gazetteer.mjs';
+import { detectPlace } from './gazetteer.mjs';
+import { authorName, wholeSentences, withoutEmails } from './text.mjs';
 
 export const USER_AGENT = 'MorningBoxBot/0.1 (good-news feed reader; reads RSS only)';
 const TIMEOUT_MS = 10_000;
@@ -35,17 +36,19 @@ export const stripHtml = (html) => decode(decode(String(html).replace(/and#(\d+)
   .replace(/<\/?[a-z][^>]*>/gi, ' '))
   .replace(/\s+/g, ' ').trim();
 
-export function shorten(s, max = EXCERPT_MAX) {
-  if (s.length <= max) return s;
-  const cut = s.slice(0, max - 1);
-  return cut.slice(0, cut.lastIndexOf(' ') > max / 2 ? cut.lastIndexOf(' ') : cut.length).replace(/[\s,;:.–—-]+$/, '') + '…';
-}
-
-export function makeExcerpt(html, title, sourceName = '') {
-  let s = stripHtml(html)
-    .replace(/\s*(The post|El artículo|La entrada|O post|O conteúdo|Esta notícia)\b.{0,300}?\b(appeared first on|first appeared on|apareció primero en|se publicó primero en|apareceu primeiro em|foi publicado primeiro).*$/i, '')
-    .replace(/\s*(\[(…|\.\.\.|&hellip;)\]|Continue reading.*|Read more\.*|Leia mais.*)$/i, '…')
-    .replace(/\s+([,.;:!?])/g, '$1').trim();
+const flat = (s) => s.replace(/\s+/g, ' ').trim();
+/** The feed's own summary without the things that are not summary: "The post ... appeared first on", names, dates, addresses. */
+export function cleanSummary(html, title, sourceName = '') {
+  let s = flat(stripHtml(html)
+    .replace(/\s*(?:The post|El artículo|La entrada|O post|O conteúdo|Esta notícia)\b.{0,400}?\b(?:appeared first on|first appeared on|apareció primero en|se publicó primero en|apareceu primeiro em|foi publicado primeiro).*$/i, '')
+    .replace(/\s*(?:\[(?:…|\.\.\.|&hellip;)\]|Continue reading.*|Read more\.*|Leia mais.*)$/i, '…')
+    // Drupal feeds (WHO, Cambridge) print a header: login or address, "Tue, 22/12/2026 - 14:01", and the date again.
+    .replace(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), \d{2}\/\d{2}\/\d{4} - \d{2}:\d{2}\b/g, '\u0000')
+    .replace(/\u0000\s*\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b/g, '\u0000')
+    .replace(/\s+([,.;:!?])/g, '$1'));
+  const header = s.lastIndexOf('\u0000');
+  if (header >= 0) s = s.slice(header + 1).trim() || s.slice(0, header).replace(/\S+\s*$/, '').replaceAll('\u0000', ' ');
+  s = withoutEmails(s);
   // Some feeds repeat their own name, the headline or a team byline before the summary starts.
   for (let before; before !== s;) {
     before = s;
@@ -54,11 +57,13 @@ export function makeExcerpt(html, title, sourceName = '') {
       const rest = s.slice(p.length).trim();
       if (!/^\p{Ll}/u.test(rest)) s = rest; // lower case next: the summary's own first sentence starts this way
     }
-    s = s.replace(/^BY THE [A-Z ]+ TEAM\s+/, '');
+    s = s.replace(/^BY THE [A-Z ]+ TEAM\s+/, '').replace(/^[\p{Lu}\d\s,.'’-]{3,60}(?:, \p{L}+)? — /u, ''); // "JAKARTA — "
   }
-  if (/^(?:Author Bio|About the author|This video was)\b/i.test(s)) return ''; // credits, not a summary
-  return shorten(s);
+  s = s.replace(/^This (?:article|story|piece) (?:was|is) (?:originally |co-)?(?:produced|published|written|reported)\b[^.]*\.\s*/i, ''); // a credit line
+  return /^(?:Author Bio|About the author|This video was)\b/i.test(s) ? '' : s; // credits, not a summary
 }
+/** What we show: whole sentences only, 200 characters at most, or nothing. */
+export const makeExcerpt = (html, title, sourceName = '') => wholeSentences(cleanSummary(html, title, sourceName), EXCERPT_MAX);
 
 // Drops tracking parameters and fragments. This is the link we show.
 export function cleanUrl(raw) {
@@ -85,18 +90,26 @@ export function parseDate(raw) {
   return Number.isNaN(t) ? null : new Date(t).toISOString();
 }
 
-// Topic: count keyword hits, title counts double. No clear hit means "community".
+// Topic. Wild animals and habitats in the headline settle it: nature. Otherwise count keywords, headline double.
+const WILD = words('wildlife|species|rainforests?|forests?|groves?|woodlands?|wetlands?|mangroves?|grasslands?|rivers?|reefs?|corals?|oceans?|habitats?|biodiversity|rewild\\p{L}*|reforest\\p{L}*|ecosystems?|ecological|conservation(?:ists?)?|national park|trees|birds?|eagles?|owls?|flycatchers?|hornbills?|condors?|penguins?|whales?|dolphins?|sharks?|fish|turtles?|olive ridley|frogs?|geckos?|snakes?|crocodiles?|elephants?|rhinos?|lions?|tigers?|jaguars?|leopards?|bears?|wol(?:f|ves)|deer|bison|kangaroos?|koalas?|dingos?|monkeys?|apes?|langurs?|gorillas?|chimpanzees?|orangutans?|squirrels?|shrews?|otters?|seals?|bees?|butterfl(?:y|ies)|medicinal plants|native plants|climate|especies?|espécies?|bosques?|florestas?|selva|humedal(?:es)?|páramos?|fauna|aves|océanos?|oceanos?|jaguares?|onças?|gatos?-do-mato|ursos?|coalas?|chimpanzés?|cangurus?|dingos?|araras?|tartarugas?|yuncos?|corredor ecológico|biodiversidad(?:e)?|conservación|conservação|conservar|animais silvestres|dog fur|mink|agroforestry|marine|mining|oro|oncilla|acueductos?', 'giu');
 const TOPICS = {
-  nature: words('wildlife|species|forests?|rainforest|conservation|rewild\\p{L}*|ocean|coral|reefs?|birds?|whales?|turtles?|trees?|rivers?|wetlands?|mangroves?|animals?|nature|biodiversity|habitats?|park|elephants?|tigers?|bees?|dogs?|cats?|puppy|climate|solar|renewables?|especies?|bosques?|selva|fauna|aves|océano|conservación|floresta|espécies?|animais|animal|natureza|oceano|cachorr\\p{L}*|onças?|tartarugas?|árvores|biodiversidad\\p{L}*', 'giu'),
-  health: words('health\\p{L}*|hospitals?|patients?|cancer|vaccin\\p{L}*|disease|treatment|therapy|doctors?|nurses?|medical|medicine|malaria|surgery|clinics?|maternal|salud|cáncer|vacunas?|saúde|câncer|vacinas?|tratamento|pacientes?|médic\\p{L}+|doença|cirurgia|SUS', 'giu'),
-  science: words('scien\\p{L}+|research\\p{L}*|study|discover\\p{L}*|space|nasa|physics|astronom\\p{L}+|telescope|technolog\\p{L}+|engineers?|invent\\p{L}*|robots?|battery|ai|fossils?|archaeolog\\p{L}+|estudio|científic\\p{L}+|ciencia|descubr\\p{L}+|estudo|cientistas?|ciência|descobr\\p{L}+|pesquisador\\p{L}*|tecnologia', 'giu'),
-  culture: words('art|artists?|music\\p{L}*|museums?|films?|books?|librar\\p{L}+|festivals?|dance\\p{L}*|theat\\p{L}+|heritage|languages?|songs?|paint\\p{L}*|crafts?|poet\\p{L}*|concerts?|cultura\\p{L}*|cultural|música|arte|artistas?|libros?|livros?|museu|museo|cinema|lengua', 'giu'),
-  kindness: words('kind\\p{L}*|strangers?|donat\\p{L}+|rescu\\p{L}+|volunteer\\p{L}*|generous|generosity|hero(es)?|surpris\\p{L}+|gifts?|helps?|helped|reunit\\p{L}+|saved|adopt\\p{L}*|solidari\\p{L}+|voluntári\\p{L}+|voluntari\\p{L}+|doa\\p{L}*|doação|ajuda|ajudar|resgat\\p{L}+|emociona\\p{L}*|homenage\\p{L}+', 'giu'),
+  health: words('health\\p{L}*|hospitals?|patients?|cancer|vaccin\\p{L}*|diseases?|treatment|therapy|doctors?|nurses?|medical|medicine|malaria|polio|surgery|surgeons?|clinics?|maternal|mothers and babies|pacemaker|allerg\\p{L}+|psychosis|mental|salud|cáncer|vacunas?|saúde|câncer|vacinas?|tratamento|pacientes?|médic\\p{L}+|doença|cirurgia|SUS', 'giu'),
+  science: words('scien\\p{L}+|research\\p{L}*|study|discover\\p{L}*|space|nasa|physics|astronom\\p{L}+|cosmolog\\p{L}+|telescope|technolog\\p{L}+|engineers?|invent\\p{L}*|robots?|battery|ai|model|fossils?|arch(?:a)?eolog\\p{L}+|estudio|científic\\p{L}+|ciencia|descubr\\p{L}+|estudo|cientistas?|ciência|descobr\\p{L}+|pesquisador\\p{L}*|tecnologia|física', 'giu'),
+  nature: words('nature|natural|park|animals?|zoo|solar|renewables?|garden\\p{L}*|plants?|fossil fuels?|electric vehicles|recycl\\p{L}+|solar panels|natureza|animal|animais|árvores|parque', 'giu'),
+  culture: words('art|artists?|music\\p{L}*|museums?|films?|books?|librar\\p{L}+|festivals?|dance\\p{L}*|theat\\p{L}+|heritage|languages?|songs?|sing\\p{L}*|singer|paint\\p{L}*|murals?|crafts?|handicrafts?|poet\\p{L}*|concerts?|traditions?|traditional|cultura\\p{L}*|cultural|música|cantora?|arte|artistas?|libros?|livros?|museu|museo|cinema|lengua', 'giu'),
+  kindness: words('kind|kindness|strangers?|donat\\p{L}+|donor|rescu\\p{L}+|volunteer\\p{L}*|generous|generosity|hero(?:es)?|surpris\\p{L}+|gifts?|gives? (?:away|up)|helps?|helped|reunit\\p{L}+|saved|save|adopt\\p{L}*|charity|toys?|solidari\\p{L}+|voluntári\\p{L}+|voluntari\\p{L}+|doa\\p{L}*|doação|ajuda|ajudar|resgat\\p{L}+|emociona\\p{L}*|homenage\\p{L}+', 'giu'),
 };
-export function detectTopic(title, excerpt) {
+// Words that look like wildlife or illness but are not, and what outranks what in a headline.
+const NOT_WILD = words('teddy bears?|life-size elephants|bears? the|ocean crossings|gone fishing', 'giu');
+const GIVING = words('fundrais\\p{L}*|rais(?:e|es|ed|ing) (?:more than |over |nearly )?[$£€r][\\d.,$]\\p{L}*|gifts?|gives? (?:away|up)|donates?|donated|toys?|teddy bears?|free (?:air )?tickets|new car|rescues?|rescued|stops to (?:help|rescue)|newborn baby|carrying newborn|adopts?|adopted|strangers?', 'giu');
+export function detectTopic(rawTitle, rawExcerpt) {
+  const giving = rawTitle.match(GIVING), title = rawTitle.replace(NOT_WILD, ' '), excerpt = rawExcerpt.replace(NOT_WILD, ' ');
+  const wild = title.match(WILD);
+  if (giving && (!wild || /rais|\$/i.test(giving[0]))) return 'kindness';
+  if (wild) return 'nature';
   let best = 'community', top = 0;
   for (const [topic, re] of Object.entries(TOPICS)) {
-    const n = 2 * (title.match(re)?.length ?? 0) + (excerpt.match(re)?.length ?? 0);
+    const n = 2 * (title.match(re)?.length ?? 0) + (excerpt.match(re)?.length ?? 0) + (topic === 'nature' ? excerpt.match(WILD)?.length ?? 0 : 0);
     if (n > top) { best = topic; top = n; }
   }
   return best;
@@ -113,18 +126,22 @@ export function normalise(item, source) {
   const url = cleanUrl(itemLink(item));
   if (!title || !url) return null;
   const id = storyId(url);
-  const excerpt = makeExcerpt(text(item.description ?? item.summary), title, source.name);
-  const where = detectPlace(title, excerpt);
-  const people = where ? null : regionOfPeople(title);
+  const html = text(item.description ?? item.summary);
+  const summary = cleanSummary(html, title, source.name), excerpt = wholeSentences(summary, EXCERPT_MAX);
+  // Places are looked for in the whole summary, also in the part too long to show.
+  const found = detectPlace(title, summary.slice(0, 700));
+  // A source that only covers its own country: another place in the text is background.
+  const where = source.homeOnly && found?.region !== source.region ? null : found;
+  const author = authorName(flat(stripHtml(text(item['dc:creator'] ?? item.author?.name ?? item.author))), source.name);
   return {
-    id, slug: slugify(title, id), title, excerpt, url,
-    source: source.name,
+    id, slug: slugify(title, id), title, excerpt, lead: summary.slice(0, 400), url,
+    source: source.name, ...(author && { author }),
     published: parseDate(item.pubDate ?? item.published ?? item['dc:date'] ?? item.updated),
     language: source.language,
-    region: where?.region ?? people ?? source.region,
-    regionFrom: where || people ? 'story' : 'source',
+    region: where?.region ?? source.region,
+    regionFrom: where ? 'story' : 'source',
     place: where?.place ?? null, country: where?.country ?? null, lat: where?.lat ?? null, lon: where?.lon ?? null,
-    topic: detectTopic(title, excerpt),
+    topic: detectTopic(title, summary.slice(0, 400)),
     checks: [],
   };
 }

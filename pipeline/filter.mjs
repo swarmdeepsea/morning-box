@@ -8,6 +8,8 @@ const ok = (reason) => ({ pass: true, reason });
 const no = (reason) => ({ pass: false, reason });
 const hit = (re, s) => s.match(re)?.[0]?.trim();
 const both = (s) => `${s.title}. ${s.excerpt}`;
+// The rules read more of the summary than is shown: `lead` is its start, and is not stored.
+const lead = (s) => s.lead ?? s.excerpt;
 
 // ---------- 1. fresh
 export function fresh(story, { now = new Date() } = {}) {
@@ -88,7 +90,36 @@ export function noAdvert(story) {
   return phrase ? no(`Reads as an advert, appeal or call to sign up: "${phrase}"`) : ok('Not an advert, sponsored post or appeal');
 }
 
-// ---------- 6. no roundup
+// ---------- 6. no promotion
+// An organisation may be named, and often is: "Hospital saves...", "Startup's filter cleans 40 lakes". What is turned
+// away is an announcement about the organisation itself, or a pitch for something nobody can point to a result of.
+const RELEASE = [
+  [/\bpartners? (?:with|up)\b|\b(?:signs?|signed|inks?) (?:an? )?(?:\p{L}+ )?(?:mou|memorandum|agreement|deal|partnership)\b|\bcollaboration agreements?\b/iu, 'announces a partnership'],
+  [/\b(?:begins?|commences?|launch(?:es)?|starts?|breaks? ground on) (?:the )?construction\b|\bset to (?:build|open|launch|double)\b|\b(?:plans?|aims?|targets?|moves?|seeks?) to (?:build|launch|establish|open|double|become)\b/iu, 'announces a plan, not a result'],
+  [/\b(?:awarded|wins?|won|secures?|receives?|gets?|raises?)\b.{0,60}\b(?:grants?|funding|investment|seed round|series [a-c])\b|\b(?:investment|funding)\b.{0,40}\b(?:boost|set to|doubles?)\b|\bfunding round\b/iu, 'announces money, not what it did'],
+  [/\b(?:new members|appoints?|appointed|names? new (?:ceo|chair|director|head)|joins? the (?:board|network)|grand prize winner|annual membership|international visitors|access to international)\b/iu, 'organisation news'],
+  [/\b(?:policy|practical|new) guide (?:at|for|to)\b|\b(?:launch(?:es|ed)?|unveils?|releases?) (?:an? |its |the )?(?:new )?(?:platform|app|portal|report|programme|program|initiative|campaign|strategy|hub|course|school)\b/iu, 'launch announcement'],
+  [/\bsupport helps\b|\bleads? work on\b|\bhighlights? (?:the )?(?:importance|role)\b|\bmarks? .{0,30}\b(?:day|anniversary) (?:with|by)\b/iu, 'an organisation describing its own work'],
+];
+const PITCH = [
+  [/^(?:this|these|a|the) (?:new |tiny |smart |portable |wearable |self-[\p{L}]+ |ai )*(?:[\p{L}-]+ ){0,2}?(?:packaging|device|gadget|film|wearable|material|fabric|platform|startup|start-up|product|chatbot)\b(?! (?:wins?|won|saves?|saved|helps?|helped))|^(?:this|a) new (?:app|tool)\b/iu, 'a product pitch'],
+  [/\b(?:builds?|built|founded|founds|launch(?:es|ed)?|starts?|started|quits? .{3,30} to (?:build|start|launch)) (?:an? |his |her |their )(?:[\p{L}-]+ ){0,2}(?:start-?up|company|brand|business)\b/iu, 'a business profile'],
+  [/\b(?:could|will) (?:soon )?(?:be|hit|arrive|reach) (?:on |in )?(?:[\p{L}-]+ )?(?:shelves|stores|market)\b|\bpre-?orders?\b|\bcrowdfund\p{L}*|\bkickstarter\b/iu, 'a product that is not out yet'],
+  [/\b(?:her|his|their|my|the|a|new) (?:new |first |latest |debut )?(?:book|handbook|memoir|guidebook|course|album)\b(?! (?:club|drive|donation|bank|librar))/iu, 'promotes a book or course'],
+  [/\b(?:become a member|membership|join (?:us|the club)|sign up|early access|waitlist|tickets? (?:on sale|available))\b/iu, 'asks people to join or buy'],
+];
+export function noPromo(story) {
+  for (const [re, kind] of RELEASE) { const m = hit(re, story.title); if (m) return no(`Reads like a press release, ${kind}: "${m}"`); }
+  // Some publishers name the thing being promoted only in the address.
+  if (/[-/](?:handbook|guidebook|book-launch)(?:[-/]|$)/i.test(story.url)) return no('Reads like a promotion, promotes a book or course: named in the page address');
+  for (const [re, kind] of PITCH) {
+    const m = hit(re, story.title) ?? (/book|out yet|join or buy/.test(kind) ? hit(re, lead(story)) : undefined);
+    if (m) return no(`Reads like a promotion, ${kind}: "${m}"`);
+  }
+  return ok('Not a press release, a product pitch or a business profile');
+}
+
+// ---------- 7. no roundup
 const LIST = [
   [/^(?:the |our |top |os |as |las |los )*(?:\d{1,3}|two|three|four|five|six|seven|eight|nine|ten|cinco|seis|sete|siete|dez|diez)\s+(?:[\p{L}'’-]+\s+){0,4}?(?:things?|ways?|tips?|reasons?|facts?|ideas?|movies?|films?|books?|stories|photos|pictures|recipes|places|gifts?|quotes|moments|games|habits|lessons|foods?|plants|questions|changes|dicas|formas|maneiras|motivos|razones|ideias|consejos|livros|libros|filmes|lugares|ações|histórias|historias|notícias|noticias)(?!\p{L})/iu, 'Listicle'],
   [/(?:these|here are|top|best|estas?|estos|veja|confira)\s+(?:the\s+)?\d+/iu, 'Listicle'],
@@ -104,7 +135,7 @@ export function noRoundup(story) {
   return inText ? no(`Podcast or newsletter: "${inText}"`) : ok('A single story, not a list, podcast or newsletter');
 }
 
-// ---------- 7. no harm
+// ---------- 8. no harm
 // Lives saved and falling death rates are good news, so those phrases are removed before looking.
 const LIFTED = new RegExp([
   "(?:cut|cuts|cutting|reduc\\p{L}+|lower\\p{L}*|slash\\p{L}*|prevent\\p{L}*|avert\\p{L}*|fewer|halv\\p{L}+|combat\\p{L}*|end|ending|ends|stop\\p{L}*|against|drop in|fall in|decline in|reduz\\p{L}*|evita\\p{L}*)\\s+(?:[\\p{L}\\d%’'-]+\\s+){0,5}?(?:deaths?|mortality|dying|violence|poaching|trafficking|mortes?|muertes?|mortalidade|violência|violencia|crime)",
@@ -122,12 +153,12 @@ const HARM_TITLE = words([
 ].join('|'));
 const HARM_TEXT = words('were killed|was killed|have been killed|shot dead|murdered|death toll|died (?:at|in|on|after|from)|passed away|airstrikes?|genocide|massacre|sexual (?:abuse|assault|violence)|morreram|morreu|foi morto|foram mortos|fueron asesinad\\p{L}+|murieron|falleció|faleceu');
 export function noHarm(story) {
-  const title = story.title.replace(LIFTED, ' '), excerpt = story.excerpt.replace(LIFTED, ' ');
+  const title = story.title.replace(LIFTED, ' '), excerpt = lead(story).slice(0, 220).replace(LIFTED, ' ');
   const word = hit(HARM_TITLE, title) ?? hit(HARM_TEXT, excerpt);
   return word ? no(`Looks to be mainly about death, war, crime or abuse: "${word}"`) : ok('Not mainly about death, war, crime or abuse');
 }
 
-// ---------- 8. good outcome
+// ---------- 9. good outcome
 // Problem headlines are turned away from every feed. Feeds that also carry ordinary news
 // ("mixed" in sources.json) must also show something going right.
 const PROBLEM = words([
@@ -156,7 +187,7 @@ export function goodOutcome(story, { mixed = false } = {}) {
   return good ? ok(`Headline shows something going right: "${good}"`) : no('This source also carries ordinary news, and the headline shows no clear good outcome');
 }
 
-// ---------- 9. concrete event
+// ---------- 10. concrete event
 const ADVICE = [
   [/^how to\b|\bhow to\b.*\b(?:your|you)\b|^cómo (?!.*\b(?:logr|recuper|salv|proteg))|^como (?:fazer|usar|escolher|evitar|cuidar)/iu, 'Advice'],
   [/^(?:why|when|what|which|who|where|is|are|can|could|do|does|should|will|qué|que|por qué|por que|quando|cuándo)\b(?!.*\b(?:rescued|saved)\b)/iu, 'Explainer or question'],
@@ -191,16 +222,17 @@ export function concrete(story) {
   for (const [re, kind] of ADVICE) { const m = hit(re, story.title); if (m) return no(`${kind}, not a specific event: "${m}"`); }
   const act = hit(ACTION, story.title);
   if (!act) return no('Headline does not say what somebody did');
-  const who = story.place ?? hit(ACTOR, story.title) ?? hit(NAMED, story.excerpt)?.replace(/^\S?\s*(?:the |an? )?/, '');
+  const who = story.place ?? hit(ACTOR, story.title) ?? hit(NAMED, lead(story))?.replace(/^\S?\s*(?:the |an? )?/, '');
   return who ? ok(`Names who or where ("${who}") and what happened ("${act}")`) : no('Does not name who did it or where');
 }
 
 export const RULES = [
   { id: 'fresh', label: 'Recent', test: fresh },
-  { id: 'source-link', label: 'Original source', test: sourceLink },
+  { id: 'source-link', label: 'Source page opens', test: sourceLink },
   { id: 'not-duplicate', label: 'Not a repeat', test: notDuplicate },
   { id: 'no-bait', label: 'No bait', test: noBait },
   { id: 'no-advert', label: 'Not an advert or appeal', test: noAdvert },
+  { id: 'no-promo', label: 'Not a promotion', test: noPromo },
   { id: 'no-roundup', label: 'One story, not a list', test: noRoundup },
   { id: 'no-harm', label: 'Not about harm', test: noHarm },
   { id: 'good-outcome', label: 'Something went right', test: goodOutcome },

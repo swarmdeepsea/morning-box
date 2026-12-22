@@ -51,7 +51,7 @@ test('a missing model leaves the original and is tried again next time', async (
 
 test('corrections win, null shows the original, English is left alone', async () => {
   const engine = async () => { throw new Error('must not run'); };
-  const fixed = await translateStories([medina], { engine, fixes: { [medina.id]: { title: 'Corrected', excerpt: 'Yes.' } } });
+  const fixed = await translateStories([{ ...medina, excerpt: 'Sim.' }], { engine, fixes: { [medina.id]: { title: 'Corrected', excerpt: 'Yes.' } } });
   assert.deepEqual(fixed.stories[0].translation, { title: 'Corrected', excerpt: 'Yes.', from: 'pt', reviewed: true, corrected: true });
   assert.equal((await translateStories([medina], { engine, fixes: { [medina.id]: null } })).stories[0].translation, undefined);
   const en = { ...items[0], language: 'en' };

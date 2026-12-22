@@ -1,11 +1,13 @@
 // Runs the whole pipeline: fetch, filter, merge, translate, group, balance, write. `npm run refresh`
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
-import { fetchAll, loadSources } from './fetch.mjs';
+import { detectTopic, fetchAll, loadSources } from './fetch.mjs';
 import { RULES, checkLink, runRules, sourceLink } from './filter.mjs';
 import { groupStories } from './group.mjs';
 import { updateToday } from './today.mjs';
-import { loadFixes, sentences, translateStories } from './translate.mjs';
+import { dropRemoved } from './removed.mjs';
+import { sentences, wholeSentences } from './text.mjs';
+import { loadFixes, translateStories } from './translate.mjs';
 
 const DAY = 864e5;
 export const KEEP_DAYS = 60;
@@ -16,31 +18,28 @@ const STORIES = new URL('../data/stories.json', import.meta.url);
 const REJECTED = new URL('../data/rejected.json', import.meta.url);
 const TRANSLATIONS = new URL('../data/translations.json', import.meta.url);
 const TODAY = new URL('../data/today.json', import.meta.url);
+const REMOVED = new URL('../data/removed.json', import.meta.url);
 
-// Splits a summary in two near the middle: best between sentences, then at a comma, then at a space.
-function halves(text) {
-  if (text.length < 80) return [text];
-  let best = null;
-  for (const m of text.matchAll(/\s+/g)) {
-    const before = text.slice(0, m.index), after = text.slice(m.index).trim();
-    if (before.length < 28 || after.length < 28) continue;
-    const joint = sentences(text).some((s, i, all) => i && all.slice(0, i).join(' ').length === before.length) ? 0
-      : /[,;:–—]$/.test(before) ? 22 : /(?:^|\s)(?:\p{L}{1,3}|with|from|than|that|have|been|their|para|como|this)$/u.test(before) ? 80 : 45;
-    const cost = joint + Math.abs(before.length - after.length) / 2;
-    if (!best || cost < best.cost) best = { cost, parts: [before, after] };
+// Shares whole sentences between two captions, as evenly as they allow. One sentence stays one caption.
+function share(text) {
+  const all = sentences(text);
+  let best = [text], cost = Infinity;
+  for (let i = 1; i < all.length; i++) {
+    const parts = [all.slice(0, i).join(' '), all.slice(i).join(' ')], c = Math.abs(parts[0].length - parts[1].length);
+    if (c < cost) { best = parts; cost = c; }
   }
-  return best?.parts ?? [text];
+  return best;
 }
 
 /**
  * HOOK. Returns the 2 or 3 silent captions the TV shows for a story: the headline, then the summary.
- * Only the publisher's own title and summary are used, or their translation once it has been reviewed. Nothing is added.
+ * Only the publisher's own title and summary are used, or their translation once it has been reviewed. Nothing is added,
+ * and a sentence is never cut. Without a whole sentence, the second caption names who reported it.
  */
 export function captionsFor(story) {
   const { title, excerpt } = story.translation?.reviewed ? story.translation : story;
-  const text = excerpt.replace(/^[\p{Lu}\s,.]{3,40}(?:, \p{L}+)? — /u, ''); // "JAKARTA — "
-  const rest = text.length >= 25 ? halves(text) : [];
-  return [title, ...(rest.length ? rest : [`Reported by ${story.source}`])];
+  const text = wholeSentences(excerpt, 400);
+  return [title, ...(text ? share(text) : [`Reported by ${story.source}`])];
 }
 
 const newestFirst = (a, b) => b.published.localeCompare(a.published) || a.id.localeCompare(b.id);
@@ -89,22 +88,26 @@ const rejection = (story, failed, now) => ({
   rejectedAt: now.toISOString(), reasons: failed.map(({ rule, reason }) => ({ rule, reason })),
 });
 
+// The English words are the better guide to the topic, reviewed or not.
+const withTopic = (s) => (s.translation ? { ...s, topic: detectTopic(s.translation.title, s.translation.excerpt) } : s);
+
 // Pure apart from fetchImpl, so tests can run it end to end.
-export async function refresh({ sources, stories: existing = [], rejected: oldRejected = [], translations = {}, fixes = {}, engine, today = null, fetchImpl = fetch, now = new Date(), pauseMs = 400, log }) {
+export async function refresh({ sources, stories: existing = [], rejected: oldRejected = [], translations = {}, fixes = {}, engine, today = null, removed = [], fetchImpl = fetch, now = new Date(), pauseMs = 400, log }) {
   const results = await fetchAll(sources, fetchImpl);
   const mixed = new Map(sources.map((s) => [s.name, s.mixed]));
-  const kept = mergeStories(existing, [], now);
+  const kept = dropRemoved(mergeStories(existing, [], now), removed);
   const known = new Set(existing.map((s) => s.id));
   const seen = new Set();
   let passed = [];
   const rejected = [];
   // Oldest first: when two headlines match, the one published first stays.
-  const items = results.flatMap((r) => r.stories).sort((a, b) => (a.published ?? '').localeCompare(b.published ?? ''));
+  const items = dropRemoved(results.flatMap((r) => r.stories), removed).sort((a, b) => (a.published ?? '').localeCompare(b.published ?? ''));
   for (const story of items) {
     if (known.has(story.id) || seen.has(story.id)) continue;
     seen.add(story.id);
+    const { lead, ...stored } = story;
     const { pass, checks } = runRules(story, { now, mixed: mixed.get(story.source), others: [...kept, ...passed] });
-    if (pass) passed.push({ ...story, checks }); else rejected.push(rejection(story, checks.filter((c) => !c.pass), now));
+    if (pass) passed.push({ ...stored, checks }); else rejected.push(rejection(story, checks.filter((c) => !c.pass), now));
   }
   const links = await checkLinks(passed, fetchImpl, pauseMs);
   const { label } = RULES.find((r) => r.id === 'source-link');
@@ -115,14 +118,14 @@ export async function refresh({ sources, stories: existing = [], rejected: oldRe
     return [checked];
   });
 
-  const translated = await translateStories(mergeStories(kept, passed, now), { cache: translations, fixes, engine, log });
-  const { stories: shown, grouped } = groupStories(translated.stories);
+  const translated = await translateStories(mergeStories(kept, passed, now), { cache: translations, fixes, engine, log, keep: new Set(sources.filter((s) => s.translate === false).map((s) => s.name)) });
+  const { stories: shown, grouped } = groupStories(translated.stories.map(withTopic));
   const stories = balance(shown.map((s) => ({ ...s, captions: captionsFor(s) })));
   const live = new Set([...stories, ...grouped].map((s) => s.id));
   const old = new Map(oldRejected.map((r) => [r.id, r]));
   const sameReasons = (a, b) => JSON.stringify(a?.reasons) === JSON.stringify(b.reasons);
   const byId = new Map(rejected.map((r) => [r.id, sameReasons(old.get(r.id), r) ? old.get(r.id) : r]));
-  for (const r of oldRejected) if (!byId.has(r.id) && !live.has(r.id) && now - Date.parse(r.rejectedAt) <= KEEP_DAYS * DAY) byId.set(r.id, r);
+  for (const r of dropRemoved(oldRejected, removed)) if (!byId.has(r.id) && !live.has(r.id) && now - Date.parse(r.rejectedAt) <= KEEP_DAYS * DAY) byId.set(r.id, r);
   const allRejected = [...byId.values()].sort((a, b) => (b.published ?? '').localeCompare(a.published ?? '') || a.id.localeCompare(b.id));
   const feeds = results.map(({ status }) => ({ ...status, inBox: stories.filter((s) => s.source === status.name).length }));
   return { stories, grouped, rejected: allRejected, feeds, added: passed.length, translations: translated.cache, today: updateToday(today, stories, now) };
@@ -143,7 +146,8 @@ async function main() {
   const beforeRejected = await readJson(REJECTED, { rejected: [] });
   const translations = await readJson(TRANSLATIONS, {});
   const today = await readJson(TODAY, null);
-  const out = await refresh({ sources, stories: [...before.stories, ...(before.grouped ?? [])], rejected: beforeRejected.rejected, translations, fixes: await loadFixes(), today, log: console.log });
+  const { removed } = await readJson(REMOVED, { removed: [] });
+  const out = await refresh({ sources, stories: [...before.stories, ...(before.grouped ?? [])], rejected: beforeRejected.rejected, translations, fixes: await loadFixes(), today, removed, log: console.log });
   for (const f of out.feeds) console.log(`${f.ok ? 'ok  ' : 'FAIL'} ${f.name}: ${f.ok ? `${f.items} items, ${f.inBox} in the box` : f.error}`);
   if (!out.feeds.some((f) => f.ok)) throw new Error('Every feed failed. Nothing written.');
 

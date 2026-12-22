@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { canonicalUrl, cleanUrl, detectTopic, fetchFeed, loadSources, makeExcerpt, parseDate, parseFeed, slugify, storyId, stripHtml } from '../fetch.mjs';
 import { detectPlace } from '../gazetteer.mjs';
+import { authorName } from '../text.mjs';
 import { items, rss } from './helpers.mjs';
 
 const source = { name: 'Good News Network', url: 'https://www.goodnewsnetwork.org/feed/', region: 'North America', language: 'en' };
@@ -17,7 +18,7 @@ test('sources.json is complete and covers the regions the brief asks for', async
 
 test('RSS items become normalised stories', () => {
   const [s] = parseFeed(rss([items[0]]), source);
-  assert.deepEqual(Object.keys(s), ['id', 'slug', 'title', 'excerpt', 'url', 'source', 'published', 'language', 'region', 'regionFrom', 'place', 'country', 'lat', 'lon', 'topic', 'checks']);
+  assert.deepEqual(Object.keys(s), ['id', 'slug', 'title', 'excerpt', 'lead', 'url', 'source', 'published', 'language', 'region', 'regionFrom', 'place', 'country', 'lat', 'lon', 'topic', 'checks']);
   assert.equal(s.title, items[0].title);
   assert.equal(s.id, items[0].id);
   assert.ok(s.excerpt.length <= 200);
@@ -50,11 +51,29 @@ test('ids survive tracking parameters, www, http and trailing slashes', () => {
 test('summaries are plain text, 200 characters at most, without feed boilerplate', () => {
   assert.equal(stripHtml('<p>Team&#8217;s <b>win</b> &amp;amp; Teamand#039;s</p><script>x()</script>'), 'Team’s win & Team\'s');
   const title = 'Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare';
-  assert.equal(makeExcerpt(`Happy Eco News ${title} Denmark ending mink fur farming shows how`, title, 'Happy Eco News'), 'Denmark ending mink fur farming shows how');
+  assert.equal(makeExcerpt(`Happy Eco News ${title} Denmark ending mink fur farming shows how`, title, 'Happy Eco News'), '', 'a sentence cut by the feed is dropped');
+  assert.equal(makeExcerpt(`Happy Eco News ${title} Denmark ending mink fur farming is a turning point.`, title, 'Happy Eco News'), 'Denmark ending mink fur farming is a turning point.');
   assert.equal(makeExcerpt('<p>Short.</p><p>The post <a href="#">X</a> appeared first on <a href="#">Y</a>.</p>', 'T'), 'Short.');
   assert.equal(makeExcerpt('Author Bio: A journalist and writer based in Bandhavgarh', 'T'), '');
-  assert.equal(makeExcerpt('Climate funding gets a boost as the fund backs it', 'Climate funding gets a boost'), 'Climate funding gets a boost as the fund backs it');
+  assert.equal(makeExcerpt('Climate funding gets a boost as the fund backs it', 'Climate funding gets a boost'), '');
   assert.ok(makeExcerpt('word '.repeat(200), 'T').length <= 200);
+});
+
+test('summaries: whole sentences only, never an email address or a date header', () => {
+  const by = (t, title = 'T') => makeExcerpt(t, title, 'X');
+  assert.equal(by('A boy walked home. He then went on to [&#8230;]'), 'A boy walked home.');
+  assert.equal(by('A boy walked home. He then went on to...'), 'A boy walked home.');
+  assert.equal(by(`One short sentence. ${'A much longer one '.repeat(15)}.`), 'One short sentence.');
+  assert.equal(by(`${'A much longer one '.repeat(15)}.`), '');
+  const title = 'Ghana trains 35 university students to assess yellow fever vaccination coverage';
+  const who = by(`${title} someone@example.org Mon, 21/12/2026 - 14:01`, title);
+  assert.equal(who, '');
+  assert.doesNotMatch(by('Write to someone@example.org for more. The team planted trees.'), /@/);
+});
+
+test('author: a person, or nobody', () => {
+  assert.equal(authorName('Andy Corbley', 'Good News Network'), 'Andy Corbley');
+  for (const no of ['', 'admin', 'Mongabay Latam', 'Editorial Team', 'someone@example.org']) assert.equal(authorName(no, 'X'), null, no);
 });
 
 test('dates with Spanish month names', () => {
@@ -76,12 +95,29 @@ test('place: only what the text says, otherwise null', () => {
   assert.equal(place('Lutador abre mão de título e viagem à Espanha para homenagear seu mestre'), null);
   // The excerpt's place is dropped when the headline points elsewhere
   assert.equal(place('Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation', 'The family from the United Kingdom'), null);
-  assert.equal(place('Climate Adaptation Funding for East Africa Gets a $35 Million Boost', 'drought-resilient farming in Rwanda'), null);
+  assert.equal(place('Climate Adaptation Funding for East Africa Gets a $35 Million Boost', 'drought-resilient farming in Rwanda'), 'Rwanda');
   assert.equal(place('Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo', 'o Brasil voltou ao topo'), 'Hawaii');
   // Longer names win over the shorter names inside them
   assert.equal(detectPlace('Trail opens in New Mexico', '').country, 'United States');
   assert.equal(detectPlace('Maternal and Child Healthcare in Niger State', '').country, 'Nigeria');
   assert.equal(detectPlace('Forest saved in Papua New Guinea', '').region, 'Oceania');
+});
+
+test('region: the headline first, with continents, cities and nationalities', () => {
+  const region = (t, e = '') => detectPlace(t, e)?.region ?? null;
+  assert.equal(region('Electric vehicles are now outselling gasoline cars in Europe'), 'Europe');
+  assert.equal(region('Cientistas ajudam coalas a ter filhotes, repovoam parque e eles já são 25, após 20 anos'), 'Oceania');
+  assert.equal(region('Growing Food Under Solar Panels: Swedish Broccoli Trial Shows Promise'), 'Europe');
+  assert.equal(region('Restoring Forests in the Andes Mountains Brings Back Bears, Birds, and Water for Millions'), 'Latin America');
+  assert.equal(region('Singing Amazon Driver Receives More than $5,000 After Viral Video'), null);
+});
+
+test('topic: wildlife is nature, giving is kindness, figures of speech are neither', () => {
+  const is = (topic, title) => assert.equal(detectTopic(title, ''), topic, title);
+  is('nature', 'Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world');
+  is('nature', 'Comunidades indígenas y campesinas conservan 2000 hectáreas de páramo para ayudar a enfrentar el cambio climático');
+  is('kindness', 'They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000');
+  is('kindness', "Tennessee Fan Raises $21,000 to Fill Rival Team's Children's Hospital With Christmas Gifts");
 });
 
 test('topic: best keyword match, community by default', () => {

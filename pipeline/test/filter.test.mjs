@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { RULES, checkLink, concrete, fresh, goodOutcome, noAdvert, noBait, noHarm, noRoundup, notDuplicate, runRules, similarTitles, sourceLink } from '../filter.mjs';
+import { RULES, checkLink, concrete, fresh, goodOutcome, noAdvert, noBait, noHarm, noPromo, noRoundup, notDuplicate, runRules, similarTitles, sourceLink } from '../filter.mjs';
 import { NOW, items, real } from './helpers.mjs';
 
 // Runs one rule over real headlines that must pass and must fail.
@@ -60,6 +60,15 @@ test('no-bait: shouting and the phrases named in the brief', () => {
 headlines('no-advert', noAdvert, {
   pass: ['Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity', 'MacKenzie Scott Donates Record $1 Billion to Feeding America', 'Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars'],
   fail: ['Host gifts, decoded: gifts to bring and gifts to ditch this season', 'What to look for in a trusted casino before you start playing', 'Hot stuff: The best outdoor gear of 2026', 'Into the heat: Kathmandu expands its XT Series to cover all-year hiking'],
+});
+headlines('no-promo: press releases, pitches and business profiles', noPromo, {
+  pass: ['Cadela Stella volta ao Recife pela Azul após tratamento contra câncer em SP', 'Delacour’s Langur Conservation Gets a Boost as One Vietnamese Forest Wins Protection', '49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business', 'Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54',
+    'This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss', 'This AI Model Spots Hidden Risk Of Disability In Older Heart Failure Patients', 'Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir', 'MacKenzie Scott Donates Record $1 Billion to Feeding America'],
+  fail: ['Inspired by the 2001 Gujarat Earthquake, He Built a Startup to Strengthen India’s Space Capabilities', 'Uganda launches construction of FMD vaccine plant, targets 45 million doses annually', 'SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First Two Facilities',
+    'This food packaging breaks down like an orange peel, and it’s made from seaweed', 'SANBI opens year-round garden and zoo access to international visitors', 'Cambridge researchers awarded European Research Council mid-career grants', 'EIB Climate Adaptation Investment in Europe Set to Double by 2030'],
+});
+test('no-promo: a plug named only in the page address', () => {
+  assert.ok(!noPromo(real('At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink', 'https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779')).pass);
 });
 test('no-advert: an outlet writing about itself, and donation appeals in the summary', () => {
   const t = 'Mongabay conquista Prêmio ARI/Banrisul com série sobre mercúrio na Amazônia';

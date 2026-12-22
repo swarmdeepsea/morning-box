@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { balance, captionsFor, mergeStories, refresh } from '../build.mjs';
+import { dropRemoved } from '../removed.mjs';
 import { NOW, items, rss } from './helpers.mjs';
 
 const days = (n) => new Date(NOW.getTime() + n * 864e5);
@@ -45,6 +46,7 @@ test('captionsFor: 2 or 3 captions, only words from the title and summary', () =
     assert.equal(c[0], s.title);
     for (const line of c.slice(1)) assert.ok(flat(s.excerpt).includes(flat(line)) || line === `Reported by ${s.source}`, line);
     assert.ok(c.slice(1).every((x) => x.length <= 200));
+    assert.ok(c.slice(1).every((x) => x.startsWith('Reported by') || /[.!?][”’"')]*$/.test(x)), `cut sentence: ${c.slice(1)}`);
   }
   const thin = items.find((s) => !s.excerpt);
   assert.equal(captionsFor(thin).length, 2);
@@ -83,6 +85,23 @@ test('refresh: one feed down is reported and loses nothing', async () => {
   const two = await run({ down: ['Good News Network'] }, one);
   assert.equal(two.feeds.find((f) => f.name === 'Good News Network').ok, false);
   assert.deepEqual(ids(two.stories), ids(one.stories));
+});
+
+test('removed.json: a story goes, does not come back, and is not named under others', async () => {
+  const one = await run(), [gone, other] = one.stories;
+  const removed = [{ url: gone.url, date: '2026-12-22', reason: 'Asked by the publisher' }];
+  const two = await refresh({ sources, fetchImpl: network(), now: NOW, pauseMs: 0, engine: async () => null, stories: one.stories, rejected: one.rejected, today: one.today, removed });
+  assert.equal(two.stories.length, one.stories.length - 1);
+  assert.ok(![...two.stories, ...two.grouped, ...two.rejected].some((s) => s.id === gone.id) && !two.today.ids.includes(gone.id));
+  const also = { ...other, alsoReportedBy: [{ source: gone.source, title: gone.title, url: gone.url }] };
+  assert.deepEqual(dropRemoved([gone, also], removed)[0].alsoReportedBy, []);
+  assert.equal(dropRemoved([gone], [{ slug: gone.slug }]).length, 0);
+});
+
+test('refresh: a source that forbids translation keeps its own words', async () => {
+  const own = sources.map((s) => ({ ...s, language: 'pt', translate: false }));
+  const out = await refresh({ sources: own, fetchImpl: network(), now: NOW, pauseMs: 0, engine: async () => assert.fail('must not translate') });
+  assert.ok(out.stories.length > 30 && out.stories.every((s) => !s.translation && s.captions[0] === s.title));
 });
 
 test('refresh: a dead source link is rejected with its reason', async () => {

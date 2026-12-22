@@ -3,6 +3,8 @@
 // Names that are also common words or people's names (Georgia, Jordan, Chad, Turkey, Guinea...)
 // are only accepted after a word like "in" or "from": see STRICT.
 
+import { sentences } from './text.mjs';
+
 const COUNTRIES = `
 DZ|Algeria,Argelia|28|3|Africa
 AO|Angola|-12.5|18.5|Africa
@@ -246,6 +248,7 @@ Bihar|IN|25.1|85.31
 Jharkhand|IN|23.61|85.28
 Uttar Pradesh|IN|26.85|80.95
 Uttarakhand|IN|30.07|79.02
+Kashmir,Kashmiri|IN|34.08|74.8
 Himachal Pradesh,Himachal|IN|31.1|77.17
 Madhya Pradesh|IN|22.97|78.66
 Andhra Pradesh|IN|15.91|79.74
@@ -285,6 +288,8 @@ London|GB|51.51|-0.13
 England,Inglaterra|GB|52.36|-1.17
 Scotland,Escócia,Escocia|GB|56.49|-4.2
 Wales|GB|52.13|-3.78
+Caithness,Dunnet Burn|GB|58.6|-3.35
+Cambridge|GB|52.2|0.12
 Northern Ireland|GB|54.79|-6.49
 Manchester|GB|53.48|-2.24
 Liverpool|GB|53.41|-2.98
@@ -404,6 +409,7 @@ North Dakota|US|47.5|-100.5
 Ohio|US|40.3|-82.8
 Oklahoma|US|35.6|-97.5
 Oregon|US|43.9|-120.6
+Portland|US|45.52|-122.68
 Pennsylvania|US|40.9|-77.8
 Rhode Island|US|41.7|-71.6
 South Carolina|US|33.9|-80.9
@@ -487,30 +493,61 @@ const PEOPLE = {
   Sweden: 'Swedish', Norway: 'Norwegian', Denmark: 'Danish', Netherlands: 'Dutch', Switzerland: 'Swiss', Ireland: 'Irish', 'New Zealand': 'Kiwi', Palestine: 'Palestinian', Israel: 'Israeli', Ukraine: 'Ukrainian',
 };
 const peopleRe = Object.entries(PEOPLE).map(([country, re]) => [country, new RegExp(`(?<!\\p{L})(?:${re})(?!\\p{L})`, 'u')]);
-// The headline is about a whole region, or the excerpt is about somewhere the person no longer is.
-const WIDE = /\b(?:East|West|North|Southern|Central) Africa\b|\bAfrica\b|\bEurope\b|\bAsia\b|\bCaribbean\b|\b(?:Latin|South|Central) America\b|\bWorldwide\b|América Latina|Latinoamérica/u;
+// Continents and wide areas, in the languages of the feeds.
+const AREAS = {
+  Africa: "African?s?|África|african[oa]s?|Sahel|Serengeti|Congo Basin|Mount Elgon",
+  Asia: "Asian?s?|Ásia|asiátic[oa]s?|Himalayas?|Himalayan|Mekong|Middle East",
+  Europe: "Europe(?:ans?)?|Europa|europe[iu]?[ao]s?|Apennines?|Alps|Balkans?|Carpathians?|Mediterranean|Scandinavian?|Nordic|EU",
+  'Latin America': "(?:Latin|South|Central) America(?:ns?)?|América Latina|Latinoamérica|Caribbean|Caribe|Amazon(?! (?:[Dd]river|[Dd]elivery|[Ww]orker|Prime|[Ee]mployee|[Pp]ackage|[Ww]arehouse))|Amazonian|Amazônia|Amazonía|Andes|Andean|Orinoco|Patagonian?|Mayan",
+  'North America': "North America(?:ns?)?|New Yorkers|Appalachian?s?|Rocky Mountains|Great Lakes|Yellowstone|New England",
+  Oceania: "[Kk]oalas?|[Cc]oalas?|Oceania|Pacific Islands?|Outback|Great Barrier Reef|Aboriginal|Māori|Maori",
+};
+const areaRe = Object.entries(AREAS).map(([region, re]) => [region, new RegExp(`(?<![\\p{L}\\p{N}-])(?:${re})(?!\\p{L})`, 'u')]);
 const ELSEWHERE = /\babroad\b|no exterior|en el extranjero/iu;
-const excerptUnsure = (title, excerpt, country) => WIDE.test(title) || ELSEWHERE.test(excerpt)
-  || peopleRe.some(([c, re]) => c !== country && re.test(title));
 
-// Title first, then excerpt. Two different countries in the same text means we do not know: null.
-export function detectPlace(title, excerpt) {
-  for (const text of [title, excerpt]) {
-    const hits = findAll(text || '');
-    if (!hits.length) continue;
-    if (new Set(hits.map((h) => h.country)).size > 1) return null;
-    if (text !== title && excerptUnsure(title, excerpt, hits[0].country)) return null;
-    const local = [...new Map(hits.filter((h) => !h.isCountry).map((h) => [h.place, h])).values()];
-    const { place, country, lat, lon, region } = local.length === 1 ? local[0] : { ...hits[0], ...countryOf(hits[0].country) };
-    return { place, country, lat, lon, region };
+const only = (list) => { const set = new Set(list.filter(Boolean)); return set.size === 1 ? [...set][0] : null; };
+const peopleIn = (text) => peopleRe.filter(([, re]) => re.test(text)).map(([c]) => byName.get(c));
+
+function placeIn(text) {
+  const hits = findAll(text);
+  if (!hits.length || new Set(hits.map((h) => h.country)).size > 1) return { hits, place: null };
+  const local = [...new Map(hits.filter((h) => !h.isCountry).map((h) => [h.place, h])).values()];
+  const { place, country, lat, lon, region } = local.length === 1 ? local[0] : { ...hits[0], ...countryOf(hits[0].country) };
+  return { hits, place: { place, country, lat, lon, region } };
+}
+const regionOnly = (region) => (region ? { region, place: null, country: null, lat: null, lon: null } : null);
+
+/**
+ * Where a story happened. The headline always wins: a place, then a continent or area, then a nationality.
+ * Only when it names none of these is the summary read, sentence by sentence. Two countries in the same text mean
+ * the place is not known, but if both are in one region, the region is. Returns null when nothing is found.
+ */
+// "Gives up a trip to Spain", "turned down a Swiss job": named, but nothing happened there.
+const NOT_THERE = /\b(?:trips? to|flights? to|turn(?:s|ed)? down (?:an? )?|viagem (?:à|ao|para|pra|pro)(?: [ao])?|viaje a)\s*\p{Lu}\p{L}+/gu;
+
+export function detectPlace(rawTitle, rawSummary = '') {
+  const [title, summary] = [rawTitle, rawSummary].map((t) => t.replace(NOT_THERE, ' '));
+  const read = (text) => {
+    const { hits, place } = placeIn(text);
+    const areas = areaRe.filter(([, re]) => re.test(text)).map(([r]) => r);
+    if (place) return place;
+    if (hits.length) return regionOnly(only(hits.map((h) => h.region))) ?? { region: null };
+    return regionOnly(only(areas)) ?? regionOnly(only(peopleIn(text).map((c) => c?.region)));
+  };
+  const fromTitle = read(title);
+  const known = fromTitle?.region ? fromTitle : null;
+  // The headline says where, but not exactly: the summary may name the place, if it agrees.
+  for (const s of sentences(summary)) {
+    if (ELSEWHERE.test(s)) break;
+    const found = read(s);
+    if (!found?.region) continue;
+    if (!known) return found;
+    if (known.place) return known;
+    const people = peopleIn(title);
+    const agrees = people.length ? people.some((c) => c?.name === found.country) : found.region === known.region;
+    if (found.place && agrees) return found;
   }
-  return null;
+  return known;
 }
 const byName = new Map([...countries.values()].map((c) => [c.name, c]));
 const countryOf = (name) => { const c = byName.get(name); return { place: c.name, lat: c.lat, lon: c.lon }; };
-
-// "Australian ranch..." does not give a place, but one single nationality in the headline does give a region.
-export function regionOfPeople(title) {
-  const found = new Set(peopleRe.filter(([, re]) => re.test(title)).map(([c]) => c));
-  return found.size === 1 ? byName.get([...found][0])?.region ?? null : null;
-}

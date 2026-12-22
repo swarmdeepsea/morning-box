@@ -6,6 +6,7 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { countries, entries } from './gazetteer.mjs';
+import { sentences, wholeSentences } from './text.mjs';
 import { loadMarian } from './marian.mjs';
 
 export const LANGUAGES = { es: 'Spanish', pt: 'Portuguese' };
@@ -59,8 +60,7 @@ export function problemWith(original, english) {
 
 // "; vídeo" only tells the reader the publisher's page has a clip.
 const tidy = (s) => s.replace(/;\s*v[ií]deo\s*$/i, '').replace(/\s*\|\s*[^|]{3,40}$/, '').trim();
-export const sentences = (s) => s.split(/(?<=[.!?…]["”»)]?)(?<!\b(?:Dr|Mr|Mrs|Ms|St|Sr|Sra|No|vs|\p{Lu})\.)\s+(?=["“«¡¿(]?[\p{Lu}\d])/u)
-  .map((x) => x.trim()).filter((x) => /\p{L}/u.test(x));
+export { sentences };
 
 /** The default engine. Models load only when there is something new to translate. */
 export function localEngine() {
@@ -78,9 +78,10 @@ export function localEngine() {
  * `reviewed` is true only when every part was read and marked with `npm run review`, or corrected in `fixes`.
  * Until then the site shows the original headline, and the English only as a rough translation on the story page.
  * `cache` maps cacheKey -> { text, reviewed? } or { text: null, problem }. Each text is translated once, pass or fail.
+ * `keep` holds the names of sources whose terms forbid translations: their stories stay as published.
  * `fixes` maps story ids to corrected translations written after reading them, or to null to show the original.
  */
-export async function translateStories(stories, { cache = {}, fixes = {}, engine = localEngine(), log = () => {} } = {}) {
+export async function translateStories(stories, { cache = {}, fixes = {}, keep = new Set(), engine = localEngine(), log = () => {} } = {}) {
   const next = { ...cache };
   const one = async (text, language) => {
     const key = cacheKey(language, text);
@@ -103,10 +104,6 @@ export async function translateStories(stories, { cache = {}, fixes = {}, engine
       let english = await one(p, s.language);
       if (!english) continue;
       const key = cacheKey(s.language, p);
-      if (p.endsWith('…')) { // the feed cut this sentence short, so the English must look cut short too
-        english = `${english.replace(/[.…,;\s]+$/, '')}…`;
-        if (english.length < 45) continue;
-      }
       parts.push(english);
       used.push(key);
     }
@@ -116,13 +113,17 @@ export async function translateStories(stories, { cache = {}, fixes = {}, engine
   for (const s of stories) {
     if (!LANGUAGES[s.language]) { out.push(s); continue; }
     const { translation, ...rest } = s;
+    if (keep.has(s.source)) { out.push(rest); continue; }
     try {
       const fix = fixes[s.id];
       const title = fix === null ? null : fix?.title ?? await one(tidy(s.title), s.language);
       if (!title) { out.push(rest); continue; }
-      const used = [cacheKey(s.language, tidy(s.title))];
-      const excerpt = fix?.excerpt ?? await summary(s, used);
-      const reviewed = !!fix || used.every((k) => next[k].reviewed);
+      // What a correction covers has been read. Anything else counts only once it is marked as read.
+      const used = fix?.title ? [] : [cacheKey(s.language, tidy(s.title))];
+      const written = fix?.excerpt === undefined ? await summary(s, used) : wholeSentences(fix.excerpt, 400);
+      // The English never says more than the original shows.
+      const excerpt = sentences(written).slice(0, s.excerpt ? sentences(s.excerpt).length : 0).join(' ');
+      const reviewed = used.every((k) => next[k].reviewed);
       out.push({ ...rest, translation: { title, excerpt, from: s.language, reviewed, ...(fix && { corrected: true }) } });
     } catch (e) { // the model could not be loaded: keep the original, try again next time
       log(`translation unavailable: ${e.message}`);

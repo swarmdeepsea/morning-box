@@ -4,7 +4,7 @@ import { captionsFor } from '../build.mjs';
 import { chooseToday, scoreOf, updateToday } from '../today.mjs';
 import { items } from './helpers.mjs';
 
-const stories = items.map((s) => ({ ...s, language: 'en', topic: 'community', captions: captionsFor(s) }));
+const stories = items.map((s) => ({ ...s, excerpt: s.excerpt.length < 40 ? `${s.title}. ${s.excerpt}` : s.excerpt, language: 'en', topic: 'community', captions: captionsFor(s) }));
 const pick = (ids) => ids.map((id) => stories.find((s) => s.id === id));
 const most = (list, key) => Math.max(...Object.values(list.reduce((m, s) => ({ ...m, [s[key]]: (m[s[key]] ?? 0) + 1 }), {})));
 
@@ -55,12 +55,16 @@ test('the opener has somebody doing something, and a series title never opens', 
   }
 });
 
-test('an unreviewed translation never enters the seven, and leaves it if the flag goes away', () => {
-  const pt = (reviewed) => ({ ...say('Moradores usam panela para resgatar cachorrinha'), id: 'pt1', language: 'pt', topic: 'kindness', place: 'Paraguay', region: 'Latin America', translation: { title: 'Residents rescue a dog', excerpt: '', from: 'pt', reviewed } });
-  assert.ok(chooseToday([...stories, pt(true)], D).includes('pt1'));
-  assert.ok(!chooseToday([...stories, pt(false)], D).includes('pt1'));
-  const { translation, ...raw } = pt(false);
-  assert.ok(!chooseToday([...stories, raw], D).includes('pt1'));
-  const day = updateToday(null, [...stories, pt(true)], new Date(`${D}T05:00:00Z`));
-  assert.ok(!updateToday(day, [...stories, pt(false)], new Date(`${D}T08:00:00Z`)).ids.includes('pt1'));
+test('every one of the seven has a summary of 40 characters or more', () => {
+  for (const s of pick(chooseToday(stories, D))) assert.ok(s.excerpt.length >= 40, s.title);
+  const bare = say('Residents rescue a dog and her puppies during a flood', { excerpt: 'Too short.', topic: 'kindness', place: 'Paraguay' });
+  assert.ok(!chooseToday([...stories, bare], D).includes(bare.id));
+});
+
+test('at most two of the seven are shown in another language', () => {
+  const pt = (n, extra) => ({ ...say('Moradores usam panela para resgatar cachorrinha', { topic: 'kindness', place: 'Paraguay', region: ['Latin America', 'Asia', 'Africa', 'Europe'][n], source: `s${n}`, excerpt: 'O amor pelos animais fez moradores improvisarem um resgate.' }), id: `pt${n}`, language: 'pt', ...extra });
+  const four = [0, 1, 2, 3].map((n) => pt(n));
+  assert.equal(chooseToday([...stories, ...four.map((s) => ({ ...s, title: 'Residents protege a dog' }))], D).filter((id) => id.startsWith('pt')).length, 2);
+  const read = four.map((s) => ({ ...s, translation: { title: 'Residents rescue a dog', excerpt: 'Love for animals led residents to improvise a moving rescue.', from: 'pt', reviewed: true } }));
+  assert.ok(chooseToday([...stories, ...read], D).filter((id) => id.startsWith('pt')).length > 2, 'reviewed translations are shown in English');
 });

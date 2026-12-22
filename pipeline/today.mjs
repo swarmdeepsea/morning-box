@@ -10,7 +10,9 @@
 //   -4  business or a product launch
 //   -3  opens like a feature ("How", "Meet", "This", "The Architect Who")
 //   -3  alarming words ("fireball", "deadly"), even when it ends well
+//   -3  a summary about loss or illness, which the TV would show next
 //   -2  more than 7 days old
+// Only stories with a summary of 40 characters or more take part. At most 2 of the seven are shown in another language.
 // Seven are then taken from the top, spread over regions, sources and topics. A story under 4 points gets in only
 // if the day is too thin without it, and nothing repeats within 14 days while there are others.
 // The opener is the best one in which a person or an animal does something.
@@ -18,24 +20,28 @@ import { createHash } from 'node:crypto';
 import { words } from './fetch.mjs';
 
 export const SEVEN = 7;
-const RULES = 3; // raise when the scoring changes, so that today is chosen again
+const RULES = 5, MIN_SUMMARY = 40, MAX_ORIGINALS = 2; // raise when the scoring changes, so that today is chosen again
 const KEEP_DAYS = 14;
 const luck = (date, id) => createHash('sha256').update(`${date}:${id}`).digest('hex');
 
-const WHO = words(`man|men|woman|women|boy|boys|girl|girls|child|children|kid|kids|baby|babies|newborn|teen|teens|teenager|mom|mum|mother|dad|father|parents|grandmother|grandma|grandfather|grandson|granddaughter|couple|family|families|son|daughter|brother|sister|friend|friends|stranger|strangers|neighbor|neighbors|neighbour|neighbours|villagers|residents|volunteer|volunteers|student|students|teacher|nurse|doctor|doctors|driver|barber|farmer|farmers|firefighter|firefighters|responders|inmates|judge|singer|artist|fighter|fan|survivor|adventurer|officer|refugees|dog|dogs|puppy|puppies|pup|cat|cats|kitten|horse|cow|elephant|elephants|bear|bears|cub|koala|koalas|kangaroo|chimpanzee|dingo|whale|dolphin|turtle|turtles|bird|birds|owl|squirrel|lion|lions|tiger|tigers|penguin|penguins|otter|seal|olive ridley|\\d+-YO`, 'iu');
-const DOES = words(`rescue|rescues|rescued|save|saves|saved|help|helps|helped|build|builds|built|give|gives|gave|donate|donates|donated|raise|raises|raised|adopt|adopts|adopted|free|frees|freed|teach|teaches|taught|sew|sews|sewed|find|finds|found|turn|turns|turned|plant|plants|planted|clear|clears|cleared|stop|stops|stopped|sing|sings|sang|surprise|surprises|surprised|swim|swims|swam|outlives|outlived|survives|survived|honour|honours|honor|honors|create|creates|created|lead|leads|led|carry|carries|carried|lift|lifts|lifted|return|returns|returned|protect|protects|protected|restore|restores|restored|bring|brings|brought|share|shares|shared|recycle|recycles|recycled|feed|feeds|fed|fly|flies|flew|rush|rushes|rushed|cheer|cheers|cheered|walks|walked|reunites|reunited|receives|received|gets|get|flags|unite|unites|learned|won|wins|is born|become|becomes`, 'iu');
+const WHO = words(`man|men|woman|women|boy|boys|girl|girls|child|children|kid|kids|baby|babies|newborn|teen|teens|teenager|mom|mum|mother|dad|father|parents|grandmother|grandma|grandfather|grandson|granddaughter|couple|family|families|son|daughter|brother|sister|friend|friends|stranger|strangers|neighbor|neighbors|neighbour|neighbours|villagers|residents|volunteer|volunteers|student|students|teacher|nurse|doctor|doctors|driver|barber|farmer|farmers|firefighter|firefighters|responders|inmates|judge|singer|artist|fighter|fan|survivor|adventurer|officer|refugees|dog|dogs|puppy|puppies|pup|cat|cats|kitten|horse|cow|elephant|elephants|bear|bears|cub|koala|koalas|kangaroo|chimpanzee|dingo|whale|dolphin|turtle|turtles|bird|birds|owl|squirrel|lion|lions|tiger|tigers|penguin|penguins|otter|seal|olive ridley|\\d+-YO|indígenas|moradores|comunidades|comunidad|mulheres|mujeres|campesinas|crianças|niños|jaguar|yunco`, 'iu');
+const DOES = words(`rescue|rescues|rescued|save|saves|saved|help|helps|helped|build|builds|built|give|gives|gave|donate|donates|donated|raise|raises|raised|adopt|adopts|adopted|free|frees|freed|teach|teaches|taught|sew|sews|sewed|find|finds|found|turn|turns|turned|plant|plants|planted|clear|clears|cleared|stop|stops|stopped|sing|sings|sang|surprise|surprises|surprised|swim|swims|swam|outlives|outlived|survives|survived|honour|honours|honor|honors|create|creates|created|lead|leads|led|carry|carries|carried|lift|lifts|lifted|return|returns|returned|protect|protects|protected|restore|restores|restored|bring|brings|brought|share|shares|shared|recycle|recycles|recycled|feed|feeds|fed|fly|flies|flew|rush|rushes|rushed|cheer|cheers|cheered|walks|walked|reunites|reunited|receives|received|gets|get|flags|unite|unites|learned|won|wins|is born|become|becomes|protege|protegem|protegen|proteger|conservan|salva|salvam|salvan|transformaron|unem|vence|ajudam|ayudan`, 'iu');
 const POLICY = words(`policy|policies|law|bill|ban|bans|minister|ministry|government|governments|governor|senate|chamber|regulat\\p{L}*|court|framework|summit|COP\\d+|fund|funds|funding|funded|grant|grants|investment|invests|strategy|adaptation|resilience|resilient|SUS|runs for office|partners with|study|network`, 'iu');
 const BUSINESS = words(`business|businesses|startup|start-up|company|companies|crore|market|sales|selling|outselling|app|AI|platform|launch|launches|launched|product|device|boss|brand|commerciali[sz]e|award-winning|economy|livelihood|livelihoods`, 'iu');
 const ALARM = words(`fireball|explosion|trafficking|burning|deadly|deadliest|screams|killed|psychosis`, 'iu');
+const SAD = words(`lost|losing|died|dies|dead|death|killed|crisis|COVID-19|coronavirus|risk of dying|suffered|suffers`, 'iu');
 const ACTS = 'someone does something', GOOD = 4;
 
-/** The English headline, or nothing when the only English one is an unread machine translation. */
-const headline = (s) => (s.language === 'en' ? s.title : s.translation?.reviewed ? s.translation.title : null);
-export const eligible = (s) => !!headline(s);
+/** Shown in its own language: its publisher does not allow translations, or nobody has read the translation yet. */
+export const isOriginal = (s) => s.language !== 'en' && !s.translation?.reviewed;
+/** The headline that is scored. An unread translation is good enough to score by, though it is not shown. */
+const headline = (s) => s.translation?.title ?? s.title;
+const summary = (s) => (s.translation?.reviewed ? s.translation.excerpt : s.excerpt) ?? '';
+export const eligible = (s) => summary(s).length >= MIN_SUMMARY;
 
 /** Returns { score, why }, so a choice can always be explained. */
 export function scoreOf(s, date) {
-  const h = headline(s) ?? '', why = [];
+  const h = headline(s), why = [];
   const add = (points, reason, yes) => { if (yes) why.push([points, reason]); };
   add(3, 'kindness', s.topic === 'kindness');
   add(2, s.topic, s.topic === 'nature' || s.topic === 'community');
@@ -48,6 +54,7 @@ export function scoreOf(s, date) {
   add(-4, 'business', BUSINESS.test(h));
   add(-3, 'feature', /^\W*(?:how|why|what|meet|see|this|these|inside|at \d+|for \d+ years|from|in the|the (?:\w+ ){1,2}who)\b/i.test(h));
   add(-3, 'alarming', ALARM.test(h));
+  add(-3, 'sad summary', SAD.test(s.translation?.excerpt ?? s.excerpt ?? ''));
   add(-2, 'over a week old', (Date.parse(`${date}T23:59:59Z`) - Date.parse(s.published)) / 864e5 > 7);
   return { score: why.reduce((n, [p]) => n + p, 0), why };
 }
@@ -62,6 +69,7 @@ export function chooseToday(stories, date, avoid = new Set()) {
   for (const [perRegion, perSource, perTopic, least] of [[1, 1, 2, GOOD], [1, 1, 7, GOOD], [2, 1, 3, GOOD], [2, 2, 7, GOOD], [3, 2, 7, -50], [7, 2, 7, -Infinity]]) {
     for (const p of pool) {
       if (picked.length === SEVEN) break;
+      if (isOriginal(p.s) && picked.filter(({ s }) => isOriginal(s)).length >= MAX_ORIGINALS) continue;
       if (picked.includes(p) || p.score < least || count('region', p.s.region) >= perRegion || count('source', p.s.source) >= perSource || count('topic', p.s.topic) >= perTopic) continue;
       picked.push(p);
     }
