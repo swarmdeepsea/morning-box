@@ -44,7 +44,7 @@ test('captionsFor: 2 or 3 captions, only words from the title and summary', () =
     assert.ok(c.length === 2 || c.length === 3, s.title);
     assert.equal(c[0], s.title);
     for (const line of c.slice(1)) assert.ok(flat(s.excerpt).includes(flat(line)) || line === `Reported by ${s.source}`, line);
-    assert.ok(c.slice(1).every((x) => x.length <= 160));
+    assert.ok(c.slice(1).every((x) => x.length <= 200));
   }
   const thin = items.find((s) => !s.excerpt);
   assert.equal(captionsFor(thin).length, 2);

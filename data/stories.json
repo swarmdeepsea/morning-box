@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:53:16.433Z",
+ "generatedAt": "2026-12-22T13:17:35.711Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 40,
    "error": null,
-   "inBox": 8
+   "inBox": 6
   },
   {
    "name": "Happy Eco News",
@@ -119,7 +119,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 21
+   "inBox": 19
   },
   {
    "name": "Conexão Planeta",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 5
+   "inBox": 4
   },
   {
    "name": "Mongabay Brasil",
@@ -156,6 +156,62 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
+   "ok": true,
+   "items": 15,
+   "error": null,
+   "inBox": 1
+  },
+  {
+   "name": "University of Cambridge",
+   "url": "https://www.cam.ac.uk/news/feed",
+   "ok": true,
+   "items": 15,
+   "error": null,
+   "inBox": 3
+  },
+  {
+   "name": "UK Research and Innovation",
+   "url": "https://www.ukri.org/news/feed/",
+   "ok": true,
+   "items": 20,
+   "error": null,
+   "inBox": 2
+  },
+  {
+   "name": "WHO Africa",
+   "url": "https://www.afro.who.int/rss/featured-news.xml",
+   "ok": true,
+   "items": 20,
+   "error": null,
+   "inBox": 3
+  },
+  {
+   "name": "Farmers Review Africa",
+   "url": "https://farmersreviewafrica.com/feed/",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "inBox": 2
+  },
+  {
+   "name": "African Conservation Foundation",
+   "url": "https://africanconservation.org/feed/",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "inBox": 1
+  },
+  {
+   "name": "Space in Africa",
+   "url": "https://spaceinafrica.com/feed/",
+   "ok": true,
+   "items": 10,
+   "error": null,
+   "inBox": 1
+  },
+  {
+   "name": "SANBI",
+   "url": "https://www.sanbi.org/feed/",
    "ok": true,
    "items": 15,
    "error": null,
@@ -235,90 +291,11 @@
      "reason": "Names who or where (\"New York\") and what happened (\"Becomes\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "New York Becomes Second US City to Ban Surveillance Pricing",
-    "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in…",
-    "New York, United States. Source: Good News Network"
-   ]
-  },
-  {
-   "id": "7d34d917b945",
-   "slug": "senado-aprova-regulamentacao-da-profissao-de-brigadistas-florestais-7d34d9",
-   "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
-   "excerpt": "Uma vitória histórica para os homens e mulheres que arriscam a própria vida para salvar nossas florestas e nossos animais dos incêndios. O Senado aprovou nesta segunda-feira (21) o projeto que…",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
-   "source": "Só Notícia Boa",
-   "published": "2026-12-22T09:17:13.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"aprova\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Senado\") and what happened (\"aprova\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
-    "Uma vitória histórica para os homens e mulheres que arriscam a própria vida para salvar nossas florestas e nossos animais dos incêndios.",
-    "Source: Só Notícia Boa"
+    "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online",
+    "retailers after legislation passed in mid-December. Personalized or dynamic pricing is often…"
    ]
   },
   {
@@ -393,11 +370,10 @@
      "reason": "Names who or where (\"Maharashtra\") and what happened (\"Builds\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier",
-    "Reported by The Better India",
-    "Maharashtra, India. Source: The Better India"
+    "Reported by The Better India"
    ]
   },
   {
@@ -472,11 +448,96 @@
      "reason": "Names who or where (\"SUS\") and what happened (\"vai\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "SUS will offer 810 places on free doula courses to humanise births",
+    "excerpt": "Anyone who has been through a birth knows the difference it makes to have someone at your side, holding your hand, calming you and explaining each step. Now SUS will train more of these professionals: there will be 810 places in…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "SUS vai oferecer 810 vagas em cursos gratuitos de doulas para humanizar partos",
-    "Quem já acompanhou um parto sabe a diferença que faz ter alguém do lado, segurando a mão, acalmando e explicando cada etapa.",
-    "Source: Só Notícia Boa"
+    "SUS will offer 810 places on free doula courses to humanise births",
+    "Anyone who has been through a birth knows the difference it makes to have someone at your side, holding your hand,",
+    "calming you and explaining each step. Now SUS will train more of these professionals: there will be 810 places in…"
+   ]
+  },
+  {
+   "id": "3fd114f61af5",
+   "slug": "uganda-launches-construction-of-fmd-vaccine-plant-targets-45-million-3fd114",
+   "title": "Uganda launches construction of FMD vaccine plant, targets 45 million doses annually",
+   "excerpt": "Uganda has commenced construction of a Foot-and-Mouth Disease (FMD) vaccine manufacturing facility in Nakyesasa, Wakiso District, in a major move aimed at strengthening livestock health, reducing…",
+   "url": "https://farmersreviewafrica.com/uganda-launches-construction-of-fmd-vaccine-plant-targets-45-million-doses-annually/",
+   "source": "Farmers Review Africa",
+   "published": "2026-12-22T09:01:43.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Uganda",
+   "country": "Uganda",
+   "lat": 1,
+   "lon": 32,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"launches\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Uganda\") and what happened (\"launches\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Uganda launches construction of FMD vaccine plant, targets 45 million doses annually",
+    "Uganda has commenced construction of a Foot-and-Mouth Disease (FMD) vaccine manufacturing facility in Nakyesasa,",
+    "Wakiso District, in a major move aimed at strengthening livestock health, reducing…"
    ]
   },
   {
@@ -551,564 +612,11 @@
      "reason": "Names who or where (\"Argentina\") and what happened (\"Discovered\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
-    "New marine species discovered in Argentina total 57, plus five new genera, identified in two weeks from deep-sea samples collected in the…",
-    "Argentina. Source: Happy Eco News"
-   ]
-  },
-  {
-   "id": "64370e631da7",
-   "slug": "denmark-ending-mink-fur-farming-marks-a-turning-point-for-animal-64370e",
-   "title": "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
-   "excerpt": "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust.",
-   "url": "https://happyeconews.com/denmark-ending-mink-fur-farming/",
-   "source": "Happy Eco News",
-   "published": "2026-12-22T07:00:00.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "Denmark",
-   "country": "Denmark",
-   "lat": 56,
-   "lon": 10,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Denmark\") and what happened (\"Ending\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
-    "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust.",
-    "Denmark. Source: Happy Eco News"
-   ]
-  },
-  {
-   "id": "8979479fae37",
-   "slug": "instead-of-burning-dry-leaves-this-scientist-turns-them-into-fuel-for-897947",
-   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-   "excerpt": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there was…",
-   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-   "source": "The Better India",
-   "published": "2026-12-22T06:26:33.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Pune",
-   "country": "India",
-   "lat": 18.52,
-   "lon": 73.86,
-   "topic": "science",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-    "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of…",
-    "Pune, India. Source: The Better India"
-   ]
-  },
-  {
-   "id": "d927043116c1",
-   "slug": "scidar-partners-with-three-state-governments-to-revitalise-six-d92704",
-   "title": "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First Two Facilities",
-   "excerpt": "The commissioning milestones advance a five-year commitment to transforming six primary healthcare facilities across Kano, Nasarawa and Niger States through SCIDaR’s Adopt-a-PHC initiative. The…",
-   "url": "https://nigeriahealthwatch.com/articles/press-release/scidar-partners-with-three-state-governments-to-revitalise-six-primary-healthcare-centres-commissions-first-two-facilities/",
-   "source": "Nigeria Health Watch",
-   "published": "2026-12-22T05:40:30.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "Nigeria",
-   "country": "Nigeria",
-   "lat": 10,
-   "lon": 8,
-   "topic": "health",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Revitalise\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Nigeria\") and what happened (\"Partners\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First…",
-    "The commissioning milestones advance a five-year commitment to transforming six primary healthcare facilities across Kano, Nasarawa and…",
-    "Nigeria. Source: Nigeria Health Watch"
-   ]
-  },
-  {
-   "id": "18dacca868e0",
-   "slug": "ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-o-rancho-dos-18dacc",
-   "title": "Ursos Penélope e Pepito ganham novos nomes e seguem para o Rancho dos Gnomos",
-   "excerpt": "O sofrimento dos ursos-de-óculos Penélope e Pepito, no Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), finalmente acabou! Hoje (21) foi o último dia deles no recinto insalubre no qual…",
-   "url": "https://conexaoplaneta.com.br/blog/ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-novo-lar-no-rancho-dos-gnomos/",
-   "source": "Conexão Planeta",
-   "published": "2026-12-22T01:07:04.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"ganham\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Penélope\") and what happened (\"ganham\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Ursos Penélope e Pepito ganham novos nomes e seguem para o Rancho dos Gnomos",
-    "O sofrimento dos ursos-de-óculos Penélope e Pepito, no Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), finalmente acabou!",
-    "Source: Conexão Planeta"
-   ]
-  },
-  {
-   "id": "574ef6383b75",
-   "slug": "new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-574ef6",
-   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-   "excerpt": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying…",
-   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-   "source": "Mongabay",
-   "published": "2026-12-22T00:11:12.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Sulawesi",
-   "country": "Indonesia",
-   "lat": -1.85,
-   "lon": 120.53,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"New flying frog species\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-    "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a…",
-    "Sulawesi, Indonesia. Source: Mongabay"
-   ]
-  },
-  {
-   "id": "0c29fd3d5547",
-   "slug": "this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-0c29fd",
-   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-   "excerpt": "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from…",
-   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-   "source": "The Optimist Daily",
-   "published": "2026-12-22T00:00:31.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Canadian\") and what happened (\"breaks\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-    "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March.",
-    "Source: The Optimist Daily"
-   ]
-  },
-  {
-   "id": "8e7201c9a42e",
-   "slug": "combatting-trafficking-giant-african-rats-demonstrate-scent-detection-8e7201",
-   "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
-   "excerpt": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help…",
-   "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
-   "source": "Mongabay",
-   "published": "2026-12-21T21:03:42.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "California",
-   "country": "United States",
-   "lat": 37,
-   "lon": -120,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-21, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Combatting\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"California\") and what happened (\"demonstrate\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
-    "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from…",
-    "California, United States. Source: Mongabay"
+    "New marine species discovered in Argentina total 57, plus five new genera, identified in two weeks",
+    "from deep-sea samples collected in the Mar del Plata Canyon, including a horned sea cucumber named…"
    ]
   },
   {
@@ -1183,11 +691,497 @@
      "reason": "Names who or where (\"Paraguay\") and what happened (\"usam\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Residents use a cooking pot to rescue a dog and her puppies during a flood",
+    "excerpt": "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay, to improvise a moving rescue. They used a large pot to rescue the little dog and…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Moradores usam panela para resgatar cachorrinha e filhotes durante enchente; vídeo",
-    "O amor pelos animais fez moradores de Santaní, no departamento de San Pedro, no Paraguai, improvisarem um resgate daqueles que emocionam.",
-    "Paraguay. Source: Só Notícia Boa"
+    "Residents use a cooking pot to rescue a dog and her puppies during a flood",
+    "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay,",
+    "to improvise a moving rescue. They used a large pot to rescue the little dog and…"
+   ]
+  },
+  {
+   "id": "64370e631da7",
+   "slug": "denmark-ending-mink-fur-farming-marks-a-turning-point-for-animal-64370e",
+   "title": "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
+   "excerpt": "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust.",
+   "url": "https://happyeconews.com/denmark-ending-mink-fur-farming/",
+   "source": "Happy Eco News",
+   "published": "2026-12-22T07:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Denmark",
+   "country": "Denmark",
+   "lat": 56,
+   "lon": 10,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Denmark\") and what happened (\"Ending\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
+    "Denmark ending mink fur farming shows how planned phase-outs",
+    "can protect animals and give workers time to adjust."
+   ]
+  },
+  {
+   "id": "8979479fae37",
+   "slug": "instead-of-burning-dry-leaves-this-scientist-turns-them-into-fuel-for-897947",
+   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+   "excerpt": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there was…",
+   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+   "source": "The Better India",
+   "published": "2026-12-22T06:26:33.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Pune",
+   "country": "India",
+   "lat": 18.52,
+   "lon": 73.86,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+    "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar",
+    "sight on her way to school: fields of sugarcane stretching across the landscape. But there was…"
+   ]
+  },
+  {
+   "id": "d927043116c1",
+   "slug": "scidar-partners-with-three-state-governments-to-revitalise-six-d92704",
+   "title": "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First Two Facilities",
+   "excerpt": "The commissioning milestones advance a five-year commitment to transforming six primary healthcare facilities across Kano, Nasarawa and Niger States through SCIDaR’s Adopt-a-PHC initiative. The…",
+   "url": "https://nigeriahealthwatch.com/articles/press-release/scidar-partners-with-three-state-governments-to-revitalise-six-primary-healthcare-centres-commissions-first-two-facilities/",
+   "source": "Nigeria Health Watch",
+   "published": "2026-12-22T05:40:30.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Nigeria",
+   "country": "Nigeria",
+   "lat": 10,
+   "lon": 8,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Revitalise\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Nigeria\") and what happened (\"Partners\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First Two Facilities",
+    "The commissioning milestones advance a five-year commitment to transforming six primary healthcare",
+    "facilities across Kano, Nasarawa and Niger States through SCIDaR’s Adopt-a-PHC initiative. The…"
+   ]
+  },
+  {
+   "id": "18dacca868e0",
+   "slug": "ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-o-rancho-dos-18dacc",
+   "title": "Ursos Penélope e Pepito ganham novos nomes e seguem para o Rancho dos Gnomos",
+   "excerpt": "O sofrimento dos ursos-de-óculos Penélope e Pepito, no Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), finalmente acabou! Hoje (21) foi o último dia deles no recinto insalubre no qual…",
+   "url": "https://conexaoplaneta.com.br/blog/ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-novo-lar-no-rancho-dos-gnomos/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-22T01:07:04.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"ganham\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Penélope\") and what happened (\"ganham\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
+    "excerpt": "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over! Today (21) was their last day in the unhealthy enclosure in which…",
+    "from": "pt",
+    "corrected": true
+   },
+   "captions": [
+    "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
+    "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!",
+    "Today (21) was their last day in the unhealthy enclosure in which…"
+   ]
+  },
+  {
+   "id": "574ef6383b75",
+   "slug": "new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-574ef6",
+   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+   "excerpt": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying…",
+   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+   "source": "Mongabay",
+   "published": "2026-12-22T00:11:12.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Sulawesi",
+   "country": "Indonesia",
+   "lat": -1.85,
+   "lon": 120.53,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"New flying frog species\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+    "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays",
+    "its eggs in a jelly-like mass, a method not previously documented among the island’s flying…"
+   ]
+  },
+  {
+   "id": "0c29fd3d5547",
+   "slug": "this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-0c29fd",
+   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+   "excerpt": "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from…",
+   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-22T00:00:31.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Canadian\") and what happened (\"breaks\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+    "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March.",
+    "Alaagi, the Halifax company behind it, has 13 letters of intent from…"
    ]
   },
   {
@@ -1262,11 +1256,17 @@
      "reason": "Names who or where (\"United States\") and what happened (\"ganha\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Brazilian who learned English on YouTube wins R$ 2.3 million scholarship in the USA",
+    "excerpt": "Look how far this young Brazilian from a public school, who learned English on her own through YouTube, has come! At 17, Maria Fernanda Éssi, from Bahia, won a scholarship of more than R$ 2.3…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Brasileira que aprendeu inglês pelo YouTube ganha bolsa de R$ 2,3 milhões nos EUA",
-    "Olha aonde chegou essa jovem brasileira de escola pública que aprendeu inglês sozinha pelo YouTube!",
-    "United States. Source: Só Notícia Boa"
+    "Brazilian who learned English on YouTube wins R$ 2.3 million scholarship in the USA",
+    "Look how far this young Brazilian from a public school, who learned English on her own through YouTube, has come!",
+    "At 17, Maria Fernanda Éssi, from Bahia, won a scholarship of more than R$ 2.3…"
    ]
   },
   {
@@ -1341,11 +1341,17 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"volta\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Stella the dog flies home to Recife with Azul after cancer treatment in SP",
+    "excerpt": "Stella came home on her family's lap, inside the cabin, and the whole plane applauded. Stella the dog is returning home after finishing treatment in São Paulo and landing in Recife this…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Cadela Stella volta ao Recife pela Azul após tratamento contra câncer em SP",
-    "Stella voltou para casa no colo da família, dentro da cabine, e o avião inteiro aplaudiu.",
-    "Brazil. Source: Só Notícia Boa"
+    "Stella the dog flies home to Recife with Azul after cancer treatment in SP",
+    "Stella came home on her family's lap, inside the cabin, and the whole plane applauded.",
+    "Stella the dog is returning home after finishing treatment in São Paulo and landing in Recife this…"
    ]
   },
   {
@@ -1420,11 +1426,17 @@
      "reason": "Names who or where (\"United States\") and what happened (\"emociona\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Judge moved to tears as he frees innocent man after 19 years in prison in the USA",
+    "excerpt": "A moving scene of justice and humanity, just before Christmas. Judge Javier Bailey II did not hide his emotion as he overturned the conviction of Andrew Hayes, a man who spent 19 years in prison…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Juiz se emociona ao libertar inocente após 19 anos de prisão nos EUA",
-    "Uma cena emocionante de justiça e humanidade, às vésperas do Natal.",
-    "United States. Source: Só Notícia Boa"
+    "Judge moved to tears as he frees innocent man after 19 years in prison in the USA",
+    "A moving scene of justice and humanity, just before Christmas.",
+    "Judge Javier Bailey II did not hide his emotion as he overturned the conviction of Andrew Hayes, a man who spent 19 years in prison…"
    ]
   },
   {
@@ -1499,11 +1511,90 @@
      "reason": "Names who or where (\"She\") and what happened (\"Stop\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
-    "Think about the last time you laughed without holding back.",
-    "Source: The Better India"
+    "Think about the last time you laughed without holding back. Perhaps it was a friend's joke or an unexpected moment at work.",
+    "You laughed without measuring your voice or wondering whether you were…"
+   ]
+  },
+  {
+   "id": "8e7201c9a42e",
+   "slug": "combatting-trafficking-giant-african-rats-demonstrate-scent-detection-8e7201",
+   "title": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
+   "excerpt": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help…",
+   "url": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
+   "source": "Mongabay",
+   "published": "2026-12-21T21:03:42.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "California",
+   "country": "United States",
+   "lat": 37,
+   "lon": -120,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-21, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Combatting\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"California\") and what happened (\"demonstrate\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
+    "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained",
+    "to detect everything from landmines and tuberculosis to illegal wildlife products to help…"
    ]
   },
   {
@@ -1578,11 +1669,11 @@
      "reason": "Names who or where (\"neighbors\") and what happened (\"brought\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
     "In 2022, New Yorkers shared a meal on a city street.",
-    "Source: Good Good Good"
+    "Now 30 cities have hosted their own ‘longest table.’"
    ]
   },
   {
@@ -1657,11 +1748,11 @@
      "reason": "Names who or where (\"Ohio\") and what happened (\"Power\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-    "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its…",
-    "Ohio, United States. Source: Good News Network"
+    "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption",
+    "with a floating solar panel array on its reservoir. Generating the same amount of power with half the…"
    ]
   },
   {
@@ -1736,11 +1827,11 @@
      "reason": "Names who or where (\"Tanzania\") and what happened (\"turned\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
-    "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock.",
-    "Tanzania. Source: Mongabay"
+    "In the past two years, Normeshuki Senge lost nearly 50 of her livestock.",
+    "It was a moment that spurred her to focus a women’s finance support group she founded on grassland…"
    ]
   },
   {
@@ -1815,11 +1906,11 @@
      "reason": "Names who or where (\"Colorado\") and what happened (\"US\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Tiny Colorado shrew is the first new US land mammal named in 88 years",
     "For the first time in 88 years, scientists have named a new-to-science mammal from the United States.",
-    "Colorado, United States. Source: Mongabay"
+    "It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index…"
    ]
   },
   {
@@ -1894,11 +1985,90 @@
      "reason": "Names who or where (\"Galápagos\") and what happened (\"winning\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "How a Galápagos flycatcher is winning the battle against habitat loss",
-    "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to…",
-    "Galápagos, Ecuador. Source: Mongabay"
+    "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago,",
+    "in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population…"
+   ]
+  },
+  {
+   "id": "2573c09d2230",
+   "slug": "ghana-trains-35-university-students-to-assess-yellow-fever-2573c0",
+   "title": "Ghana trains 35 university students to assess yellow fever vaccination coverage",
+   "excerpt": "Ghana trains 35 university students to assess yellow fever vaccination coverage Mon, 21/12/2026 - 19:01 21 December 2026",
+   "url": "https://www.afro.who.int/countries/ghana/news/ghana-trains-35-university-students-assess-yellow-fever-vaccination-coverage",
+   "source": "WHO Africa",
+   "published": "2026-12-21T18:01:33.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Ghana",
+   "country": "Ghana",
+   "lat": 8,
+   "lon": -2,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-21, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"trains\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Ghana\") and what happened (\"trains\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Ghana trains 35 university students to assess yellow fever vaccination coverage",
+    "Ghana trains 35 university students to assess yellow fever vaccination",
+    "coverage Mon, 21/12/2026 - 19:01 21 December 2026"
    ]
   },
   {
@@ -1973,11 +2143,11 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Singing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-    "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and…",
-    "Source: Good News Network"
+    "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received",
+    "more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha…"
    ]
   },
   {
@@ -2052,11 +2222,11 @@
      "reason": "Names who or where (\"São Paulo\") and what happened (\"Help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
     "A barber in Brazil is helping children find the confidence to face the world again, one custom hairpiece at a time.",
-    "São Paulo, Brazil. Source: Good News Network"
+    "Behind the chair and scissors for 9 years down in São Paulo, Francisco Oliveira…"
    ]
   },
   {
@@ -2131,11 +2301,16 @@
      "reason": "Names who or where (\"Pantanal\") and what happened (\"protege\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
+    "excerpt": "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar (Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…",
+    "from": "es"
+   },
    "captions": [
-    "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor…",
-    "El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre para proteger al jaguar (Panthera onca) en el Pantanal, el…",
-    "Pantanal, Brazil. Source: Mongabay Latam"
+    "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
+    "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar",
+    "(Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…"
    ]
   },
   {
@@ -2210,11 +2385,17 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"aproxima\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "New platform brings science and conservation closer for almost 190,000 Brazilian species",
+    "excerpt": "Brazil now has a platform that gathers scientific information about almost 190,000 species of its biodiversity, in an effort to bring the knowledge produced by…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Nova plataforma aproxima ciência e conservação de quase 190 mil espécies brasileiras",
-    "O Brasil conta, agora, com uma plataforma que reúne informações científicas sobre quase 190 mil espécies da sua biodiversidade, em um…",
-    "Brazil. Source: Conexão Planeta"
+    "New platform brings science and conservation closer for almost 190,000 Brazilian species",
+    "Brazil now has a platform that gathers scientific information about almost 190,000",
+    "species of its biodiversity, in an effort to bring the knowledge produced by…"
    ]
   },
   {
@@ -2289,11 +2470,11 @@
      "reason": "Names who or where (\"Prague\") and what happened (\"Reproduces\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
     "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district.",
-    "Prague, Czech Republic. Source: Good News Network"
+    "Seven new designs joined five installations introduced last…"
    ]
   },
   {
@@ -2368,11 +2549,11 @@
      "reason": "Names who or where (\"Bihar\") and what happened (\"Turns\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
-    "When guests gathered for her daughter’s birthday in Bengaluru, Veena Devi wanted to serve them something familiar: thekua, gujiya and…",
-    "Bihar, India. Source: The Better India"
+    "When guests gathered for her daughter’s birthday in Bengaluru, Veena Devi wanted to serve them something familiar:",
+    "thekua, gujiya and namkeen made using recipes passed down by her mother-in-law…"
    ]
   },
   {
@@ -2447,11 +2628,89 @@
      "reason": "Names who or where (\"Kentucky\") and what happened (\"Rush\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Three Kentucky Inmates Rush Into Burning Home to Save Grandmother and Two Young Children",
-    "Reported by Sunny Skyz",
-    "Kentucky, United States. Source: Sunny Skyz"
+    "Reported by Sunny Skyz"
+   ]
+  },
+  {
+   "id": "45e0c2ca8c80",
+   "slug": "indian-scientists-register-first-indigenous-pig-breed-aim-to-harness-45e0c2",
+   "title": "Indian scientists register first indigenous pig breed, aim to harness its potential to boost livelihoods of smallholders",
+   "excerpt": "Indian scientists have made a significant breakthrough in livestock research after decoding the whole-genome sequence of the indigenous Ghoongroo pig (Sus scrofa), paving the way for improved…",
+   "url": "https://farmersreviewafrica.com/indian-scientists-register-first-indigenous-pig-breed-aim-to-harness-its-potential-to-boost-livelihoods-of-smallholders/",
+   "source": "Farmers Review Africa",
+   "published": "2026-12-21T12:30:03.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-21, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"first\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"scientists\") and what happened (\"breed\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Indian scientists register first indigenous pig breed, aim to harness its potential to boost livelihoods of smallholders",
+    "Indian scientists have made a significant breakthrough in livestock research after decoding",
+    "the whole-genome sequence of the indigenous Ghoongroo pig (Sus scrofa), paving the way for improved…"
    ]
   },
   {
@@ -2526,11 +2785,11 @@
      "reason": "Names who or where (\"Communities\") and what happened (\"Free\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "From 110 Villages to 26 Problem-Free Communities: An IAS Officer’s Push to Resolve Land Disputes",
     "For years, Peram Vijayakumari paid Rs 9,000 every month towards a debt she believed her family owed.",
-    "Source: The Better India"
+    "Yet the payments did not bring her any closer to settling it. Instead, she alleged, the amount…"
    ]
   },
   {
@@ -2605,11 +2864,11 @@
      "reason": "Names who or where (\"Australia\") and what happened (\"Recycles\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
     "An autistic resident of Australia’s capital has recycled over 1 million glass bottles and metal cans to raise money for charity.",
-    "Australia. Source: Good News Network"
+    "Through his social enterprise “RecycleAbilities,” Ryan Gilligan has…"
    ]
   },
   {
@@ -2684,11 +2943,17 @@
      "reason": "Names who or where (\"Ecuador\") and what happened (\"conservan\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Indigenous and farming communities conserve 2000 hectares of páramo to help face climate change in Ecuador",
+    "excerpt": "In the province of Cañar, in the Ecuadorian Andes, there are indigenous communities that for more than 30 years have been transforming the way they use and manage their territories to conserve the…",
+    "from": "es",
+    "corrected": true
+   },
    "captions": [
-    "Comunidades indígenas y campesinas conservan 2000 hectáreas de páramo para ayudar a enfrentar el cambio…",
-    "En la provincia del Cañar, en los Andes ecuatorianos, hay comunidades indígenas que desde hace más de 30 años transforman la manera en que…",
-    "Ecuador. Source: Mongabay Latam"
+    "Indigenous and farming communities conserve 2000 hectares of páramo to help face climate change in Ecuador",
+    "In the province of Cañar, in the Ecuadorian Andes, there are indigenous communities that for more",
+    "than 30 years have been transforming the way they use and manage their territories to conserve the…"
    ]
   },
   {
@@ -2763,11 +3028,11 @@
      "reason": "Names who or where (\"children\") and what happened (\"connecting\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A daily dose of nature: connecting children with the wild in the Central Apennines",
     "An environmental education initiative in the Central Apennines is helping children discover the joy of spending time in nature.",
-    "Source: Rewilding Europe"
+    "Bringing together rewilding practitioners and local paediatricians, it…"
    ]
   },
   {
@@ -2842,11 +3107,17 @@
      "reason": "Names who or where (\"Caio\") and what happened (\"abre\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Fighter gives up title and trip to Spain to honour his master",
+    "excerpt": "A lesson in gratitude, respect and humility on the mat! The fighter hands the title to his master: Caio Jardim, a Brazilian jiu-jitsu fighter, gave up competing for the title of champion and a…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Lutador abre mão de título e viagem à Espanha para homenagear seu mestre; vídeo",
-    "Uma lição de gratidão, respeito e humildade dentro do tatame!",
-    "Source: Só Notícia Boa"
+    "Fighter gives up title and trip to Spain to honour his master",
+    "A lesson in gratitude, respect and humility on the mat! The fighter hands the title to his master:",
+    "Caio Jardim, a Brazilian jiu-jitsu fighter, gave up competing for the title of champion and a…"
    ]
   },
   {
@@ -2921,11 +3192,11 @@
      "reason": "Names who or where (\"Bauchi\") and what happened (\"Saving\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A Rural Emergency Transport System is Saving Mothers and Babies in Bauchi",
-    "When a heavily pregnant Sadiya Abubakar attended an antenatal appointment a few months before giving birth, a healthcare worker told her…",
-    "Bauchi, Nigeria. Source: Nigeria Health Watch"
+    "When a heavily pregnant Sadiya Abubakar attended an antenatal appointment a few months before giving birth,",
+    "a healthcare worker told her about a new service offering expectant mothers free…"
    ]
   },
   {
@@ -3000,11 +3271,17 @@
      "reason": "Names who or where (\"jovem\") and what happened (\"sobrevive\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Black oncilla cub survives thanks to the care of a young Brazilian",
+    "excerpt": "A lesson in love and dedication to animals! The black oncilla survives after having difficulty feeding since birth and receiving weeks of intensive care in Maragogi, on the coast…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Oncinha-preta sobrevive graças a cuidados de jovem brasileiro; vídeo",
-    "Uma lição de amor e dedicação aos animais!",
-    "Source: Só Notícia Boa"
+    "Black oncilla cub survives thanks to the care of a young Brazilian",
+    "A lesson in love and dedication to animals!",
+    "The black oncilla survives after having difficulty feeding since birth and receiving weeks of intensive care in Maragogi, on the coast…"
    ]
   },
   {
@@ -3079,11 +3356,17 @@
      "reason": "Names who or where (\"Idosa\") and what happened (\"costura\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "103-year-old woman sews 150 comfort toys to give to nursery children at Christmas",
+    "excerpt": "What spirit and what a generous heart! Dona Elcy Assunção Padilha, 103, sews more than 150 comfort toys in under three months as presents for children at a public nursery.",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Idosa de 103 anos costura 150 naninhas para doar a crianças de creche no Natal",
-    "Que disposição e que coração generoso!",
-    "Source: Só Notícia Boa"
+    "103-year-old woman sews 150 comfort toys to give to nursery children at Christmas",
+    "What spirit and what a generous heart! Dona Elcy Assunção Padilha, 103,",
+    "sews more than 150 comfort toys in under three months as presents for children at a public nursery."
    ]
   },
   {
@@ -3158,11 +3441,16 @@
      "reason": "Names who or where (\"Menino\") and what happened (\"é\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
+    "excerpt": "The best Christmas present this boy could get! At 10, King, the boy gets family this Christmas, after spending about six years in the child care system.",
+    "from": "pt"
+   },
    "captions": [
-    "Menino que passou 6 anos à espera de adoção é adotado e terá família neste Natal; vídeo",
-    "O melhor presente de Natal que esse menino poderia receber!",
-    "Source: Só Notícia Boa"
+    "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
+    "The best Christmas present this boy could get!",
+    "At 10, King, the boy gets family this Christmas, after spending about six years in the child care system."
    ]
   },
   {
@@ -3237,11 +3525,16 @@
      "reason": "Names who or where (\"Oceano\") and what happened (\"nasce\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Baby is born on a plane and wins free air tickets until the age of 18",
+    "excerpt": "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean. So he won a present from the airline: an international trip for free a year until…",
+    "from": "pt"
+   },
    "captions": [
-    "Bebê nasce em avião e ganha passagens aéreas de graça até os 18 anos",
-    "Olha a sorte! Um bebê nasce dentro de um avião, enquanto a mãe atravessava o Oceano Atlântico.",
-    "Source: Só Notícia Boa"
+    "Baby is born on a plane and wins free air tickets until the age of 18",
+    "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean.",
+    "So he won a present from the airline: an international trip for free a year until…"
    ]
   },
   {
@@ -3316,11 +3609,16 @@
      "reason": "Names who or where (\"Italy\") and what happened (\"vence\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Lucas Pinheiro wins in Italy and expands world leadership in skiing",
+    "excerpt": "Lucas Pinheiro Braathen came down the mountain under rain, with little visibility, and yet no one was faster than him in Alta Badia, Italy.",
+    "from": "pt"
+   },
    "captions": [
-    "Lucas Pinheiro vence na Itália e amplia liderança mundial no esqui; vídeo",
-    "Lucas Pinheiro Braathen desceu a montanha debaixo de chuva, com pouca visibilidade, e mesmo assim ninguém foi mais rápido que ele em Alta…",
-    "Italy. Source: Só Notícia Boa"
+    "Lucas Pinheiro wins in Italy and expands world leadership in skiing",
+    "Lucas Pinheiro Braathen came down the mountain under rain,",
+    "with little visibility, and yet no one was faster than him in Alta Badia, Italy."
    ]
   },
   {
@@ -3395,11 +3693,15 @@
      "reason": "Names who or where (\"Indígenas\") and what happened (\"unem\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Indigenous and farmers unite to protect ecological corridor in MS",
+    "excerpt": "Young indigenous people, very attentive, accompany the conversation…",
+    "from": "pt"
+   },
    "captions": [
-    "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS",
-    "TERRA INDÍGENA KADIWÉU, MS — Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a…",
-    "Source: Mongabay Brasil"
+    "Indigenous and farmers unite to protect ecological corridor in MS",
+    "Young indigenous people, very attentive, accompany the conversation…"
    ]
   },
   {
@@ -3474,11 +3776,11 @@
      "reason": "Names who or where (\"Bogotá\") and what happened (\"Took\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "How Bogotá Took Back Its Streets With Paint and Plants",
     "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales.",
-    "Bogotá, Colombia. Source: Reasons to be Cheerful"
+    "In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed…"
    ]
   },
   {
@@ -3553,11 +3855,11 @@
      "reason": "Names who or where (\"Europe\") and what happened (\"Set\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "EIB Climate Adaptation Investment in Europe Set to Double by 2030",
-    "EIB climate adaptation investment in Europe brings together funding, guarantees, and expert advice to help communities prepare for…",
-    "Source: Happy Eco News"
+    "EIB climate adaptation investment in Europe brings together funding, guarantees,",
+    "and expert advice to help communities prepare for heatwaves, droughts, wildfires, and floods."
    ]
   },
   {
@@ -3632,11 +3934,11 @@
      "reason": "Names who or where (\"Taiwan\") and what happened (\"runs\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
-    "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre)…",
-    "Taiwan. Source: Mongabay"
+    "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office",
+    "to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for…"
    ]
   },
   {
@@ -3711,11 +4013,11 @@
      "reason": "Names who or where (\"Singaporean\") and what happened (\"Detects\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A New AI Model Detects Early Warning Signs Of Psychosis In Speech",
-    "An experimental framework developed by Singaporean researchers analyses underlying emotional cues in speech to identify young people at…",
-    "Source: Asian Scientist"
+    "An experimental framework developed by Singaporean researchers analyses underlying",
+    "emotional cues in speech to identify young people at ultra-high risk of psychosis."
    ]
   },
   {
@@ -3790,11 +4092,11 @@
      "reason": "Names who or where (\"Village\") and what happened (\"Take\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
-    "In some Indian villages, a person experiencing hallucinations, severe emotional distress or unusual behaviour may not immediately be…",
-    "Source: The Better India"
+    "In some Indian villages, a person experiencing hallucinations, severe emotional distress or unusual",
+    "behaviour may not immediately be recognised as someone who needs medical attention. Families might…"
    ]
   },
   {
@@ -3869,11 +4171,11 @@
      "reason": "Names who or where (\"Louis\") and what happened (\"Will\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Adventurer Will Kayak 300 Miles Across World’s Most Perilous Ocean Crossings to Fundraise for Dementia…",
-    "British adventurer Louis Alexander already holds three Guinness World Records, including one for running a marathon distance on all seven…",
-    "Source: Nice News"
+    "Adventurer Will Kayak 300 Miles Across World’s Most Perilous Ocean Crossings to Fundraise for Dementia Research",
+    "British adventurer Louis Alexander already holds three Guinness World Records,",
+    "including one for running a marathon distance on all seven continents and swimming a marathon in all seven seas. Now…"
    ]
   },
   {
@@ -3948,11 +4250,11 @@
      "reason": "Names who or where (\"Viking.\") and what happened (\"Found\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Human Jawbone Found on the Beach Believed to Belong to Viking",
     "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking.",
-    "Source: Good News Network"
+    "David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn…"
    ]
   },
   {
@@ -4027,11 +4329,11 @@
      "reason": "Names who or where (\"NASA’s\") and what happened (\"Made\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
     "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season.",
-    "Source: Good News Network"
+    "The seasonal showcase released Wednesday features four…"
    ]
   },
   {
@@ -4106,11 +4408,11 @@
      "reason": "Names who or where (\"Nigeria\") and what happened (\"Return\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "The Return: The Medical Doctors Rebuilding Healthcare in Nigeria",
     "Dr Emeka Momah practised medicine in the United States for about 10 years, running clinics and teaching at universities.",
-    "Nigeria. Source: Nigeria Health Watch"
+    "One evening, his last patient told him the community loved his work, “but you…"
    ]
   },
   {
@@ -4185,11 +4487,17 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"tira\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Baby has corn kernel removed from lung, smiles again and moves Brazil",
+    "excerpt": "Arthur Monteiro smiled again in his hospital bed, his little eyes shining for the camera: the baby who had corn removed from his lung after a journey of almost 4,000 kilometres is recovering in…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Bebê tira milho do pulmão, volta a sorrir e emociona o Brasil; vídeo",
-    "Arthur Monteiro voltou a sorrir na cama do hospital, com os olhinhos brilhando para a câmera: o bebê que tira milho do pulmão depois de…",
-    "Brazil. Source: Só Notícia Boa"
+    "Baby has corn kernel removed from lung, smiles again and moves Brazil",
+    "Arthur Monteiro smiled again in his hospital bed, his little eyes shining for the camera:",
+    "the baby who had corn removed from his lung after a journey of almost 4,000 kilometres is recovering in…"
    ]
   },
   {
@@ -4264,11 +4572,17 @@
      "reason": "Names who or where (\"England\") and what happened (\"mandou\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000",
+    "excerpt": "The room filled with teddy bears from wall to wall: the city of Plymouth, in England, asked for 570 bears for children in care and received more than 4,000 new soft toys for Christmas.",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Pediram 570 ursinhos para crianças sem família no Natal e cidade mandou 4 mil",
-    "A sala ficou cheia de ursinhos, de parede a parede: a cidade de Plymouth, na Inglaterra, pediu 570 ursinhos para crianças acolhidas e…",
-    "England, United Kingdom. Source: Só Notícia Boa"
+    "They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000",
+    "The room filled with teddy bears from wall to wall: the city of Plymouth, in England,",
+    "asked for 570 bears for children in care and received more than 4,000 new soft toys for Christmas."
    ]
   },
   {
@@ -4343,11 +4657,17 @@
      "reason": "Names who or where (\"Costa\") and what happened (\"tira\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Student with intellectual disability earns top marks for final Physics project",
+    "excerpt": "Josué Costa de Souza held his work in his hands, smiled for the photo and made history: the student with an intellectual disability got top marks defending his final degree project, and…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Aluno com deficiência intelectual tira nota máxima em TCC de Física",
-    "Josué Costa de Souza segurou o trabalho nas mãos, sorriu para a foto e fez história: o aluno com deficiência intelectual tirou nota máxima…",
-    "Source: Só Notícia Boa"
+    "Student with intellectual disability earns top marks for final Physics project",
+    "Josué Costa de Souza held his work in his hands, smiled for the photo and made history:",
+    "the student with an intellectual disability got top marks defending his final degree project, and…"
    ]
   },
   {
@@ -4422,11 +4742,17 @@
      "reason": "Names who or where (\"Hawaii\") and what happened (\"conquista\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Gabriel Medina wins fourth world surfing title in Hawaii",
+    "excerpt": "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing: Medina secured the fourth world title of his career this Saturday, 19 December, at Pipeline, in Hawaii, in…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo",
-    "Gabriel Medina saiu da água sorrindo e o Brasil voltou ao topo do surfe: Medina tetracampeão mundial garantiu o quarto título da carreira…",
-    "Hawaii, United States. Source: Só Notícia Boa"
+    "Gabriel Medina wins fourth world surfing title in Hawaii",
+    "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing:",
+    "Medina secured the fourth world title of his career this Saturday, 19 December, at Pipeline, in Hawaii, in…"
    ]
   },
   {
@@ -4501,11 +4827,11 @@
      "reason": "Names who or where (\"Japanese\") and what happened (\"Spots\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "This AI Model Spots Hidden Risk Of Disability In Older Heart Failure Patients",
-    "By combining clinical information with physical performance assessments, Japanese researchers have developed a model that predicts…",
-    "Source: Asian Scientist"
+    "By combining clinical information with physical performance assessments,",
+    "Japanese researchers have developed a model that predicts functional decline in older patients after hospital discharge."
    ]
   },
   {
@@ -4580,11 +4906,11 @@
      "reason": "Names who or where (\"Nagaland\") and what happened (\"Built\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
-    "“In Nagaland, you could have a former headhunter with traditional facial tattoos in one generation of a family, and a lead guitarist in a…",
-    "Source: The Better India"
+    "“In Nagaland, you could have a former headhunter with traditional facial tattoos in one generation of a family,",
+    "and a lead guitarist in a rock band two generations later,” says filmmaker Theja Rio…"
    ]
   },
   {
@@ -4659,11 +4985,11 @@
      "reason": "Names who or where (\"Goa\") and what happened (\"Keeps\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "'From My Oma to My Daughter': How One Goa Mum Keeps a 19th Century Christmas Tradition Alive",
-    "Picture a small boy in southern Germany in the 1880s, in the weeks before Christmas, asking the question every child asks every December…",
-    "Goa, India. Source: The Better India"
+    "Picture a small boy in southern Germany in the 1880s, in the weeks before Christmas,",
+    "asking the question every child asks every December: how many more days? His mother, a pastor’s wife in the town…"
    ]
   },
   {
@@ -4738,11 +5064,11 @@
      "reason": "Names who or where (\"American\") and what happened (\"Test\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
-    "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research.",
-    "Source: Good News Network"
+    "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show,",
+    "according to new research. The American engineer who developed the system says noise…"
    ]
   },
   {
@@ -4817,11 +5143,11 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"trains\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A community project trains women to become grassroots paralegals in Brazil",
-    "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal…",
-    "Brazil. Source: Global Voices"
+    "Inspired by community paralegal projects in other Latin American countries,",
+    "Brazilians created a program to train women on legal empowerment and how to ensure access to justice"
    ]
   },
   {
@@ -4896,11 +5222,15 @@
      "reason": "Names who or where (\"El Salvador\") and what happened (\"ayudó\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Andrés McKinley, the American who helped El Salvador say no to gold",
+    "excerpt": "The celebrations were planned before the law was passed.",
+    "from": "es"
+   },
    "captions": [
-    "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro",
-    "Los festejos estaban planeados antes de que se aprobara la ley.",
-    "El Salvador. Source: Mongabay Latam"
+    "Andrés McKinley, the American who helped El Salvador say no to gold",
+    "The celebrations were planned before the law was passed."
    ]
   },
   {
@@ -4975,11 +5305,16 @@
      "reason": "Names who or where (\"Costa Rica\") and what happened (\"transformaron\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
+    "excerpt": "“I had never taken the time [to observe] and take pictures of birds. See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…",
+    "from": "es"
+   },
    "captions": [
-    "Costa Rica: comunidades transformaron acueductos en aliados centrales para conservar el agua de un tercio…",
-    "“Yo nunca había sacado el rato [para observar] y tomar fotos de pájaros.",
-    "Costa Rica. Source: Mongabay Latam"
+    "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
+    "“I had never taken the time [to observe] and take pictures of birds.",
+    "See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…"
    ]
   },
   {
@@ -5054,90 +5389,17 @@
      "reason": "Names who or where (\"São Paulo\") and what happened (\"viram\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Rescued dogs become Christmas reindeer to cheer up children with cancer in SP",
+    "excerpt": "With a Santa hat, a Christmas bandana and a badge on his chest, Caramelo lay down on the hospital floor and gave the smile of someone who knows he came to brighten a life. Beside him, Nami…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Cães resgatados viram renas de Natal para alegrar crianças com câncer em SP",
-    "Com gorro de Papai Noel, bandana de Natal e crachá no peito, o Caramelo deitou no chão do hospital e abriu aquele sorriso de quem sabe que…",
-    "São Paulo, Brazil. Source: Só Notícia Boa"
-   ]
-  },
-  {
-   "id": "6000cd49d38e",
-   "slug": "bilionaria-mackenzie-scott-faz-doacao-de-r-6-1-bilhoes-para-combater-6000cd",
-   "title": "Bilionária MacKenzie Scott faz doação de R$ 6,1 bilhões para combater a fome nos EUA",
-   "excerpt": "Exemplo de generosidade! A escritora e bilionária norte-americana MacKenzie Scott fez uma doação equivalente a R$ 6,1 bilhões para combater a fome nos Estados Unidos, às vésperas do Natal. A doação…",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/19/mackenzie-scott-doa-bilhoes-combater-fome",
-   "source": "Só Notícia Boa",
-   "published": "2026-12-19T10:01:26.000Z",
-   "language": "pt",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "United States",
-   "country": "United States",
-   "lat": 38,
-   "lon": -97,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-19, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"combater\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"United States\") and what happened (\"faz\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Bilionária MacKenzie Scott faz doação de R$ 6,1 bilhões para combater a fome nos EUA",
-    "Exemplo de generosidade! A escritora e bilionária norte-americana MacKenzie Scott fez uma doação equivalente a R$ 6,1 bilhões para…",
-    "United States. Source: Só Notícia Boa"
+    "Rescued dogs become Christmas reindeer to cheer up children with cancer in SP",
+    "With a Santa hat, a Christmas bandana and a badge on his chest, Caramelo lay down on the hospital",
+    "floor and gave the smile of someone who knows he came to brighten a life. Beside him, Nami…"
    ]
   },
   {
@@ -5212,11 +5474,11 @@
      "reason": "Names who or where (\"Odisha\") and what happened (\"Refuse\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
-    "The scissors come out as she looks distressed.",
-    "Odisha, India. Source: The Better India"
+    "The scissors come out as she looks distressed. Pratima Parida, 60, is on her knees on the wet sand of Dublagadi beach,",
+    "one hand holding down a tangle of nylon, the other working a blade of the…"
    ]
   },
   {
@@ -5291,11 +5553,90 @@
      "reason": "Names who or where (\"Odisha\") and what happened (\"Turning\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
     "December is prime time at Debrigarh Wildlife Sanctuary.",
-    "Odisha, India. Source: The Better India"
+    "Winter brings more than 110 migratory bird species to the Hirakud wetland beside it, where a 2-km birding trail was opened during Wildlife…"
+   ]
+  },
+  {
+   "id": "3f92254998fe",
+   "slug": "south-sudan-moves-to-establish-its-first-space-science-laboratory-3f9225",
+   "title": "South Sudan Moves to Establish Its First Space Science Laboratory",
+   "excerpt": "South Sudan’s National Communication Authority (NCA) and the University of Juba have signed a memorandum of understanding to jointly establish…",
+   "url": "https://spaceinafrica.com/2026/12/18/south-sudan-moves-to-establish-its-first-space-science-laboratory/",
+   "source": "Space in Africa",
+   "published": "2026-12-18T23:44:14.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "South Sudan",
+   "country": "South Sudan",
+   "lat": 7,
+   "lon": 30,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-18, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"First\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"South Sudan\") and what happened (\"Moves\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "South Sudan Moves to Establish Its First Space Science Laboratory",
+    "South Sudan’s National Communication Authority (NCA) and the University",
+    "of Juba have signed a memorandum of understanding to jointly establish…"
    ]
   },
   {
@@ -5370,11 +5711,11 @@
      "reason": "Names who or where (\"India\") and what happened (\"Building\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "India Is Building One of the World’s Biggest Museums: “It’s About People and Rituals”",
-    "New Delhi hosts numerous museums, but the latest one headed to India’s capital city is a cut above in size and breadth, and not just…",
-    "India. Source: Nice News"
+    "New Delhi hosts numerous museums, but the latest one headed to India’s capital city is a cut above in size and breadth,",
+    "and not just compared to local institutions. With over 100,000 square meters…"
    ]
   },
   {
@@ -5449,11 +5790,17 @@
      "reason": "Names who or where (\"Roger\") and what happened (\"torna\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Roger becomes the first chimpanzee in the world to receive a pacemaker",
+    "excerpt": "In an unprecedented procedure, never before performed on a great ape, a chimpanzee had a pacemaker fitted to his heart. Without it, Roger, aged 35, was at risk of dying.",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Roger se torna primeiro chimpanzé do mundo a receber um marcapasso",
-    "Em um procedimento inédito, nunca antes realizado em um grande primata, um chimpanzé teve instalado em seu coração um marcapasso.",
-    "Source: Conexão Planeta"
+    "Roger becomes the first chimpanzee in the world to receive a pacemaker",
+    "In an unprecedented procedure, never before performed on a great ape, a chimpanzee had a pacemaker fitted to his heart.",
+    "Without it, Roger, aged 35, was at risk of dying."
    ]
   },
   {
@@ -5528,11 +5875,11 @@
      "reason": "Names who or where (\"Los Angeles\") and what happened (\"outlives\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Shelter dog outlives cancer prognosis by 7 years: ‘Proof that a diagnosis doesn’t define a pet’s future’",
     "Gibson arrived at a shelter in Los Angeles with just three months left to live.",
-    "Los Angeles, United States. Source: Good Good Good"
+    "After defying the odds, he’s still looking for a forever family."
    ]
   },
   {
@@ -5607,11 +5954,25 @@
      "reason": "Names who or where (\"Câmara\") and what happened (\"é\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies",
+    "excerpt": "It took two years, but finally, in the early hours of yesterday (17), the text proposing the regulation of the forest firefighter profession was approved in the Chamber of Deputies.",
+    "from": "pt",
+    "corrected": true
+   },
+   "alsoReportedBy": [
+    {
+     "source": "Só Notícia Boa",
+     "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
+     "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
+     "language": "pt"
+    }
+   ],
    "captions": [
-    "Brigadista florestal: projeto que regulamenta profissão é aprovado na Câmara dos Deputados",
-    "Demorou dois anos, mas, finalmente, na madrugada de ontem (17), o texto que propõe a regulamentação da profissão de brigadista florestal…",
-    "Source: Conexão Planeta"
+    "Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies",
+    "It took two years, but finally, in the early hours of yesterday (17),",
+    "the text proposing the regulation of the forest firefighter profession was approved in the Chamber of Deputies."
    ]
   },
   {
@@ -5686,11 +6047,11 @@
      "reason": "Names who or where (\"Woman\") and what happened (\"Made\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them",
-    "Enter a workshop in Srinagar’s Nowshera Zoonimar, and you will find what many consider one of the city’s biggest waste problems…",
-    "Source: The Better India"
+    "Enter a workshop in Srinagar’s Nowshera Zoonimar, and you will find what many consider one of the city’s",
+    "biggest waste problems transformed into something beautiful—products you can display in your…"
    ]
   },
   {
@@ -5765,11 +6126,11 @@
      "reason": "Names who or where (\"Colombian\") and what happened (\"Celebrated\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
-    "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities…",
-    "Source: Good News Network"
+    "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild,",
+    "as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty…"
    ]
   },
   {
@@ -5844,11 +6205,17 @@
      "reason": "Names who or where (\"Chile\") and what happened (\"vence\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "The yunco beats the European rabbit, an invasive species that had taken its home on Choros Island, Chile",
+    "excerpt": "On Choros Island, in Chile, the yunco population went from 300 breeding pairs in 1980 to 89 876 in 2024. In 2013 the eradication of the European rabbit was completed, an invasive species that…",
+    "from": "es",
+    "corrected": true
+   },
    "captions": [
-    "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile…",
-    "En la isla Choros, en Chile, la población del yunco pasó de 300 parejas reproductoras en 1980 a 89 876 en 2024.",
-    "Chile. Source: Mongabay Latam"
+    "The yunco beats the European rabbit, an invasive species that had taken its home on Choros Island, Chile",
+    "On Choros Island, in Chile, the yunco population went from 300 breeding pairs in 1980 to 89 876 in 2024.",
+    "In 2013 the eradication of the European rabbit was completed, an invasive species that…"
    ]
   },
   {
@@ -5860,8 +6227,8 @@
    "source": "Mongabay",
    "published": "2026-12-18T13:54:38.000Z",
    "language": "en",
-   "region": "Global",
-   "regionFrom": "source",
+   "region": "Asia",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -5923,11 +6290,11 @@
      "reason": "Names who or where (\"Sri\") and what happened (\"reducing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
-    "COLOMBO — For generations, Sri Lankan households have relied on the traditional lunu polkatta, a salt container made from a coconut shell.",
-    "Source: Mongabay"
+    "For generations, Sri Lankan households have relied on the traditional lunu polkatta,",
+    "a salt container made from a coconut shell. The salt pot was a regular item until containers made of…"
    ]
   },
   {
@@ -6002,11 +6369,10 @@
      "reason": "Names who or where (\"Tennessee\") and what happened (\"Raises\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Tennessee Fan Raises $21,000 to Fill Rival Team's Children's Hospital With Christmas Gifts",
-    "Reported by Sunny Skyz",
-    "Tennessee, United States. Source: Sunny Skyz"
+    "Reported by Sunny Skyz"
    ]
   },
   {
@@ -6081,11 +6447,11 @@
      "reason": "Names who or where (\"Peru\") and what happened (\"protect\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "In the Peruvian Andes, women farmers protect medicinal plants from mining",
-    "Yolanda Polo Campo navigates the páramo with ease.",
-    "Peru. Source: Mongabay"
+    "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem,",
+    "more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her…"
    ]
   },
   {
@@ -6160,11 +6526,11 @@
      "reason": "Names who or where (\"New Jersey\") and what happened (\"Lights\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
-    "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the…",
-    "New Jersey, United States. Source: Good News Network"
+    "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep",
+    "his employees earning during the off-season. For about 7 years, Ticked Off Mosquito pest control…"
    ]
   },
   {
@@ -6239,11 +6605,17 @@
      "reason": "Names who or where (\"Mendes\") and what happened (\"faz\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Singer surprises church with Ave Maria and moves the congregation",
+    "excerpt": "Luana Mendes was sitting on the church bench, in a white flowered dress with a microphone in her hand, when she began the Ave Maria and silence took over the parish of São José, in São Pedro, in…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Cantora faz surpresa, canta Ave Maria na igreja e emociona fiéis; vídeo",
-    "Luana Mendes estava sentada no banco da igreja, de vestido branco florido e microfone na mão, quando começou a Ave Maria na igreja e o…",
-    "Source: Só Notícia Boa"
+    "Singer surprises church with Ave Maria and moves the congregation",
+    "Luana Mendes was sitting on the church bench, in a white flowered dress with a microphone in her hand,",
+    "when she began the Ave Maria and silence took over the parish of São José, in São Pedro, in…"
    ]
   },
   {
@@ -6255,8 +6627,8 @@
    "source": "Mongabay",
    "published": "2026-12-18T10:00:31.000Z",
    "language": "en",
-   "region": "Global",
-   "regionFrom": "source",
+   "region": "Latin America",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -6318,11 +6690,11 @@
      "reason": "Names who or where (\"Candomblé\") and what happened (\"help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-    "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements…",
-    "Source: Mongabay"
+    "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions",
+    "and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as…"
    ]
   },
   {
@@ -6397,11 +6769,17 @@
      "reason": "Names who or where (\"pai\") and what happened (\"descobre\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Grandson finds 80-year-old grandmother's biological father and gives her a beautiful surprise",
+    "excerpt": "Mauro Marques Filho sat Dona Joana down in front of the family to show an unforgettable presentation: the moment the grandmother discovers her biological father after waiting 80 years for the answer.",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Neto descobre pai biológico da avó de 80 anos e faz surpresa linda; vídeo",
-    "Mauro Marques Filho sentou a dona Joana, diante da família para mostrar uma apresentação inesquecível: é quando a avó descobre o pai…",
-    "Source: Só Notícia Boa"
+    "Grandson finds 80-year-old grandmother's biological father and gives her a beautiful surprise",
+    "Mauro Marques Filho sat Dona Joana down in front of the family to show an unforgettable presentation:",
+    "the moment the grandmother discovers her biological father after waiting 80 years for the answer."
    ]
   },
   {
@@ -6476,11 +6854,11 @@
      "reason": "Names who or where (\"Vietnam\") and what happened (\"Gets\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Delacour’s Langur Conservation Gets a Boost as One Vietnamese Forest Wins Protection",
-    "Delacour’s langur conservation takes a major step as Vietnam protects Kim Bang forest, home to about 175 of the nearly 400 critically…",
-    "Vietnam. Source: Happy Eco News"
+    "Delacour’s langur conservation takes a major step as Vietnam protects Kim Bang forest,",
+    "home to about 175 of the nearly 400 critically endangered monkeys left in the wild."
    ]
   },
   {
@@ -6555,11 +6933,11 @@
      "reason": "Names who or where (\"Sumatra\") and what happened (\"win\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
-    "JAKARTA — Indonesia’s Supreme Court has ordered three pulpwood companies to protect and restore peatlands in their South Sumatra…",
-    "Sumatra, Indonesia. Source: Mongabay"
+    "Indonesia’s Supreme Court has ordered three pulpwood companies to protect and restore peatlands",
+    "in their South Sumatra concessions — a landmark ruling that holds them strictly liable for…"
    ]
   },
   {
@@ -6634,90 +7012,11 @@
      "reason": "Names who or where (\"Bangladesh\") and what happened (\"use\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
-    "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled…",
-    "Bangladesh. Source: Mongabay"
-   ]
-  },
-  {
-   "id": "472193690b09",
-   "slug": "filhote-de-dingo-fica-soterrado-em-toca-em-deserto-da-australia-e-e-472193",
-   "title": "Filhote de dingo fica soterrado em toca, em deserto da Austrália, e é salvo após uivos da mãe",
-   "excerpt": "Uma cena incomum no Deserto de Simpson, no interior da Austrália, terminou com um resgate emocionante. Ao perceber que um dingo (Canis lupus dingo) – canídeo selvagem – se comportava de maneira…",
-   "url": "https://conexaoplaneta.com.br/blog/filhote-de-dingo-fica-soterrado-em-toca-em-deserto-da-australia-e-e-salvo-apos-uivos-da-mae/",
-   "source": "Conexão Planeta",
-   "published": "2026-12-18T02:39:51.000Z",
-   "language": "pt",
-   "region": "Oceania",
-   "regionFrom": "story",
-   "place": "Australia",
-   "country": "Australia",
-   "lat": -27,
-   "lon": 133,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-18, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"salvo\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Australia\") and what happened (\"é\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Filhote de dingo fica soterrado em toca, em deserto da Austrália, e é salvo após uivos da mãe",
-    "Uma cena incomum no Deserto de Simpson, no interior da Austrália, terminou com um resgate emocionante.",
-    "Australia. Source: Conexão Planeta"
+    "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic",
+    "Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that…"
    ]
   },
   {
@@ -6792,11 +7091,10 @@
      "reason": "Names who or where (\"85-YO\") and what happened (\"Bring\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime",
-    "Reported by The Better India",
-    "Source: The Better India"
+    "Reported by The Better India"
    ]
   },
   {
@@ -6871,11 +7169,11 @@
      "reason": "Names who or where (\"Light\") and what happened (\"finds\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
     "Volunteering rates are at a record high.",
-    "Source: Good Good Good"
+    "Points of Light CEO Jennifer Sirangelo told Good Good Good that they want to double them."
    ]
   },
   {
@@ -6950,11 +7248,11 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"Connects\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
-    "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife…",
-    "Brazil. Source: Good News Network"
+    "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly",
+    "united an 8.6 million-acre wildlife corridor through the world’s largest wetland. 1,000 jaguars are…"
    ]
   },
   {
@@ -7029,11 +7327,11 @@
      "reason": "Names who or where (\"Pennsylvania\") and what happened (\"See\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
-    "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her.",
-    "Pennsylvania, United States. Source: Good News Network"
+    "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday,",
+    "they decided to make it up to her. For her 105th, they threw her a winter wonderland prom…"
    ]
   },
   {
@@ -7045,8 +7343,8 @@
    "source": "The Better India",
    "published": "2026-12-17T13:30:37.000Z",
    "language": "en",
-   "region": "Asia",
-   "regionFrom": "source",
+   "region": "Europe",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -7108,90 +7406,11 @@
      "reason": "Names who or where (\"Ambika\") and what happened (\"Turned\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
     "After years of studying architecture, Ambika Raina had the chance to build a career in Switzerland.",
-    "Source: The Better India"
-   ]
-  },
-  {
-   "id": "974d2e2e1f07",
-   "slug": "mother-dingo-leads-stranger-to-her-trapped-puppy-in-the-australian-974d2e",
-   "title": "Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert",
-   "excerpt": "",
-   "url": "https://www.sunnyskyz.com/good-news/6379/Mother-Dingo-Leads-Stranger-To-Her-Trapped-Puppy-In-The-Australian-Desert",
-   "source": "Sunny Skyz",
-   "published": "2026-12-17T13:00:00.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-17, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Mother\") and what happened (\"Leads\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert",
-    "Reported by Sunny Skyz",
-    "Source: Sunny Skyz"
+    "An internship at a firm in Zurich had opened up opportunities abroad for the young architect from…"
    ]
   },
   {
@@ -7266,11 +7485,11 @@
      "reason": "Names who or where (\"Bolivia\") and what happened (\"Reopen\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
-    "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia…",
-    "Bolivia. Source: Good News Network"
+    "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous",
+    "Andean imagery has reopened in Bolivia following an extensive restoration. Known as the “Sistine…"
    ]
   },
   {
@@ -7345,11 +7564,11 @@
      "reason": "Names who or where (\"Bengaluru\") and what happened (\"now have\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Both she and her street dog now have jobs",
-    "“Why are you spending your time raising a dog?” That’s what Rathnamma’s neighbours asked when she began training her street dog, Hana, in…",
-    "Bengaluru, India. Source: Village Square"
+    "“Why are you spending your time raising a dog?” That’s what Rathnamma’s neighbours asked when",
+    "she began training her street dog, Hana, in her village home in Ramanagara district, outside Bengaluru…"
    ]
   },
   {
@@ -7424,11 +7643,96 @@
      "reason": "Names who or where (\"Cientistas\") and what happened (\"ajudam\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Scientists help koalas have young and repopulate a park; there are now 25, after 20 years",
+    "excerpt": "Look what human help can do for nature! A group of researchers and animal rescue teams managed to bring life back to a nature reserve that had gone more than 20 years without…",
+    "from": "pt",
+    "corrected": true
+   },
    "captions": [
-    "Cientistas ajudam coalas a ter filhotes, repovoam parque e eles já são 25, após 20 anos",
-    "Olha o que a ajuda humana pode fazer pela natureza!",
-    "Source: Só Notícia Boa"
+    "Scientists help koalas have young and repopulate a park; there are now 25, after 20 years",
+    "Look what human help can do for nature! A group of researchers and animal rescue teams",
+    "managed to bring life back to a nature reserve that had gone more than 20 years without…"
+   ]
+  },
+  {
+   "id": "81c50357ab7a",
+   "slug": "pandemic-project-creates-unprecedented-view-of-englands-health-81c503",
+   "title": "Pandemic project creates unprecedented view of England’s health",
+   "excerpt": "Drawing on data from the entire population of England, researchers have mapped how thousands of pre-existing diseases shaped people’s risk of COVID-19. MRC",
+   "url": "https://www.ukri.org/news/pandemic-project-creates-unprecedented-view-of-englands-health/",
+   "source": "UK Research and Innovation",
+   "published": "2026-12-17T09:00:55.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "England",
+   "country": "United Kingdom",
+   "lat": 52.36,
+   "lon": -1.17,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-17, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"creates\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"England\") and what happened (\"creates\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Pandemic project creates unprecedented view of England’s health",
+    "Drawing on data from the entire population of England,",
+    "researchers have mapped how thousands of pre-existing diseases shaped people’s risk of COVID-19. MRC"
    ]
   },
   {
@@ -7503,11 +7807,11 @@
      "reason": "Names who or where (\"Montana\") and what happened (\"Takes\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Indigenous Climate Resilience Takes Root as Salish and Kootenai Tribes Piece Together Solutions Amid Funding…",
-    "Indigenous climate resilience guides the Confederated Salish and Kootenai Tribes in Montana even as federal funding for climate projects…",
-    "Montana, United States. Source: Happy Eco News"
+    "Indigenous Climate Resilience Takes Root as Salish and Kootenai Tribes Piece Together Solutions Amid Funding Cuts",
+    "Indigenous climate resilience guides the Confederated Salish and Kootenai Tribes",
+    "in Montana even as federal funding for climate projects becomes less reliable."
    ]
   },
   {
@@ -7582,11 +7886,11 @@
      "reason": "Names who or where (\"Shark\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Shark Trust Leads Work on Protecting Sharks from Overfishing Worldwide",
-    "Protecting sharks from overfishing worldwide drives the Shark Trust, a charity using science, citizen science, and policy work across more…",
-    "Source: Happy Eco News"
+    "Protecting sharks from overfishing worldwide drives the Shark Trust, a charity using science,",
+    "citizen science, and policy work across more than 100 nations since 1997."
    ]
   },
   {
@@ -7661,11 +7965,10 @@
      "reason": "Names who or where (\"Himachal Pradesh\") and what happened (\"Building\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "No Architecture Degree, No Cement: This Couple Spent 3 Years Building a Traditional Homestay in Himachal",
-    "Reported by The Better India",
-    "Himachal Pradesh, India. Source: The Better India"
+    "Reported by The Better India"
    ]
   },
   {
@@ -7740,11 +8043,11 @@
      "reason": "Names who or where (\"Sierra\") and what happened (\"show\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Lebanon and Sierra Leone show how free care cuts maternal mortality",
-    "Take the cost out of giving birth and more mothers survive.",
-    "Source: The Optimist Daily"
+    "Take the cost out of giving birth and more mothers survive. Lebanon and Sierra Leone,",
+    "two countries a continent apart with very different health systems, have both driven maternal mortality to…"
    ]
   },
   {
@@ -7819,11 +8122,11 @@
      "reason": "Names who or where (\"Canada\") and what happened (\"escaped\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
     "A baby kangaroo broke out of a horse stable in Quebec earlier this summer.",
-    "Canada. Source: Good Good Good"
+    "Now he’s got a new lease on life."
    ]
   },
   {
@@ -7898,11 +8201,11 @@
      "reason": "Names who or where (\"Nevada\") and what happened (\"Rescue\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
     "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada.",
-    "Nevada, United States. Source: Good News Network"
+    "9 people were ultimately treated for minor injuries, having just been led…"
    ]
   },
   {
@@ -7977,11 +8280,19 @@
      "reason": "Names who or where (\"MacKenzie\") and what happened (\"See\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "alsoReportedBy": [
+    {
+     "source": "Só Notícia Boa",
+     "title": "Bilionária MacKenzie Scott faz doação de R$ 6,1 bilhões para combater a fome nos EUA",
+     "url": "https://www.sonoticiaboa.com.br/2026/12/19/mackenzie-scott-doa-bilhoes-combater-fome",
+     "language": "pt"
+    }
+   ],
    "captions": [
     "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
-    "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way…",
-    "Source: Good News Network"
+    "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift",
+    "to Feeding America is coming their way, and many are already planning more food, deliveries and meals…"
    ]
   },
   {
@@ -8056,11 +8367,11 @@
      "reason": "Names who or where (\"Australia\") and what happened (\"Fallen\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
     "Childhood food allergy rates have decreased by almost one-third in Australia following changes to infant feeding guidelines a decade ago.",
-    "Australia. Source: Good News Network"
+    "Those guidelines recommended introducing common allergenic…"
    ]
   },
   {
@@ -8135,11 +8446,11 @@
      "reason": "Names who or where (\"Bihar\") and what happened (\"Kept\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar",
     "In Rampur village in Bihar’s Madhubani district, artisans bend, cut and paste golden strands of grass to create intricate wall hangings.",
-    "Bihar, India. Source: The Better India"
+    "The grass they work with is something many Indian families…"
    ]
   },
   {
@@ -8214,11 +8525,11 @@
      "reason": "Names who or where (\"Mizoram\") and what happened (\"records\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "A new fish species adds to a northeastern river’s biodiversity records",
-    "During a routine field survey in 2015, Lalramliana and his team came across a rather plain looking silver fish in Mizoram’s Kawlchaw…",
-    "Mizoram, India. Source: Mongabay India"
+    "During a routine field survey in 2015, Lalramliana and his team came across a rather plain looking silver fish in Mizoram’s Kawlchaw village.",
+    "Collected from the Kaladan river flowing through the…"
    ]
   },
   {
@@ -8230,8 +8541,8 @@
    "source": "Good News Network",
    "published": "2026-12-16T12:30:31.000Z",
    "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
+   "region": "Oceania",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -8293,11 +8604,11 @@
      "reason": "Names who or where (\"Family\") and what happened (\"Become\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
     "A former outback ranch teeming with endangered wildlife is set to be turned into a vast wildlife sanctuary.",
-    "Source: Good News Network"
+    "The conversion was made possible thanks to the largest sum of money ever donated by a UK…"
    ]
   },
   {
@@ -8372,11 +8683,11 @@
      "reason": "Names who or where (\"Kenya\") and what happened (\"Using\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local…",
-    "Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and dose their calves, according to eight Sabaot experts, who…",
-    "Kenya. Source: Happy Eco News"
+    "Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say",
+    "Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and dose their calves,",
+    "according to eight Sabaot experts, who described 35 plant species in a study calling for laboratory…"
    ]
   },
   {
@@ -8451,11 +8762,10 @@
      "reason": "Names who or where (\"Gujarat\") and what happened (\"See\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook",
-    "Reported by The Better India",
-    "Gujarat, India. Source: The Better India"
+    "Reported by The Better India"
    ]
   },
   {
@@ -8467,8 +8777,8 @@
    "source": "Happy Eco News",
    "published": "2026-12-16T07:00:00.000Z",
    "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
+   "region": "Europe",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -8530,11 +8840,11 @@
      "reason": "Names who or where (\"Trial\") and what happened (\"Growing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Growing Food Under Solar Panels: Swedish Broccoli Trial Shows Promise",
-    "A Swedish trial found that growing food under solar panels produced similar broccoli heads, a 25-day delay, and 447.6 kilowatt-hours of…",
-    "Source: Happy Eco News"
+    "A Swedish trial found that growing food under solar panels produced similar broccoli heads,",
+    "a 25-day delay, and 447.6 kilowatt-hours of power."
    ]
   },
   {
@@ -8609,11 +8919,11 @@
      "reason": "Names who or where (\"Researcher\") and what happened (\"Got\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "How an Ex-IIT Bombay Researcher’s 26 Paintings Got 200+ Students Talking About Climate Change",
     "In one of Tanmay Shah’s paintings, a farmer’s turban rests over a small green plant growing in a cracked, dry field.",
-    "Source: The Better India"
+    "In another, industrial structures appear within the body of a fish. A third shows…"
    ]
   },
   {
@@ -8688,11 +8998,11 @@
      "reason": "Names who or where (\"European\") and what happened (\"Will\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "New Euro Banknotes Will Be an Ode to the Continent’s Birds — See the Cash Makeover",
-    "Europe is banking on birds. This week, the European Central Bank revealed the designs for six new, bird-themed euro banknotes, featuring…",
-    "Source: Nice News"
+    "Europe is banking on birds. This week, the European Central Bank revealed the designs for six new,",
+    "bird-themed euro banknotes, featuring the wallcreeper, kingfisher, European bee-eater, white stork…"
    ]
   },
   {
@@ -8767,11 +9077,11 @@
      "reason": "Names who or where (\"Boston\") and what happened (\"Sing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "“Sing With Vinny”: Biker Dad Lifts Strangers’ Spirits by Blasting Pop Music on His Harley-Davidson",
     "He’s bearded, tattooed, and known to blast Spice Girls tunes as he steers his Harley-Davidson through the streets of Boston.",
-    "Boston, United States. Source: Nice News"
+    "Married father of four Vinny Fleury is a biker who proves that being cool…"
    ]
   },
   {
@@ -8846,11 +9156,11 @@
      "reason": "Names who or where (\"app\") and what happened (\"Award\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
-    "Lily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.",
-    "Source: Good Good Good"
+    "Lily Seay and Scott Krager were six months into dating",
+    "when a shared passion sparked the idea of a new app."
    ]
   },
   {
@@ -8925,11 +9235,11 @@
      "reason": "Names who or where (\"Teen\") and what happened (\"Gives\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
     "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking.",
-    "Source: Good News Network"
+    "Instead, he chose to feed and supply more than 300 people…"
    ]
   },
   {
@@ -9004,11 +9314,11 @@
      "reason": "Names who or where (\"Scientists\") and what happened (\"Help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
-    "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new…",
-    "Source: Good News Network"
+    "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco",
+    "plant a chance to turn over a new leaf by helping fight cancer rather than cause it. A team at…"
    ]
   },
   {
@@ -9083,11 +9393,11 @@
      "reason": "Names who or where (\"Guatemala\") and what happened (\"Follow\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
-    "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched Mayan tombs that could change how…",
-    "Guatemala. Source: Good News Network"
+    "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched",
+    "Mayan tombs that could change how they see that ancient civilization’s relationship with the…"
    ]
   },
   {
@@ -9162,11 +9472,10 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Clears\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Snowplow Driver Clears 50 Miles Through Blizzard to Get Newborn Baby to Hospital",
-    "Reported by Sunny Skyz",
-    "Source: Sunny Skyz"
+    "Reported by Sunny Skyz"
    ]
   },
   {
@@ -9241,11 +9550,25 @@
      "reason": "Names who or where (\"Mother\") and what happened (\"Help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "alsoReportedBy": [
+    {
+     "source": "Sunny Skyz",
+     "title": "Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert",
+     "url": "https://www.sunnyskyz.com/good-news/6379/Mother-Dingo-Leads-Stranger-To-Her-Trapped-Puppy-In-The-Australian-Desert",
+     "language": "en"
+    },
+    {
+     "source": "Conexão Planeta",
+     "title": "Filhote de dingo fica soterrado em toca, em deserto da Austrália, e é salvo após uivos da mãe",
+     "url": "https://conexaoplaneta.com.br/blog/filhote-de-dingo-fica-soterrado-em-toca-em-deserto-da-australia-e-e-salvo-apos-uivos-da-mae/",
+     "language": "pt"
+    }
+   ],
    "captions": [
     "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
     "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend.",
-    "Source: Good News Network"
+    "Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving…"
    ]
   },
   {
@@ -9320,11 +9643,10 @@
      "reason": "Names who or where (\"Kerala\") and what happened (\"Has Been\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "For 10 Years, This Kerala Grandmother Has Been Teaching Children to Write Their First Letters in Sand",
-    "Reported by The Better India",
-    "Kerala, India. Source: The Better India"
+    "Reported by The Better India"
    ]
   },
   {
@@ -9399,11 +9721,169 @@
      "reason": "Names who or where (\"Zambia\") and what happened (\"Take\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "In Zambia’s Mubuyu Community, Women Known as ‘Ba Nurse’ Take on Malaria",
-    "When Benhildah Nzala heard that a member of her community in Mubuyu, in Zambia’s Chikankata district, had developed a fever, she went to…",
-    "Zambia. Source: Nigeria Health Watch"
+    "When Benhildah Nzala heard that a member of her community in Mubuyu, in Zambia’s Chikankata district,",
+    "had developed a fever, she went to check on him. By the time she arrived, Juniaz Lwendo had been…"
+   ]
+  },
+  {
+   "id": "886a852dfcd5",
+   "slug": "ai-agents-help-cambridge-researchers-top-cosmology-competition-but-886a85",
+   "title": "AI agents help Cambridge researchers top cosmology competition – but only with human ‘steering’",
+   "excerpt": "Sarah Collins Tue, 12/15/2026 - 10:00 The researchers, from the University of Cambridge and ENS Paris, topped one of three leaderboards at the FAIR Universe competition, which challenged scientists…",
+   "url": "https://www.cam.ac.uk/research/news/ai-agents-help-cambridge-researchers-top-cosmology-competition-but-only-with-human-steering",
+   "source": "University of Cambridge",
+   "published": "2026-12-15T10:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Paris",
+   "country": "France",
+   "lat": 48.86,
+   "lon": 2.35,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-15, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"help\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Paris\") and what happened (\"help\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "AI agents help Cambridge researchers top cosmology competition – but only with human ‘steering’",
+    "Sarah Collins Tue, 12/15/2026 - 10:00 The researchers, from the University of Cambridge and ENS Paris,",
+    "topped one of three leaderboards at the FAIR Universe competition, which challenged scientists…"
+   ]
+  },
+  {
+   "id": "d7dd8c3e91f3",
+   "slug": "saving-a-forest-gardener-what-ebos-villagers-can-teach-us-about-d7dd8c",
+   "title": "Saving a forest gardener: what Ebo’s villagers can teach us about hornbill conservation",
+   "excerpt": "Cameroon already protects this rare forest bird by law, yet it is still widely hunted. A new study around the Ebo forest suggests that conservation will work better when it starts with the people…",
+   "url": "https://africanconservation.org/research-knowledge/saving-a-forest-gardener-what-ebos-villagers-can-teach-us-about-hornbill-conservation/",
+   "source": "African Conservation Foundation",
+   "published": "2026-12-15T09:29:15.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Cameroon",
+   "country": "Cameroon",
+   "lat": 6,
+   "lon": 12,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-15, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Saving\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Cameroon\") and what happened (\"Saving\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Saving a forest gardener: what Ebo’s villagers can teach us about hornbill conservation",
+    "Cameroon already protects this rare forest bird by law, yet it is still widely hunted.",
+    "A new study around the Ebo forest suggests that conservation will work better when it starts with the people…"
    ]
   },
   {
@@ -9478,11 +9958,11 @@
      "reason": "Names who or where (\"South Korea\") and what happened (\"Works\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "This Self-Cooling Film Works Like Sweat to Keep Electronics From Overheating",
-    "Self-cooling film from South Korea’s DGIST pulls moisture from the air to cool electronics by up to 18.2°C for over 12 hours, with no…",
-    "South Korea. Source: Happy Eco News"
+    "Self-cooling film from South Korea’s DGIST pulls moisture from the air to cool",
+    "electronics by up to 18.2°C for over 12 hours, with no electricity or added water."
    ]
   },
   {
@@ -9557,11 +10037,11 @@
      "reason": "Names who or where (\"COP\") and what happened (\"Get\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Animal Welfare and Biodiversity Get a Practical Policy Guide at UN Biodiversity Summit",
-    "At COP17, the World Federation for Animals launched guidance linking animal welfare and biodiversity through policy options on wildlife…",
-    "Source: Happy Eco News"
+    "At COP17, the World Federation for Animals launched guidance linking animal welfare and biodiversity",
+    "through policy options on wildlife trade, habitat connectivity, and farm animal welfare."
    ]
   },
   {
@@ -9636,11 +10116,11 @@
      "reason": "Names who or where (\"Maharashtra\") and what happened (\"Swims\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper",
     "“It was during my Master's that a professor asked me to paint something deeply personal and intimate.",
-    "Maharashtra, India. Source: The Better India"
+    "I drew upon memories of a pair of turtles that lived in our family well, illuminated by the glow…"
    ]
   },
   {
@@ -9715,11 +10195,11 @@
      "reason": "Names who or where (\"Tennessee\") and what happened (\"Gets\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
     "What happens when a viral content creator hits the streets in search of a simple act of kindness?",
-    "Tennessee, United States. Source: Good News Network"
+    "When he found one Tennessee mom, it meant $1,000 in cash, a year of rent, a new car and an…"
    ]
   },
   {
@@ -9794,11 +10274,11 @@
      "reason": "Names who or where (\"Comedy\") and what happened (\"Wins\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Squirrel’s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
-    "A 7-month-old great horned owl fledgling was knocked from its perch by a squirrel—and a photographer won the Comedy Wildlife Photography…",
-    "Source: Good News Network"
+    "A 7-month-old great horned owl fledgling was knocked from its perch by a squirrel—and a photographer",
+    "won the Comedy Wildlife Photography Awards for capturing an unbelievable still of the moment. “I…"
    ]
   },
   {
@@ -9873,11 +10353,11 @@
      "reason": "Names who or where (\"children\") and what happened (\"raised\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
-    "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
-    "Source: Good Good Good"
+    "The annual Holiday event mixes dancing, singing, comedy,",
+    "and live auctions all in the name of a good cause."
    ]
   },
   {
@@ -9952,11 +10432,90 @@
      "reason": "Names who or where (\"Idaho\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Off-Duty Plow Driver Leads Ambulance Carrying Newborn 50 Miles Through Idaho Snowstorm (WATCH)",
-    "“We cannot afford to stop or be stranded,” emergency medical personnel told veteran snowplow driver Deloy Kunz as they prepared to rush a…",
-    "Idaho, United States. Source: Good News Network"
+    "“We cannot afford to stop or be stranded,” emergency medical personnel told veteran snowplow driver",
+    "Deloy Kunz as they prepared to rush a newborn girl through an Idaho snowstorm. According to Cowboy…"
+   ]
+  },
+  {
+   "id": "8189a6587e8b",
+   "slug": "ksrelief-support-helps-bring-polio-vaccines-and-essential-health-8189a6",
+   "title": "KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+   "excerpt": "KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia Mon, 14/12/2026 - 16:42 14 December 2026",
+   "url": "https://www.afro.who.int/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children",
+   "source": "WHO Africa",
+   "published": "2026-12-14T15:42:59.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-14, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"helps\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"children\") and what happened (\"support\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+    "KSrelief support helps bring polio vaccines and essential health services to millions",
+    "of children across Africa and Asia Mon, 14/12/2026 - 16:42 14 December 2026"
    ]
   },
   {
@@ -10031,11 +10590,11 @@
      "reason": "Names who or where (\"Rajasthan\") and what happened (\"Helps\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
-    "At 20, Kuldeep Rot can build a life-size elephant out of discarded tyres, turn old pieces of iron into sculptures, and make sofas, tables…",
-    "Rajasthan, India. Source: The Better India"
+    "At 20, Kuldeep Rot can build a life-size elephant out of discarded tyres, turn old pieces of iron into sculptures,",
+    "and make sofas, tables and playground equipment from materials most people would…"
    ]
   },
   {
@@ -10110,11 +10669,11 @@
      "reason": "Names who or where (\"Brisbane\") and what happened (\"Flourish\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Koalas Flourish in Brisbane Park Again, After Given ‘A Safe Habitat with a Few Boys Around’",
-    "News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly…",
-    "Brisbane, Australia. Source: Good News Network"
+    "News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly simple.”",
+    "“If you give them a safe habitat with a few boys around…"
    ]
   },
   {
@@ -10189,11 +10748,10 @@
      "reason": "Names who or where (\"Couple\") and what happened (\"Adopt\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "After Losing Their Son, Couple in Their 70s Adopt Four Young Children Who Needed a Family",
-    "Reported by Sunny Skyz",
-    "Source: Sunny Skyz"
+    "Reported by Sunny Skyz"
    ]
   },
   {
@@ -10268,11 +10826,90 @@
      "reason": "Names who or where (\"Hyderabad\") and what happened (\"Builds\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Hyderabad Teen Builds Device To Help 10 Himalayan Villages Get Weather Updates Without Internet",
     "Before stepping out of the house, many of us check the weather on our phones.",
-    "Hyderabad, India. Source: The Better India"
+    "It helps us decide whether to carry an umbrella, postpone a journey or make outdoor plans for the weekend. Now, imagine…"
+   ]
+  },
+  {
+   "id": "00343d40b69a",
+   "slug": "motion-capture-creates-first-3d-movies-of-peoples-hearts-00343d",
+   "title": "Motion capture creates first 3D movies of people’s hearts",
+   "excerpt": "A Medical Research Council (MRC) study has used visual effects and AI to turn more than 78,000 people’s MRI scans into 3D movies of the heart in motion. MRC",
+   "url": "https://www.ukri.org/news/motion-capture-creates-first-3d-movies-of-peoples-hearts/",
+   "source": "UK Research and Innovation",
+   "published": "2026-12-14T10:00:26.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-14, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"creates\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Research\") and what happened (\"capture\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Motion capture creates first 3D movies of people’s hearts",
+    "A Medical Research Council (MRC) study has used visual effects and AI to turn",
+    "more than 78,000 people’s MRI scans into 3D movies of the heart in motion. MRC"
    ]
   },
   {
@@ -10347,11 +10984,11 @@
      "reason": "Names who or where (\"Bihar\") and what happened (\"Reserve\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
     "In the forests of West Champaran, Bihar, a tiger’s journey does not necessarily end at the edge of a protected forest.",
-    "Bihar, India. Source: The Better India"
+    "Beyond the trees and grasslands of Valmiki Tiger Reserve lies a larger…"
    ]
   },
   {
@@ -10426,11 +11063,11 @@
      "reason": "Names who or where (\"French Polynesia\") and what happened (\"Planted\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
-    "Coral gardening in French Polynesia grew from a backyard nursery in Mo’orea to 240,459 corals planted across three countries, with 58 to…",
-    "French Polynesia. Source: Happy Eco News"
+    "Coral gardening in French Polynesia grew from a backyard nursery in Mo’orea to 240,459 corals",
+    "planted across three countries, with 58 to 82 percent of planted corals surviving the 2024 bleaching…"
    ]
   },
   {
@@ -10505,11 +11142,11 @@
      "reason": "Names who or where (\"East\") and what happened (\"Funding\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Climate Adaptation Funding for East Africa Gets a $35 Million Boost",
-    "Climate adaptation funding for East Africa gets a $35 million boost as the Adaptation Fund backs cross-border resilience in the Mandera…",
-    "Source: Happy Eco News"
+    "Climate adaptation funding for East Africa gets a $35 million boost as the Adaptation Fund",
+    "backs cross-border resilience in the Mandera Triangle and drought-resilient farming in Rwanda."
    ]
   },
   {
@@ -10584,11 +11221,11 @@
      "reason": "Names who or where (\"Michigan\") and what happened (\"Planted\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "She Planted a Front-Yard Garden and Ended Up Growing a Community",
     "In 2023, I planted a cottage garden in my front yard in Grand Rapids, Michigan, simply because I wanted more flowers in my life.",
-    "Michigan, United States. Source: Good News Network"
+    "What I didn’t expect was how much it would change my relationship…"
    ]
   },
   {
@@ -10663,11 +11300,11 @@
      "reason": "Names who or where (\"California\") and what happened (\"Opens\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions",
     "For decades, highways have divided natural landscapes, isolating wildlife and threatening driver safety when animals try to migrate.",
-    "California, United States. Source: Good News Network"
+    "To mitigate the problem in a sensational way, California…"
    ]
   },
   {
@@ -10742,11 +11379,11 @@
      "reason": "Names who or where (\"North Carolina\") and what happened (\"Wins\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "NC Teacher Wins $309k in Historic 7-Night Win Streak on Wheel of Fortune–And Viewer at Home is Set to Win…",
-    "Wheel of Fortune contestant and North Carolina teacher Blake Roberson has made history on the TV game show with an unprecedented…",
-    "North Carolina, United States. Source: Good News Network"
+    "NC Teacher Wins $309k in Historic 7-Night Win Streak on Wheel of Fortune–And Viewer at Home is Set to Win the Same",
+    "Wheel of Fortune contestant and North Carolina teacher Blake Roberson has made history on the TV game",
+    "show with an unprecedented seven-night winning streak, taking home $309,820 in cash and prizes…"
    ]
   },
   {
@@ -10821,11 +11458,11 @@
      "reason": "Names who or where (\"Assam\") and what happened (\"Discover\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
     "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species.",
-    "Assam, India. Source: The Better India"
+    "52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores India’s…"
    ]
   },
   {
@@ -10900,11 +11537,11 @@
      "reason": "Names who or where (\"England\") and what happened (\"Increased\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers",
     "The freshwater fish populations in England’s rivers have increased over the past two decades, shows a new study.",
-    "England, United Kingdom. Source: Good News Network"
+    "Despite ongoing concerns about water pollution, researchers discovered the range of…"
    ]
   },
   {
@@ -10979,11 +11616,11 @@
      "reason": "Names who or where (\"Boy\") and what happened (\"Creates\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Blind Boy Creates First Track Records for 8-yo Age Group So Other Kids Could Set a Goal",
     "A young boy has made himself the fastest blind eight-year-old in the world—by organizing the first-ever timed events of their kind.",
-    "Source: Good News Network"
+    "Registered blind, Balthazar Winter ran four runs last weekend…"
    ]
   },
   {
@@ -11058,11 +11695,90 @@
      "reason": "Names who or where (\"app\") and what happened (\"brings\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who…",
+    "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
     "Someone left a pep talk. Someone else left a pizza order.",
-    "Source: Good Good Good"
+    "Ben Howdle’s new app is full of surprises and kindness."
+   ]
+  },
+  {
+   "id": "b2e12c8a37df",
+   "slug": "two-cambridge-led-hubs-win-more-than-28m-in-funding-to-develop-and-b2e12c",
+   "title": "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
+   "excerpt": "Anonymous (not verified) Fri, 12/11/2026 - 14:41 The TITAN Future Connectivity Hub, led by the University of Cambridge, has received more than £22m to design the next generation of secure and…",
+   "url": "https://www.cam.ac.uk/research/news/two-cambridge-led-hubs-win-more-than-ps28m-in-funding-to-develop-and-commercialise-secure-resilient",
+   "source": "University of Cambridge",
+   "published": "2026-12-11T14:41:53.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "United Kingdom",
+   "country": "United Kingdom",
+   "lat": 54,
+   "lon": -2,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-11, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"win\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United Kingdom\") and what happened (\"led\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
+    "Anonymous (not verified) Fri, 12/11/2026 - 14:41 The TITAN Future Connectivity Hub,",
+    "led by the University of Cambridge, has received more than £22m to design the next generation of secure and…"
    ]
   },
   {
@@ -11137,11 +11853,10 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Stops\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "UPS Driver Stops to Rescue Cat Trapped Upside Down in Thorn Bush, Despite Being Allergic to Cats",
-    "Reported by Sunny Skyz",
-    "Source: Sunny Skyz"
+    "Reported by Sunny Skyz"
    ]
   },
   {
@@ -11216,11 +11931,11 @@
      "reason": "Names who or where (\"Forest\") and what happened (\"Restoring\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Restoring Forests in the Andes Mountains Brings Back Bears, Birds, and Water for Millions",
-    "Global Forest Generation's Acción Andina is restoring forests in the Andes Mountains, planting more than 1.5 million native trees in Peru…",
-    "Source: Happy Eco News"
+    "Global Forest Generation's Acción Andina is restoring forests in the Andes Mountains,",
+    "planting more than 1.5 million native trees in Peru and Ecuador, and helping Andean bears and endangered birds…"
    ]
   },
   {
@@ -11295,11 +12010,11 @@
      "reason": "Names who or where (\"children\") and what happened (\"run\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "These children’s hospitals have something unexpected: Radio stations run by kids",
-    "It’s part of the foundation’s Give Happiness Campaign, which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns.",
-    "Source: Good Good Good"
+    "It’s part of the foundation’s Give Happiness Campaign,",
+    "which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns."
    ]
   },
   {
@@ -11374,11 +12089,11 @@
      "reason": "Names who or where (\"European\") and what happened (\"outselling\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Electric vehicles are now outselling gasoline cars in Europe",
-    "The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than…",
-    "Source: Good Good Good"
+    "The European Union has quietly crossed a threshold in its transition away from petrol:",
+    "More people bought fully electric cars than gasoline-only ones in the past year."
    ]
   },
   {
@@ -11453,11 +12168,10 @@
      "reason": "Names who or where (\"California\") and what happened (\"Thanks\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in…",
-    "Savage Lands’ latest song, “Blind Architects,” is now available to stream.",
-    "California, United States. Source: Good Good Good"
+    "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in California",
+    "Savage Lands’ latest song, “Blind Architects,” is now available to stream."
    ]
   },
   {
@@ -11532,11 +12246,90 @@
      "reason": "Names who or where (\"Assam\") and what happened (\"growing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "More swamp deer but fewer fawns in Manas’ growing population",
     "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park.",
-    "Assam, India. Source: Mongabay India"
+    "Its population has grown from 62 in 2017 to 174 in April 2023, according to a study published in Scientific…"
+   ]
+  },
+  {
+   "id": "96a33820a3e8",
+   "slug": "namibia-integration-protects-over-500-000-children-from-measles-96a338",
+   "title": "Namibia: integration protects over 500,000 children from measles, rubella and polio",
+   "excerpt": "Namibia: integration protects over 500,000 children from measles, rubella and polio Thu, 10/12/2026 - 12:43 10 December 2026",
+   "url": "https://www.afro.who.int/countries/namibia/news/namibia-integration-protects-over-500000-children-measles-rubella-and-polio",
+   "source": "WHO Africa",
+   "published": "2026-12-10T11:43:59.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Namibia",
+   "country": "Namibia",
+   "lat": -22,
+   "lon": 17,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-10, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"protects\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Namibia\") and what happened (\"protects\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Namibia: integration protects over 500,000 children from measles, rubella and polio",
+    "Namibia: integration protects over 500,000 children from measles,",
+    "rubella and polio Thu, 10/12/2026 - 12:43 10 December 2026"
    ]
   },
   {
@@ -11611,11 +12404,169 @@
      "reason": "Names who or where (\"Devi\") and what happened (\"Making\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Making a clean living, one soap bar at a time",
-    "Amuli Devi Garasia makes soaps at home in Amlipada village using neem, aloe vera, multani mitti (fuller’s earth), papaya, rose and lemon.",
-    "Source: Village Square"
+    "Amuli Devi Garasia makes soaps at home in Amlipada village using neem, aloe vera, multani mitti (fuller’s earth),",
+    "papaya, rose and lemon. The business brings in around ₹1 lakh a year. Each bar sells…"
+   ]
+  },
+  {
+   "id": "2448662ad3a6",
+   "slug": "cambridge-researchers-awarded-european-research-council-mid-career-244866",
+   "title": "Cambridge researchers awarded European Research Council mid-career grants",
+   "excerpt": "Sarah Collins Thu, 12/10/2026 - 11:00 As part of this funding round, the ERC is supporting 309 researchers with a total of €673 million in funding. A Consolidator Grant provides up to €2 million for…",
+   "url": "https://www.cam.ac.uk/research/news/cambridge-researchers-awarded-european-research-council-mid-career-grants",
+   "source": "University of Cambridge",
+   "published": "2026-12-10T11:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-10, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"awarded\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"researchers\") and what happened (\"awarded\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Cambridge researchers awarded European Research Council mid-career grants",
+    "Sarah Collins Thu, 12/10/2026 - 11:00 As part of this funding round, the ERC is supporting 309 researchers with a total of €673 million in funding.",
+    "A Consolidator Grant provides up to €2 million for…"
+   ]
+  },
+  {
+   "id": "e81a4bf384ef",
+   "slug": "sanbi-opens-year-round-garden-and-zoo-access-to-international-visitors-e81a4b",
+   "title": "SANBI opens year-round garden and zoo access to international visitors",
+   "excerpt": "New International Annual Membership provides unlimited year-round entry to all SANBI botanical and zoological gardens from R2 400 per adult…",
+   "url": "https://www.sanbi.org/news/sanbi-opens-year-round-garden-and-zoo-access-to-international-visitors/",
+   "source": "SANBI",
+   "published": "2026-12-10T10:01:40.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-10, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"opens\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"zoo\") and what happened (\"opens\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "SANBI opens year-round garden and zoo access to international visitors",
+    "New International Annual Membership provides unlimited year-round entry",
+    "to all SANBI botanical and zoological gardens from R2 400 per adult…"
    ]
   },
   {
@@ -11690,11 +12641,10 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Stops\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Delivery Driver Stops to Sing Christmas Carol on Family's Doorbell Camera",
-    "Reported by Sunny Skyz",
-    "Source: Sunny Skyz"
+    "Reported by Sunny Skyz"
    ]
   },
   {
@@ -11769,11 +12719,11 @@
      "reason": "Names who or where (\"Kigali\") and what happened (\"crowns\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Africa’s Business Heroes crowns 2026 Grand Prize Winner in Kigali",
-    "The ABH Summit and Grand Finale in Kigali, Rwanda, celebrated the Top 10 finalists, selected from over 24,000 applicants, who competed for…",
-    "Kigali, Rwanda. Source: How we made it in Africa"
+    "The ABH Summit and Grand Finale in Kigali, Rwanda, celebrated the Top 10 finalists,",
+    "selected from over 24,000 applicants, who competed for a share of the $1.5 million prize"
    ]
   },
   {
@@ -11848,35 +12798,198 @@
      "reason": "Names who or where (\"Network\") and what happened (\"bring\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "New members bring fresh perspectives to the European Rewilding Network",
-    "Four new initiatives have joined the European Rewilding Network, bringing expertise in wild honey bees, native woodlands, legal support…",
-    "Source: Rewilding Europe"
+    "Four new initiatives have joined the European Rewilding Network, bringing expertise in wild honey bees,",
+    "native woodlands, legal support for rewilding, and landscape-scale restoration. Their…"
    ]
-  },
+  }
+ ],
+ "grouped": [
   {
-   "id": "587110864b82",
-   "slug": "man-pulls-unconscious-man-from-train-tracks-less-than-a-second-before-587110",
-   "title": "Man Pulls Unconscious Man From Train Tracks Less Than a Second Before Train Speeds Through",
-   "excerpt": "",
-   "url": "https://www.sunnyskyz.com/good-news/6372/Man-Pulls-Unconscious-Man-From-Train-Tracks-Less-Than-a-Second-Before-Train-Speeds-Through",
-   "source": "Sunny Skyz",
-   "published": "2026-12-08T13:00:00.000Z",
-   "language": "en",
-   "region": "North America",
+   "id": "7d34d917b945",
+   "slug": "senado-aprova-regulamentacao-da-profissao-de-brigadistas-florestais-7d34d9",
+   "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
+   "excerpt": "Uma vitória histórica para os homens e mulheres que arriscam a própria vida para salvar nossas florestas e nossos animais dos incêndios. O Senado aprovou nesta segunda-feira (21) o projeto que…",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-22T09:17:13.000Z",
+   "language": "pt",
+   "region": "Latin America",
    "regionFrom": "source",
    "place": null,
    "country": null,
    "lat": null,
    "lon": null,
-   "topic": "community",
+   "topic": "nature",
    "checks": [
     {
      "rule": "fresh",
      "label": "Recent",
      "pass": true,
-     "reason": "Published 2026-12-08, within 14 days of being picked"
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"aprova\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Senado\") and what happened (\"aprova\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Senate approves regulation of the forest firefighter profession; bill goes to Lula for signature",
+    "excerpt": "A historic victory for men and women who risk their lives to save our forests and our animals from fires. The Senate approved on Monday (21) the bill that…",
+    "from": "pt",
+    "corrected": true
+   },
+   "groupedInto": "fd4d8e99d0fd"
+  },
+  {
+   "id": "6000cd49d38e",
+   "slug": "bilionaria-mackenzie-scott-faz-doacao-de-r-6-1-bilhoes-para-combater-6000cd",
+   "title": "Bilionária MacKenzie Scott faz doação de R$ 6,1 bilhões para combater a fome nos EUA",
+   "excerpt": "Exemplo de generosidade! A escritora e bilionária norte-americana MacKenzie Scott fez uma doação equivalente a R$ 6,1 bilhões para combater a fome nos Estados Unidos, às vésperas do Natal. A doação…",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/19/mackenzie-scott-doa-bilhoes-combater-fome",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-19T10:01:26.000Z",
+   "language": "pt",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "United States",
+   "country": "United States",
+   "lat": 38,
+   "lon": -97,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-19, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"combater\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United States\") and what happened (\"faz\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Billionaire MacKenzie Scott donates R$ 6.1 billion to fight hunger in the US",
+    "excerpt": "Example of generosity! American writer and billionaire MacKenzie Scott made a donation equivalent to R$ 6.1 billion to fight hunger in the United States on Christmas Eve.",
+    "from": "pt"
+   },
+   "groupedInto": "3450de16f54c"
+  },
+  {
+   "id": "974d2e2e1f07",
+   "slug": "mother-dingo-leads-stranger-to-her-trapped-puppy-in-the-australian-974d2e",
+   "title": "Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert",
+   "excerpt": "",
+   "url": "https://www.sunnyskyz.com/good-news/6379/Mother-Dingo-Leads-Stranger-To-Her-Trapped-Puppy-In-The-Australian-Desert",
+   "source": "Sunny Skyz",
+   "published": "2026-12-17T13:00:00.000Z",
+   "language": "en",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-17, within 14 days of being picked"
     },
     {
      "rule": "source-link",
@@ -11924,15 +13037,92 @@
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Man\") and what happened (\"Pulls\")"
+     "reason": "Names who or where (\"Mother\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-22T12:52:34.224Z",
-   "captions": [
-    "Man Pulls Unconscious Man From Train Tracks Less Than a Second Before Train Speeds Through",
-    "Reported by Sunny Skyz",
-    "Source: Sunny Skyz"
-   ]
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "groupedInto": "0c411e4beb6f"
+  },
+  {
+   "id": "472193690b09",
+   "slug": "filhote-de-dingo-fica-soterrado-em-toca-em-deserto-da-australia-e-e-472193",
+   "title": "Filhote de dingo fica soterrado em toca, em deserto da Austrália, e é salvo após uivos da mãe",
+   "excerpt": "Uma cena incomum no Deserto de Simpson, no interior da Austrália, terminou com um resgate emocionante. Ao perceber que um dingo (Canis lupus dingo) – canídeo selvagem – se comportava de maneira…",
+   "url": "https://conexaoplaneta.com.br/blog/filhote-de-dingo-fica-soterrado-em-toca-em-deserto-da-australia-e-e-salvo-apos-uivos-da-mae/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-18T02:39:51.000Z",
+   "language": "pt",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": "Australia",
+   "country": "Australia",
+   "lat": -27,
+   "lon": 133,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-18, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"salvo\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Australia\") and what happened (\"é\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "translation": {
+    "title": "Dingo pup buried in its den in Australian desert is saved after its mother's howls",
+    "excerpt": "An unusual scene in the Simpson Desert, in the Australian interior, ended in a moving rescue. On noticing that a dingo (Canis lupus dingo), a wild canid, was behaving in a…",
+    "from": "pt",
+    "corrected": true
+   },
+   "groupedInto": "0c411e4beb6f"
   }
  ]
 }

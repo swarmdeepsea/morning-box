@@ -17,23 +17,19 @@ const REJECTED = new URL('../data/rejected.json', import.meta.url);
 const TRANSLATIONS = new URL('../data/translations.json', import.meta.url);
 const TODAY = new URL('../data/today.json', import.meta.url);
 
-const CAPTION = 115;
-// Joins whole sentences while they fit, and splits a sentence that is too long at a comma or a space.
-function chunks(text) {
-  const out = [];
-  for (let s of sentences(text)) {
-    const last = out.at(-1);
-    if (last && !last.endsWith('…') && last.length + s.length < CAPTION) { out[out.length - 1] = `${last} ${s}`; continue; }
-    while (s.length > CAPTION) {
-      const cut = s.slice(0, CAPTION);
-      const comma = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf('; '), cut.lastIndexOf(' – '), cut.lastIndexOf(' — '));
-      const at = comma > 45 ? comma + 1 : cut.lastIndexOf(' ');
-      out.push(s.slice(0, at).trim());
-      s = s.slice(at).trim();
-    }
-    if (s) out.push(s);
+// Splits a summary in two near the middle: best between sentences, then at a comma, then at a space.
+function halves(text) {
+  if (text.length < 80) return [text];
+  let best = null;
+  for (const m of text.matchAll(/\s+/g)) {
+    const before = text.slice(0, m.index), after = text.slice(m.index).trim();
+    if (before.length < 28 || after.length < 28) continue;
+    const joint = sentences(text).some((s, i, all) => i && all.slice(0, i).join(' ').length === before.length) ? 0
+      : /[,;:–—]$/.test(before) ? 22 : /(?:^|\s)(?:\p{L}{1,3}|with|from|than|that|have|been|their|para|como|this)$/u.test(before) ? 80 : 45;
+    const cost = joint + Math.abs(before.length - after.length) / 2;
+    if (!best || cost < best.cost) best = { cost, parts: [before, after] };
   }
-  return out;
+  return best?.parts ?? [text];
 }
 
 /**
@@ -43,7 +39,7 @@ function chunks(text) {
 export function captionsFor(story) {
   const { title, excerpt } = story.translation ?? story;
   const text = excerpt.replace(/^[\p{Lu}\s,.]{3,40}(?:, \p{L}+)? — /u, ''); // "JAKARTA — "
-  const rest = chunks(text).filter((c) => c.length >= 25 && c.toLowerCase() !== title.toLowerCase()).slice(0, 2);
+  const rest = text.length >= 25 ? halves(text) : [];
   return [title, ...(rest.length ? rest : [`Reported by ${story.source}`])];
 }
 

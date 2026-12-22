@@ -4,12 +4,14 @@ import { createHash } from 'node:crypto';
 export const SEVEN = 7;
 const KEEP_DAYS = 14;
 const luck = (date, id) => createHash('sha256').update(`${date}:${id}`).digest('hex');
+// Worth a place in the guide, but not the warmest way to start a morning.
+const DRY = /\b(?:invest\w*|fund(?:s|ing)?|framework|policy|regulat\w+|bill|COP\d+|grants?|summit|partners with|centres|adaptation|network|platform|strategy|resilien\w+|commissions?)\b/i;
 const isFull = (s) => s.captions.length === 3;
 
 /** Same date and same stories always give the same seven. */
 export function chooseToday(stories, date, avoid = new Set()) {
   const age = (s) => (Date.parse(`${date}T23:59:59Z`) - Date.parse(s.published)) / 864e5;
-  const rank = (s) => (avoid.has(s.id) ? 4 : 0) + (age(s) > 7 ? 2 : 0) + (isFull(s) ? 0 : 1);
+  const rank = (s) => (avoid.has(s.id) ? 4 : 0) + (age(s) > 7 ? 2 : 0) + (isFull(s) ? 0 : 1) + (DRY.test(s.captions[0]) ? 2 : 0);
   const pool = [...stories].sort((a, b) => rank(a) - rank(b) || luck(date, a.id).localeCompare(luck(date, b.id)));
   const picked = [];
   const count = (key, value) => picked.filter((s) => s[key] === value).length;
