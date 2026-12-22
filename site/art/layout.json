@@ -1,0 +1,188 @@
+{
+  "units": "percent of image width (x, width) and height (y, height); origin top left",
+  "notes": "screen = bezel opening bounding quad (corners are rounded). knob/txt width+height = visible disc; .image = size to draw the square PNG at, centred on center.",
+  "desktop": {
+    "width": 2400,
+    "height": 1350,
+    "screen": {
+      "topLeft": [
+        29.1,
+        36.311
+      ],
+      "topRight": [
+        58.7,
+        36.311
+      ],
+      "bottomRight": [
+        58.7,
+        75.778
+      ],
+      "bottomLeft": [
+        29.1,
+        75.778
+      ]
+    },
+    "knob": {
+      "center": [
+        68.797,
+        41.261
+      ],
+      "width": 10.145,
+      "height": 18.035,
+      "image": {
+        "width": 11.16,
+        "height": 19.839
+      }
+    },
+    "txt": {
+      "center": [
+        68.557,
+        58.335
+      ],
+      "width": 6.235,
+      "height": 11.086,
+      "image": {
+        "width": 7.04,
+        "height": 12.516
+      }
+    }
+  },
+  "mobile": {
+    "width": 1200,
+    "height": 1500,
+    "screen": {
+      "topLeft": [
+        13.652,
+        36.922
+      ],
+      "topRight": [
+        65.13,
+        36.922
+      ],
+      "bottomRight": [
+        65.13,
+        67.809
+      ],
+      "bottomLeft": [
+        13.652,
+        67.809
+      ]
+    },
+    "knob": {
+      "center": [
+        82.691,
+        40.795
+      ],
+      "width": 17.643,
+      "height": 14.115,
+      "image": {
+        "width": 19.407,
+        "height": 15.527
+      }
+    },
+    "txt": {
+      "center": [
+        82.274,
+        54.158
+      ],
+      "width": 10.844,
+      "height": 8.676,
+      "image": {
+        "width": 12.243,
+        "height": 9.795
+      }
+    }
+  },
+  "og-base": {
+    "width": 1200,
+    "height": 630,
+    "screen": {
+      "topLeft": [
+        12.952,
+        36.576
+      ],
+      "topRight": [
+        41.143,
+        36.576
+      ],
+      "bottomRight": [
+        41.143,
+        76.848
+      ],
+      "bottomLeft": [
+        12.952,
+        76.848
+      ]
+    },
+    "knob": {
+      "center": [
+        50.759,
+        41.626
+      ],
+      "width": 9.662,
+      "height": 18.403,
+      "image": {
+        "width": 10.628,
+        "height": 20.243
+      }
+    },
+    "txt": {
+      "center": [
+        50.531,
+        59.049
+      ],
+      "width": 5.938,
+      "height": 11.311,
+      "image": {
+        "width": 6.704,
+        "height": 12.77
+      }
+    }
+  },
+  "mobile-tall": {
+    "width": 1200,
+    "height": 1700,
+    "screen": {
+      "topLeft": [
+        10.4,
+        20.0
+      ],
+      "topRight": [
+        89.6,
+        20.0
+      ],
+      "bottomRight": [
+        89.6,
+        64.753
+      ],
+      "bottomLeft": [
+        10.4,
+        64.753
+      ]
+    },
+    "knob": {
+      "center": [
+        19.402,
+        78.89
+      ],
+      "width": 23.976,
+      "height": 16.925,
+      "image": {
+        "width": 26.374,
+        "height": 18.618
+      }
+    },
+    "txt": {
+      "center": [
+        48.554,
+        78.678
+      ],
+      "width": 20.777,
+      "height": 14.666,
+      "image": {
+        "width": 23.458,
+        "height": 16.558
+      }
+    }
+  }
+}
