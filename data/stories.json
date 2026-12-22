@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:51:45.257Z",
+ "generatedAt": "2026-12-22T12:53:16.433Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -160,14 +160,6 @@
    "items": 15,
    "error": null,
    "inBox": 1
-  },
-  {
-   "name": "Australian Geographic",
-   "url": "https://www.australiangeographic.com.au/feed/",
-   "ok": true,
-   "items": 100,
-   "error": null,
-   "inBox": 2
   }
  ],
  "stories": [
@@ -243,7 +235,7 @@
      "reason": "Names who or where (\"New York\") and what happened (\"Becomes\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "New York Becomes Second US City to Ban Surveillance Pricing",
     "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in…",
@@ -322,7 +314,7 @@
      "reason": "Names who or where (\"Senado\") and what happened (\"aprova\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
     "Uma vitória histórica para os homens e mulheres que arriscam a própria vida para salvar nossas florestas e nossos animais dos incêndios.",
@@ -401,7 +393,7 @@
      "reason": "Names who or where (\"Maharashtra\") and what happened (\"Builds\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier",
     "Reported by The Better India",
@@ -480,7 +472,7 @@
      "reason": "Names who or where (\"SUS\") and what happened (\"vai\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "SUS vai oferecer 810 vagas em cursos gratuitos de doulas para humanizar partos",
     "Quem já acompanhou um parto sabe a diferença que faz ter alguém do lado, segurando a mão, acalmando e explicando cada etapa.",
@@ -559,7 +551,7 @@
      "reason": "Names who or where (\"Argentina\") and what happened (\"Discovered\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
     "New marine species discovered in Argentina total 57, plus five new genera, identified in two weeks from deep-sea samples collected in the…",
@@ -638,7 +630,7 @@
      "reason": "Names who or where (\"Denmark\") and what happened (\"Ending\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
     "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust.",
@@ -717,7 +709,7 @@
      "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
     "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of…",
@@ -796,7 +788,7 @@
      "reason": "Names who or where (\"Nigeria\") and what happened (\"Partners\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First…",
     "The commissioning milestones advance a five-year commitment to transforming six primary healthcare facilities across Kano, Nasarawa and…",
@@ -875,7 +867,7 @@
      "reason": "Names who or where (\"Penélope\") and what happened (\"ganham\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Ursos Penélope e Pepito ganham novos nomes e seguem para o Rancho dos Gnomos",
     "O sofrimento dos ursos-de-óculos Penélope e Pepito, no Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), finalmente acabou!",
@@ -954,7 +946,7 @@
      "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
     "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a…",
@@ -1033,7 +1025,7 @@
      "reason": "Names who or where (\"Canadian\") and what happened (\"breaks\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "This food packaging breaks down like an orange peel, and it’s made from seaweed",
     "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March.",
@@ -1112,7 +1104,7 @@
      "reason": "Names who or where (\"California\") and what happened (\"demonstrate\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
     "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from…",
@@ -1191,7 +1183,7 @@
      "reason": "Names who or where (\"Paraguay\") and what happened (\"usam\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Moradores usam panela para resgatar cachorrinha e filhotes durante enchente; vídeo",
     "O amor pelos animais fez moradores de Santaní, no departamento de San Pedro, no Paraguai, improvisarem um resgate daqueles que emocionam.",
@@ -1270,7 +1262,7 @@
      "reason": "Names who or where (\"United States\") and what happened (\"ganha\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Brasileira que aprendeu inglês pelo YouTube ganha bolsa de R$ 2,3 milhões nos EUA",
     "Olha aonde chegou essa jovem brasileira de escola pública que aprendeu inglês sozinha pelo YouTube!",
@@ -1349,7 +1341,7 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"volta\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Cadela Stella volta ao Recife pela Azul após tratamento contra câncer em SP",
     "Stella voltou para casa no colo da família, dentro da cabine, e o avião inteiro aplaudiu.",
@@ -1428,7 +1420,7 @@
      "reason": "Names who or where (\"United States\") and what happened (\"emociona\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Juiz se emociona ao libertar inocente após 19 anos de prisão nos EUA",
     "Uma cena emocionante de justiça e humanidade, às vésperas do Natal.",
@@ -1507,7 +1499,7 @@
      "reason": "Names who or where (\"She\") and what happened (\"Stop\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
     "Think about the last time you laughed without holding back.",
@@ -1586,7 +1578,7 @@
      "reason": "Names who or where (\"neighbors\") and what happened (\"brought\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A potluck brought 500 New Yorkers together around one table. Now more than 80,000 neighbors have taken part",
     "In 2022, New Yorkers shared a meal on a city street.",
@@ -1665,7 +1657,7 @@
      "reason": "Names who or where (\"Ohio\") and what happened (\"Power\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
     "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its…",
@@ -1744,7 +1736,7 @@
      "reason": "Names who or where (\"Tanzania\") and what happened (\"turned\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
     "SAKALA, Tanzania — In the past two years, Normeshuki Senge lost nearly 50 of her livestock.",
@@ -1823,7 +1815,7 @@
      "reason": "Names who or where (\"Colorado\") and what happened (\"US\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Tiny Colorado shrew is the first new US land mammal named in 88 years",
     "For the first time in 88 years, scientists have named a new-to-science mammal from the United States.",
@@ -1902,7 +1894,7 @@
      "reason": "Names who or where (\"Galápagos\") and what happened (\"winning\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "How a Galápagos flycatcher is winning the battle against habitat loss",
     "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to…",
@@ -1981,7 +1973,7 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Singing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Singing Amazon Driver Receives More than $5,000 After Viral Video",
     "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and…",
@@ -2060,7 +2052,7 @@
      "reason": "Names who or where (\"São Paulo\") and what happened (\"Help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
     "A barber in Brazil is helping children find the confidence to face the world again, one custom hairpiece at a time.",
@@ -2139,7 +2131,7 @@
      "reason": "Names who or where (\"Pantanal\") and what happened (\"protege\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor…",
     "El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre para proteger al jaguar (Panthera onca) en el Pantanal, el…",
@@ -2218,7 +2210,7 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"aproxima\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Nova plataforma aproxima ciência e conservação de quase 190 mil espécies brasileiras",
     "O Brasil conta, agora, com uma plataforma que reúne informações científicas sobre quase 190 mil espécies da sua biodiversidade, em um…",
@@ -2297,7 +2289,7 @@
      "reason": "Names who or where (\"Prague\") and what happened (\"Reproduces\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
     "Christmas decorations that faithfully replicated the drawings of kindergarteners are lighting up the streets of Prague’s third district.",
@@ -2376,7 +2368,7 @@
      "reason": "Names who or where (\"Bihar\") and what happened (\"Turns\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "49-YO Bihar Woman Turns Traditional Thekua & Gujiya Into a Rs 75 Crore Business",
     "When guests gathered for her daughter’s birthday in Bengaluru, Veena Devi wanted to serve them something familiar: thekua, gujiya and…",
@@ -2455,7 +2447,7 @@
      "reason": "Names who or where (\"Kentucky\") and what happened (\"Rush\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Three Kentucky Inmates Rush Into Burning Home to Save Grandmother and Two Young Children",
     "Reported by Sunny Skyz",
@@ -2534,7 +2526,7 @@
      "reason": "Names who or where (\"Communities\") and what happened (\"Free\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "From 110 Villages to 26 Problem-Free Communities: An IAS Officer’s Push to Resolve Land Disputes",
     "For years, Peram Vijayakumari paid Rs 9,000 every month towards a debt she believed her family owed.",
@@ -2613,7 +2605,7 @@
      "reason": "Names who or where (\"Australia\") and what happened (\"Recycles\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
     "An autistic resident of Australia’s capital has recycled over 1 million glass bottles and metal cans to raise money for charity.",
@@ -2692,7 +2684,7 @@
      "reason": "Names who or where (\"Ecuador\") and what happened (\"conservan\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Comunidades indígenas y campesinas conservan 2000 hectáreas de páramo para ayudar a enfrentar el cambio…",
     "En la provincia del Cañar, en los Andes ecuatorianos, hay comunidades indígenas que desde hace más de 30 años transforman la manera en que…",
@@ -2771,7 +2763,7 @@
      "reason": "Names who or where (\"children\") and what happened (\"connecting\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A daily dose of nature: connecting children with the wild in the Central Apennines",
     "An environmental education initiative in the Central Apennines is helping children discover the joy of spending time in nature.",
@@ -2850,7 +2842,7 @@
      "reason": "Names who or where (\"Caio\") and what happened (\"abre\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Lutador abre mão de título e viagem à Espanha para homenagear seu mestre; vídeo",
     "Uma lição de gratidão, respeito e humildade dentro do tatame!",
@@ -2929,7 +2921,7 @@
      "reason": "Names who or where (\"Bauchi\") and what happened (\"Saving\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A Rural Emergency Transport System is Saving Mothers and Babies in Bauchi",
     "When a heavily pregnant Sadiya Abubakar attended an antenatal appointment a few months before giving birth, a healthcare worker told her…",
@@ -3008,7 +3000,7 @@
      "reason": "Names who or where (\"jovem\") and what happened (\"sobrevive\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Oncinha-preta sobrevive graças a cuidados de jovem brasileiro; vídeo",
     "Uma lição de amor e dedicação aos animais!",
@@ -3087,7 +3079,7 @@
      "reason": "Names who or where (\"Idosa\") and what happened (\"costura\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Idosa de 103 anos costura 150 naninhas para doar a crianças de creche no Natal",
     "Que disposição e que coração generoso!",
@@ -3166,7 +3158,7 @@
      "reason": "Names who or where (\"Menino\") and what happened (\"é\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Menino que passou 6 anos à espera de adoção é adotado e terá família neste Natal; vídeo",
     "O melhor presente de Natal que esse menino poderia receber!",
@@ -3245,7 +3237,7 @@
      "reason": "Names who or where (\"Oceano\") and what happened (\"nasce\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Bebê nasce em avião e ganha passagens aéreas de graça até os 18 anos",
     "Olha a sorte! Um bebê nasce dentro de um avião, enquanto a mãe atravessava o Oceano Atlântico.",
@@ -3324,7 +3316,7 @@
      "reason": "Names who or where (\"Italy\") and what happened (\"vence\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Lucas Pinheiro vence na Itália e amplia liderança mundial no esqui; vídeo",
     "Lucas Pinheiro Braathen desceu a montanha debaixo de chuva, com pouca visibilidade, e mesmo assim ninguém foi mais rápido que ele em Alta…",
@@ -3403,7 +3395,7 @@
      "reason": "Names who or where (\"Indígenas\") and what happened (\"unem\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS",
     "TERRA INDÍGENA KADIWÉU, MS — Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a…",
@@ -3482,7 +3474,7 @@
      "reason": "Names who or where (\"Bogotá\") and what happened (\"Took\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "How Bogotá Took Back Its Streets With Paint and Plants",
     "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales.",
@@ -3561,7 +3553,7 @@
      "reason": "Names who or where (\"Europe\") and what happened (\"Set\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "EIB Climate Adaptation Investment in Europe Set to Double by 2030",
     "EIB climate adaptation investment in Europe brings together funding, guarantees, and expert advice to help communities prepare for…",
@@ -3640,7 +3632,7 @@
      "reason": "Names who or where (\"Taiwan\") and what happened (\"runs\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
     "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre)…",
@@ -3719,7 +3711,7 @@
      "reason": "Names who or where (\"Singaporean\") and what happened (\"Detects\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A New AI Model Detects Early Warning Signs Of Psychosis In Speech",
     "An experimental framework developed by Singaporean researchers analyses underlying emotional cues in speech to identify young people at…",
@@ -3798,7 +3790,7 @@
      "reason": "Names who or where (\"Village\") and what happened (\"Take\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
     "In some Indian villages, a person experiencing hallucinations, severe emotional distress or unusual behaviour may not immediately be…",
@@ -3877,7 +3869,7 @@
      "reason": "Names who or where (\"Louis\") and what happened (\"Will\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Adventurer Will Kayak 300 Miles Across World’s Most Perilous Ocean Crossings to Fundraise for Dementia…",
     "British adventurer Louis Alexander already holds three Guinness World Records, including one for running a marathon distance on all seven…",
@@ -3956,7 +3948,7 @@
      "reason": "Names who or where (\"Viking.\") and what happened (\"Found\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Human Jawbone Found on the Beach Believed to Belong to Viking",
     "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking.",
@@ -4035,7 +4027,7 @@
      "reason": "Names who or where (\"NASA’s\") and what happened (\"Made\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
     "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season.",
@@ -4114,7 +4106,7 @@
      "reason": "Names who or where (\"Nigeria\") and what happened (\"Return\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "The Return: The Medical Doctors Rebuilding Healthcare in Nigeria",
     "Dr Emeka Momah practised medicine in the United States for about 10 years, running clinics and teaching at universities.",
@@ -4193,7 +4185,7 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"tira\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Bebê tira milho do pulmão, volta a sorrir e emociona o Brasil; vídeo",
     "Arthur Monteiro voltou a sorrir na cama do hospital, com os olhinhos brilhando para a câmera: o bebê que tira milho do pulmão depois de…",
@@ -4272,7 +4264,7 @@
      "reason": "Names who or where (\"England\") and what happened (\"mandou\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Pediram 570 ursinhos para crianças sem família no Natal e cidade mandou 4 mil",
     "A sala ficou cheia de ursinhos, de parede a parede: a cidade de Plymouth, na Inglaterra, pediu 570 ursinhos para crianças acolhidas e…",
@@ -4351,7 +4343,7 @@
      "reason": "Names who or where (\"Costa\") and what happened (\"tira\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Aluno com deficiência intelectual tira nota máxima em TCC de Física",
     "Josué Costa de Souza segurou o trabalho nas mãos, sorriu para a foto e fez história: o aluno com deficiência intelectual tirou nota máxima…",
@@ -4430,7 +4422,7 @@
      "reason": "Names who or where (\"Hawaii\") and what happened (\"conquista\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo",
     "Gabriel Medina saiu da água sorrindo e o Brasil voltou ao topo do surfe: Medina tetracampeão mundial garantiu o quarto título da carreira…",
@@ -4509,7 +4501,7 @@
      "reason": "Names who or where (\"Japanese\") and what happened (\"Spots\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "This AI Model Spots Hidden Risk Of Disability In Older Heart Failure Patients",
     "By combining clinical information with physical performance assessments, Japanese researchers have developed a model that predicts…",
@@ -4588,7 +4580,7 @@
      "reason": "Names who or where (\"Nagaland\") and what happened (\"Built\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
     "“In Nagaland, you could have a former headhunter with traditional facial tattoos in one generation of a family, and a lead guitarist in a…",
@@ -4667,7 +4659,7 @@
      "reason": "Names who or where (\"Goa\") and what happened (\"Keeps\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "'From My Oma to My Daughter': How One Goa Mum Keeps a 19th Century Christmas Tradition Alive",
     "Picture a small boy in southern Germany in the 1880s, in the weeks before Christmas, asking the question every child asks every December…",
@@ -4746,7 +4738,7 @@
      "reason": "Names who or where (\"American\") and what happened (\"Test\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
     "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research.",
@@ -4825,7 +4817,7 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"trains\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A community project trains women to become grassroots paralegals in Brazil",
     "Inspired by community paralegal projects in other Latin American countries, Brazilians created a program to train women on legal…",
@@ -4904,7 +4896,7 @@
      "reason": "Names who or where (\"El Salvador\") and what happened (\"ayudó\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Andrés McKinley, el estadounidense que ayudó a El Salvador a decir no al oro",
     "Los festejos estaban planeados antes de que se aprobara la ley.",
@@ -4983,7 +4975,7 @@
      "reason": "Names who or where (\"Costa Rica\") and what happened (\"transformaron\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Costa Rica: comunidades transformaron acueductos en aliados centrales para conservar el agua de un tercio…",
     "“Yo nunca había sacado el rato [para observar] y tomar fotos de pájaros.",
@@ -5062,7 +5054,7 @@
      "reason": "Names who or where (\"São Paulo\") and what happened (\"viram\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Cães resgatados viram renas de Natal para alegrar crianças com câncer em SP",
     "Com gorro de Papai Noel, bandana de Natal e crachá no peito, o Caramelo deitou no chão do hospital e abriu aquele sorriso de quem sabe que…",
@@ -5141,7 +5133,7 @@
      "reason": "Names who or where (\"United States\") and what happened (\"faz\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Bilionária MacKenzie Scott faz doação de R$ 6,1 bilhões para combater a fome nos EUA",
     "Exemplo de generosidade! A escritora e bilionária norte-americana MacKenzie Scott fez uma doação equivalente a R$ 6,1 bilhões para…",
@@ -5220,7 +5212,7 @@
      "reason": "Names who or where (\"Odisha\") and what happened (\"Refuse\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A 450-Million-Year-Old Species, a Coastal Odisha Village & the Women Who Refuse To Let It Disappear",
     "The scissors come out as she looks distressed.",
@@ -5299,7 +5291,7 @@
      "reason": "Names who or where (\"Odisha\") and what happened (\"Turning\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
     "December is prime time at Debrigarh Wildlife Sanctuary.",
@@ -5378,7 +5370,7 @@
      "reason": "Names who or where (\"India\") and what happened (\"Building\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "India Is Building One of the World’s Biggest Museums: “It’s About People and Rituals”",
     "New Delhi hosts numerous museums, but the latest one headed to India’s capital city is a cut above in size and breadth, and not just…",
@@ -5457,7 +5449,7 @@
      "reason": "Names who or where (\"Roger\") and what happened (\"torna\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Roger se torna primeiro chimpanzé do mundo a receber um marcapasso",
     "Em um procedimento inédito, nunca antes realizado em um grande primata, um chimpanzé teve instalado em seu coração um marcapasso.",
@@ -5536,7 +5528,7 @@
      "reason": "Names who or where (\"Los Angeles\") and what happened (\"outlives\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Shelter dog outlives cancer prognosis by 7 years: ‘Proof that a diagnosis doesn’t define a pet’s future’",
     "Gibson arrived at a shelter in Los Angeles with just three months left to live.",
@@ -5615,7 +5607,7 @@
      "reason": "Names who or where (\"Câmara\") and what happened (\"é\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Brigadista florestal: projeto que regulamenta profissão é aprovado na Câmara dos Deputados",
     "Demorou dois anos, mas, finalmente, na madrugada de ontem (17), o texto que propõe a regulamentação da profissão de brigadista florestal…",
@@ -5694,7 +5686,7 @@
      "reason": "Names who or where (\"Woman\") and what happened (\"Made\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them",
     "Enter a workshop in Srinagar’s Nowshera Zoonimar, and you will find what many consider one of the city’s biggest waste problems…",
@@ -5773,7 +5765,7 @@
      "reason": "Names who or where (\"Colombian\") and what happened (\"Celebrated\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
     "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities…",
@@ -5852,7 +5844,7 @@
      "reason": "Names who or where (\"Chile\") and what happened (\"vence\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile…",
     "En la isla Choros, en Chile, la población del yunco pasó de 300 parejas reproductoras en 1980 a 89 876 en 2024.",
@@ -5931,7 +5923,7 @@
      "reason": "Names who or where (\"Sri\") and what happened (\"reducing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
     "COLOMBO — For generations, Sri Lankan households have relied on the traditional lunu polkatta, a salt container made from a coconut shell.",
@@ -6010,7 +6002,7 @@
      "reason": "Names who or where (\"Tennessee\") and what happened (\"Raises\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Tennessee Fan Raises $21,000 to Fill Rival Team's Children's Hospital With Christmas Gifts",
     "Reported by Sunny Skyz",
@@ -6089,7 +6081,7 @@
      "reason": "Names who or where (\"Peru\") and what happened (\"protect\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "In the Peruvian Andes, women farmers protect medicinal plants from mining",
     "Yolanda Polo Campo navigates the páramo with ease.",
@@ -6168,7 +6160,7 @@
      "reason": "Names who or where (\"New Jersey\") and what happened (\"Lights\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
     "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the…",
@@ -6247,7 +6239,7 @@
      "reason": "Names who or where (\"Mendes\") and what happened (\"faz\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Cantora faz surpresa, canta Ave Maria na igreja e emociona fiéis; vídeo",
     "Luana Mendes estava sentada no banco da igreja, de vestido branco florido e microfone na mão, quando começou a Ave Maria na igreja e o…",
@@ -6326,7 +6318,7 @@
      "reason": "Names who or where (\"Candomblé\") and what happened (\"help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
     "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements…",
@@ -6405,7 +6397,7 @@
      "reason": "Names who or where (\"pai\") and what happened (\"descobre\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Neto descobre pai biológico da avó de 80 anos e faz surpresa linda; vídeo",
     "Mauro Marques Filho sentou a dona Joana, diante da família para mostrar uma apresentação inesquecível: é quando a avó descobre o pai…",
@@ -6484,7 +6476,7 @@
      "reason": "Names who or where (\"Vietnam\") and what happened (\"Gets\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Delacour’s Langur Conservation Gets a Boost as One Vietnamese Forest Wins Protection",
     "Delacour’s langur conservation takes a major step as Vietnam protects Kim Bang forest, home to about 175 of the nearly 400 critically…",
@@ -6563,7 +6555,7 @@
      "reason": "Names who or where (\"Sumatra\") and what happened (\"win\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
     "JAKARTA — Indonesia’s Supreme Court has ordered three pulpwood companies to protect and restore peatlands in their South Sumatra…",
@@ -6642,7 +6634,7 @@
      "reason": "Names who or where (\"Bangladesh\") and what happened (\"use\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
     "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled…",
@@ -6721,7 +6713,7 @@
      "reason": "Names who or where (\"Australia\") and what happened (\"é\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Filhote de dingo fica soterrado em toca, em deserto da Austrália, e é salvo após uivos da mãe",
     "Uma cena incomum no Deserto de Simpson, no interior da Austrália, terminou com um resgate emocionante.",
@@ -6800,90 +6792,11 @@
      "reason": "Names who or where (\"85-YO\") and what happened (\"Bring\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "An 85-YO Artist’s Mission to Bring Culture and Creativity Back to Children’s Playtime",
     "Reported by The Better India",
     "Source: The Better India"
-   ]
-  },
-  {
-   "id": "89585ed04371",
-   "slug": "an-underwater-forest-reborn-89585e",
-   "title": "An underwater forest reborn",
-   "excerpt": "Once lost from 70km of Sydney’s coastline, a native seaweed is flourishing again thanks to the pioneering work of Operation Crayweed. We take a dip with the scientists behind this remarkable…",
-   "url": "https://www.australiangeographic.com.au/nature-wildlife/2026/12/an-underwater-forest-reborn/",
-   "source": "Australian Geographic",
-   "published": "2026-12-18T00:24:58.000Z",
-   "language": "en",
-   "region": "Oceania",
-   "regionFrom": "story",
-   "place": "Sydney",
-   "country": "Australia",
-   "lat": -33.87,
-   "lon": 151.21,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-18, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"reborn\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Sydney\") and what happened (\"reborn\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
-   "captions": [
-    "An underwater forest reborn",
-    "Once lost from 70km of Sydney’s coastline, a native seaweed is flourishing again thanks to the pioneering work of Operation Crayweed.",
-    "Sydney, Australia. Source: Australian Geographic"
    ]
   },
   {
@@ -6958,7 +6871,7 @@
      "reason": "Names who or where (\"Light\") and what happened (\"finds\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "New study finds that nearly 84 million Americans volunteered last year — a 24-year high",
     "Volunteering rates are at a record high.",
@@ -7037,7 +6950,7 @@
      "reason": "Names who or where (\"Brazil\") and what happened (\"Connects\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
     "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife…",
@@ -7116,7 +7029,7 @@
      "reason": "Names who or where (\"Pennsylvania\") and what happened (\"See\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
     "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her.",
@@ -7195,7 +7108,7 @@
      "reason": "Names who or where (\"Ambika\") and what happened (\"Turned\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
     "After years of studying architecture, Ambika Raina had the chance to build a career in Switzerland.",
@@ -7274,7 +7187,7 @@
      "reason": "Names who or where (\"Mother\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Mother Dingo Leads Stranger To Her Trapped Puppy In The Australian Desert",
     "Reported by Sunny Skyz",
@@ -7353,7 +7266,7 @@
      "reason": "Names who or where (\"Bolivia\") and what happened (\"Reopen\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
     "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia…",
@@ -7432,7 +7345,7 @@
      "reason": "Names who or where (\"Bengaluru\") and what happened (\"now have\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Both she and her street dog now have jobs",
     "“Why are you spending your time raising a dog?” That’s what Rathnamma’s neighbours asked when she began training her street dog, Hana, in…",
@@ -7511,7 +7424,7 @@
      "reason": "Names who or where (\"Cientistas\") and what happened (\"ajudam\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Cientistas ajudam coalas a ter filhotes, repovoam parque e eles já são 25, após 20 anos",
     "Olha o que a ajuda humana pode fazer pela natureza!",
@@ -7590,7 +7503,7 @@
      "reason": "Names who or where (\"Montana\") and what happened (\"Takes\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Indigenous Climate Resilience Takes Root as Salish and Kootenai Tribes Piece Together Solutions Amid Funding…",
     "Indigenous climate resilience guides the Confederated Salish and Kootenai Tribes in Montana even as federal funding for climate projects…",
@@ -7669,7 +7582,7 @@
      "reason": "Names who or where (\"Shark\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Shark Trust Leads Work on Protecting Sharks from Overfishing Worldwide",
     "Protecting sharks from overfishing worldwide drives the Shark Trust, a charity using science, citizen science, and policy work across more…",
@@ -7748,7 +7661,7 @@
      "reason": "Names who or where (\"Himachal Pradesh\") and what happened (\"Building\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "No Architecture Degree, No Cement: This Couple Spent 3 Years Building a Traditional Homestay in Himachal",
     "Reported by The Better India",
@@ -7827,7 +7740,7 @@
      "reason": "Names who or where (\"Sierra\") and what happened (\"show\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Lebanon and Sierra Leone show how free care cuts maternal mortality",
     "Take the cost out of giving birth and more mothers survive.",
@@ -7906,90 +7819,11 @@
      "reason": "Names who or where (\"Canada\") and what happened (\"escaped\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A kangaroo escaped the illegal pet trade in Canada. Wildlife experts gave him a new start on 1,400 acres",
     "A baby kangaroo broke out of a horse stable in Quebec earlier this summer.",
     "Canada. Source: Good Good Good"
-   ]
-  },
-  {
-   "id": "028a554210fe",
-   "slug": "missing-link-complete-otagos-kawarau-gorge-trail-opens-to-riders-028a55",
-   "title": "Missing link complete: Otago’s Kawarau Gorge Trail opens to riders",
-   "excerpt": "It’s been a long time coming but the Kawarau Gorge Trail is now open, linking Queenstown’s trails with those in Central Otago for some amazing riding adventures.",
-   "url": "https://www.australiangeographic.com.au/australian-geographic-adventure/2026/12/missing-link-complete-otagos-kawarau-gorge-trail-opens-to-riders/",
-   "source": "Australian Geographic",
-   "published": "2026-12-16T18:00:00.000Z",
-   "language": "en",
-   "region": "Oceania",
-   "regionFrom": "story",
-   "place": "Otago",
-   "country": "New Zealand",
-   "lat": -45.48,
-   "lon": 169.93,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-16, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"complete\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Otago\") and what happened (\"complete\")"
-    }
-   ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
-   "captions": [
-    "Missing link complete: Otago’s Kawarau Gorge Trail opens to riders",
-    "It’s been a long time coming but the Kawarau Gorge Trail is now open, linking Queenstown’s trails with those in Central Otago for some…",
-    "Otago, New Zealand. Source: Australian Geographic"
    ]
   },
   {
@@ -8064,7 +7898,7 @@
      "reason": "Names who or where (\"Nevada\") and what happened (\"Rescue\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
     "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada.",
@@ -8143,7 +7977,7 @@
      "reason": "Names who or where (\"MacKenzie\") and what happened (\"See\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
     "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way…",
@@ -8222,7 +8056,7 @@
      "reason": "Names who or where (\"Australia\") and what happened (\"Fallen\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
     "Childhood food allergy rates have decreased by almost one-third in Australia following changes to infant feeding guidelines a decade ago.",
@@ -8301,7 +8135,7 @@
      "reason": "Names who or where (\"Bihar\") and what happened (\"Kept\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar",
     "In Rampur village in Bihar’s Madhubani district, artisans bend, cut and paste golden strands of grass to create intricate wall hangings.",
@@ -8380,7 +8214,7 @@
      "reason": "Names who or where (\"Mizoram\") and what happened (\"records\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "A new fish species adds to a northeastern river’s biodiversity records",
     "During a routine field survey in 2015, Lalramliana and his team came across a rather plain looking silver fish in Mizoram’s Kawlchaw…",
@@ -8459,7 +8293,7 @@
      "reason": "Names who or where (\"Family\") and what happened (\"Become\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
     "A former outback ranch teeming with endangered wildlife is set to be turned into a vast wildlife sanctuary.",
@@ -8538,7 +8372,7 @@
      "reason": "Names who or where (\"Kenya\") and what happened (\"Using\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local…",
     "Elephants using medicinal plants on Kenya’s Mount Elgon may treat illness and dose their calves, according to eight Sabaot experts, who…",
@@ -8617,7 +8451,7 @@
      "reason": "Names who or where (\"Gujarat\") and what happened (\"See\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "See the Gujarat Village Where Not a Single Elder Eats Alone, and No One Has to Cook",
     "Reported by The Better India",
@@ -8696,7 +8530,7 @@
      "reason": "Names who or where (\"Trial\") and what happened (\"Growing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Growing Food Under Solar Panels: Swedish Broccoli Trial Shows Promise",
     "A Swedish trial found that growing food under solar panels produced similar broccoli heads, a 25-day delay, and 447.6 kilowatt-hours of…",
@@ -8775,7 +8609,7 @@
      "reason": "Names who or where (\"Researcher\") and what happened (\"Got\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "How an Ex-IIT Bombay Researcher’s 26 Paintings Got 200+ Students Talking About Climate Change",
     "In one of Tanmay Shah’s paintings, a farmer’s turban rests over a small green plant growing in a cracked, dry field.",
@@ -8854,7 +8688,7 @@
      "reason": "Names who or where (\"European\") and what happened (\"Will\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "New Euro Banknotes Will Be an Ode to the Continent’s Birds — See the Cash Makeover",
     "Europe is banking on birds. This week, the European Central Bank revealed the designs for six new, bird-themed euro banknotes, featuring…",
@@ -8933,7 +8767,7 @@
      "reason": "Names who or where (\"Boston\") and what happened (\"Sing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "“Sing With Vinny”: Biker Dad Lifts Strangers’ Spirits by Blasting Pop Music on His Harley-Davidson",
     "He’s bearded, tattooed, and known to blast Spice Girls tunes as he steers his Harley-Davidson through the streets of Boston.",
@@ -9012,7 +8846,7 @@
      "reason": "Names who or where (\"app\") and what happened (\"Award\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing loss",
     "Lily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.",
@@ -9091,7 +8925,7 @@
      "reason": "Names who or where (\"Teen\") and what happened (\"Gives\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Teen Cancer Survivor Gives Away Make-A-Wish Wish to Help the Unhoused, Inspiring Others to Pay It Forward",
     "After beating cancer, 14-year-old Jude Baker of Summerville, Georgia, could have wished for anything when Make-A-Wish came knocking.",
@@ -9170,7 +9004,7 @@
      "reason": "Names who or where (\"Scientists\") and what happened (\"Help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug",
     "At the root of more cancer diagnoses than perhaps any other source, a new study is offering the tobacco plant a chance to turn over a new…",
@@ -9249,7 +9083,7 @@
      "reason": "Names who or where (\"Guatemala\") and what happened (\"Follow\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Archeologists Follow Old Looters’ Tunnels to a Pair of Unopened Mayan Tombs and a Big Discovery",
     "Archaeologists in Guatemala are getting their first look at a pair of newly discovered and untouched Mayan tombs that could change how…",
@@ -9328,7 +9162,7 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Clears\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Snowplow Driver Clears 50 Miles Through Blizzard to Get Newborn Baby to Hospital",
     "Reported by Sunny Skyz",
@@ -9407,7 +9241,7 @@
      "reason": "Names who or where (\"Mother\") and what happened (\"Help\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
     "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend.",
@@ -9486,7 +9320,7 @@
      "reason": "Names who or where (\"Kerala\") and what happened (\"Has Been\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "For 10 Years, This Kerala Grandmother Has Been Teaching Children to Write Their First Letters in Sand",
     "Reported by The Better India",
@@ -9565,7 +9399,7 @@
      "reason": "Names who or where (\"Zambia\") and what happened (\"Take\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "In Zambia’s Mubuyu Community, Women Known as ‘Ba Nurse’ Take on Malaria",
     "When Benhildah Nzala heard that a member of her community in Mubuyu, in Zambia’s Chikankata district, had developed a fever, she went to…",
@@ -9644,7 +9478,7 @@
      "reason": "Names who or where (\"South Korea\") and what happened (\"Works\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "This Self-Cooling Film Works Like Sweat to Keep Electronics From Overheating",
     "Self-cooling film from South Korea’s DGIST pulls moisture from the air to cool electronics by up to 18.2°C for over 12 hours, with no…",
@@ -9723,7 +9557,7 @@
      "reason": "Names who or where (\"COP\") and what happened (\"Get\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Animal Welfare and Biodiversity Get a Practical Policy Guide at UN Biodiversity Summit",
     "At COP17, the World Federation for Animals launched guidance linking animal welfare and biodiversity through policy options on wildlife…",
@@ -9802,7 +9636,7 @@
      "reason": "Names who or where (\"Maharashtra\") and what happened (\"Swims\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "An Injured Olive Ridley Swims Again, Thanks to a Maharashtra Artist's Prosthetic Flipper",
     "“It was during my Master's that a professor asked me to paint something deeply personal and intimate.",
@@ -9881,7 +9715,7 @@
      "reason": "Names who or where (\"Tennessee\") and what happened (\"Gets\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Tennessee Mom Gets New Car and a Year of Rent After Passing MD Motivator’s Kindness Test (WATCH)",
     "What happens when a viral content creator hits the streets in search of a simple act of kindness?",
@@ -9960,7 +9794,7 @@
      "reason": "Names who or where (\"Comedy\") and what happened (\"Wins\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Squirrel’s Sneak Attack on an Owl Wins 2026 Comedy Wildlife Photo Awards (LOOK)",
     "A 7-month-old great horned owl fledgling was knocked from its perch by a squirrel—and a photographer won the Comedy Wildlife Photography…",
@@ -10039,7 +9873,7 @@
      "reason": "Names who or where (\"children\") and what happened (\"raised\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised",
     "The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.",
@@ -10118,7 +9952,7 @@
      "reason": "Names who or where (\"Idaho\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Off-Duty Plow Driver Leads Ambulance Carrying Newborn 50 Miles Through Idaho Snowstorm (WATCH)",
     "“We cannot afford to stop or be stranded,” emergency medical personnel told veteran snowplow driver Deloy Kunz as they prepared to rush a…",
@@ -10197,7 +10031,7 @@
      "reason": "Names who or where (\"Rajasthan\") and what happened (\"Helps\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Rajasthan Man Helps 100+ People Earn by Turning Old Tyres Into Life-Size Elephants, Sofas & Swings",
     "At 20, Kuldeep Rot can build a life-size elephant out of discarded tyres, turn old pieces of iron into sculptures, and make sofas, tables…",
@@ -10276,7 +10110,7 @@
      "reason": "Names who or where (\"Brisbane\") and what happened (\"Flourish\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Koalas Flourish in Brisbane Park Again, After Given ‘A Safe Habitat with a Few Boys Around’",
     "News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly…",
@@ -10355,7 +10189,7 @@
      "reason": "Names who or where (\"Couple\") and what happened (\"Adopt\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "After Losing Their Son, Couple in Their 70s Adopt Four Young Children Who Needed a Family",
     "Reported by Sunny Skyz",
@@ -10434,7 +10268,7 @@
      "reason": "Names who or where (\"Hyderabad\") and what happened (\"Builds\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Hyderabad Teen Builds Device To Help 10 Himalayan Villages Get Weather Updates Without Internet",
     "Before stepping out of the house, many of us check the weather on our phones.",
@@ -10513,7 +10347,7 @@
      "reason": "Names who or where (\"Bihar\") and what happened (\"Reserve\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
     "In the forests of West Champaran, Bihar, a tiger’s journey does not necessarily end at the edge of a protected forest.",
@@ -10592,7 +10426,7 @@
      "reason": "Names who or where (\"French Polynesia\") and what happened (\"Planted\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Coral Gardening in French Polynesia: How Island Kids Planted More Than 240,000 Corals",
     "Coral gardening in French Polynesia grew from a backyard nursery in Mo’orea to 240,459 corals planted across three countries, with 58 to…",
@@ -10671,7 +10505,7 @@
      "reason": "Names who or where (\"East\") and what happened (\"Funding\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Climate Adaptation Funding for East Africa Gets a $35 Million Boost",
     "Climate adaptation funding for East Africa gets a $35 million boost as the Adaptation Fund backs cross-border resilience in the Mandera…",
@@ -10750,7 +10584,7 @@
      "reason": "Names who or where (\"Michigan\") and what happened (\"Planted\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "She Planted a Front-Yard Garden and Ended Up Growing a Community",
     "In 2023, I planted a cottage garden in my front yard in Grand Rapids, Michigan, simply because I wanted more flowers in my life.",
@@ -10829,7 +10663,7 @@
      "reason": "Names who or where (\"California\") and what happened (\"Opens\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "California Opens World’s Largest Wildlife Crossing Over 10-Lane Highway to Make Way for Lions",
     "For decades, highways have divided natural landscapes, isolating wildlife and threatening driver safety when animals try to migrate.",
@@ -10908,7 +10742,7 @@
      "reason": "Names who or where (\"North Carolina\") and what happened (\"Wins\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "NC Teacher Wins $309k in Historic 7-Night Win Streak on Wheel of Fortune–And Viewer at Home is Set to Win…",
     "Wheel of Fortune contestant and North Carolina teacher Blake Roberson has made history on the TV game show with an unprecedented…",
@@ -10987,7 +10821,7 @@
      "reason": "Names who or where (\"Assam\") and what happened (\"Discover\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
     "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species.",
@@ -11066,7 +10900,7 @@
      "reason": "Names who or where (\"England\") and what happened (\"Increased\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers",
     "The freshwater fish populations in England’s rivers have increased over the past two decades, shows a new study.",
@@ -11145,7 +10979,7 @@
      "reason": "Names who or where (\"Boy\") and what happened (\"Creates\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Blind Boy Creates First Track Records for 8-yo Age Group So Other Kids Could Set a Goal",
     "A young boy has made himself the fastest blind eight-year-old in the world—by organizing the first-ever timed events of their kind.",
@@ -11224,7 +11058,7 @@
      "reason": "Names who or where (\"app\") and what happened (\"brings\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who…",
     "Someone left a pep talk. Someone else left a pizza order.",
@@ -11303,7 +11137,7 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Stops\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "UPS Driver Stops to Rescue Cat Trapped Upside Down in Thorn Bush, Despite Being Allergic to Cats",
     "Reported by Sunny Skyz",
@@ -11382,7 +11216,7 @@
      "reason": "Names who or where (\"Forest\") and what happened (\"Restoring\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Restoring Forests in the Andes Mountains Brings Back Bears, Birds, and Water for Millions",
     "Global Forest Generation's Acción Andina is restoring forests in the Andes Mountains, planting more than 1.5 million native trees in Peru…",
@@ -11461,7 +11295,7 @@
      "reason": "Names who or where (\"children\") and what happened (\"run\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "These children’s hospitals have something unexpected: Radio stations run by kids",
     "It’s part of the foundation’s Give Happiness Campaign, which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns.",
@@ -11540,7 +11374,7 @@
      "reason": "Names who or where (\"European\") and what happened (\"outselling\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Electric vehicles are now outselling gasoline cars in Europe",
     "The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than…",
@@ -11619,7 +11453,7 @@
      "reason": "Names who or where (\"California\") and what happened (\"Thanks\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in…",
     "Savage Lands’ latest song, “Blind Architects,” is now available to stream.",
@@ -11698,7 +11532,7 @@
      "reason": "Names who or where (\"Assam\") and what happened (\"growing\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "More swamp deer but fewer fawns in Manas’ growing population",
     "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park.",
@@ -11777,7 +11611,7 @@
      "reason": "Names who or where (\"Devi\") and what happened (\"Making\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Making a clean living, one soap bar at a time",
     "Amuli Devi Garasia makes soaps at home in Amlipada village using neem, aloe vera, multani mitti (fuller’s earth), papaya, rose and lemon.",
@@ -11856,7 +11690,7 @@
      "reason": "Names who or where (\"Driver\") and what happened (\"Stops\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Delivery Driver Stops to Sing Christmas Carol on Family's Doorbell Camera",
     "Reported by Sunny Skyz",
@@ -11935,7 +11769,7 @@
      "reason": "Names who or where (\"Kigali\") and what happened (\"crowns\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Africa’s Business Heroes crowns 2026 Grand Prize Winner in Kigali",
     "The ABH Summit and Grand Finale in Kigali, Rwanda, celebrated the Top 10 finalists, selected from over 24,000 applicants, who competed for…",
@@ -12014,7 +11848,7 @@
      "reason": "Names who or where (\"Network\") and what happened (\"bring\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "New members bring fresh perspectives to the European Rewilding Network",
     "Four new initiatives have joined the European Rewilding Network, bringing expertise in wild honey bees, native woodlands, legal support…",
@@ -12093,7 +11927,7 @@
      "reason": "Names who or where (\"Man\") and what happened (\"Pulls\")"
     }
    ],
-   "addedAt": "2026-12-22T12:51:03.736Z",
+   "addedAt": "2026-12-22T12:52:34.224Z",
    "captions": [
     "Man Pulls Unconscious Man From Train Tracks Less Than a Second Before Train Speeds Through",
     "Reported by Sunny Skyz",
