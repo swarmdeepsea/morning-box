@@ -30,6 +30,7 @@ const spills = (page) => page.evaluate(() => {
     const r = document.createRange(); r.selectNodeContents(el);
     const t = el.matches('.tt-body, .osd-place, .foot-note') ? el.getBoundingClientRect() : r.getBoundingClientRect();
     const cap = el.closest('.captions')?.getBoundingClientRect() ?? box;
+    if (el.matches('.foot-note') && el.scrollWidth > el.clientWidth + 1) out.push(`cut off: ${el.textContent}`);
     if (t.width && (t.left < box.left + 2 || t.right > box.right - 2 || t.top < cap.top - 3 || t.bottom > cap.bottom + 3)) out.push(`${el.className || el.tagName} ${el.textContent.slice(0, 40)}`);
   }
   return out;

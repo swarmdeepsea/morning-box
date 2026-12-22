@@ -5,7 +5,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { build, channels, settings } from '../build.mjs';
 import { fitText, widthOf, wrap } from '../og.mjs';
-import { esc, languageNote, pictureHtml } from '../src/screen.js';
+import { esc, languageNote, pictureHtml, textHtml, titleOf } from '../src/screen.js';
+import { homePage, storyPage } from '../templates.mjs';
+import { fill } from '../readme.mjs';
 
 const read = async (f) => JSON.parse(await readFile(new URL(`../../data/${f}`, import.meta.url), 'utf8'));
 const site = { url: 'https://example.org/morning-box/', repo: 'https://github.com/example/morning-box' };
@@ -39,7 +41,7 @@ test('story pages read without JavaScript and link to the source', async () => {
     const main = html.slice(html.indexOf('<main'));
     assert.ok(main.includes(esc(s.title)), `original title: ${s.title}`);
     assert.ok(main.includes(`href="${esc(s.url)}"`));
-    if (s.translation) assert.ok(main.includes(`${languageNote(s)}</p>`) && main.includes(esc(s.translation.title)));
+    if (s.translation?.reviewed) assert.ok(main.includes(`${languageNote(s)}</p>`) && main.includes(esc(s.translation.title)));
     assert.ok(html.includes(`<meta property="og:image" content="${site.url}og/${s.slug}.jpg">`));
   }
 });
@@ -97,9 +99,38 @@ test('text from feeds is escaped', () => {
 test('share images: every headline fits its screen', () => {
   const box = { width: 540, height: 279, max: 54, notch: { width: 124, height: 96 } };
   for (const s of data.stories) {
-    const { size, lines, lead } = fitText(s.translation?.title ?? s.title, box);
+    const { size, lines, lead } = fitText(titleOf(s), box);
     assert.ok(size > 20 && lines.length * size * lead <= box.height, s.title);
     assert.ok(lines.every((l) => widthOf(l, size) <= box.width), s.title);
   }
   assert.deepEqual(wrap('São Paulo amanhece', 10, () => 60), ['São Paulo', 'amanhece']);
+});
+
+test('labels: corrected, reviewed and unreviewed translations each say what they are', () => {
+  const s = data.stories.find((x) => x.language === 'pt' && x.translation), as = (t) => ({ ...s, translation: { title: 'English title', excerpt: 'English text.', from: 'pt', ...t } });
+  assert.equal(languageNote(as({ reviewed: true, corrected: true })), 'Machine translation from Portuguese, corrected');
+  assert.equal(languageNote(as({ reviewed: true })), 'Machine translation from Portuguese');
+  assert.equal(languageNote(as({ reviewed: false })), 'In Portuguese');
+  assert.equal(languageNote({ ...s, translation: undefined }), 'In Portuguese');
+  assert.equal(titleOf(as({ reviewed: true })), 'English title');
+  assert.equal(titleOf(as({ reviewed: false })), s.title);
+});
+
+test('an unreviewed translation is only on its story page, marked as rough', () => {
+  const s = data.stories.find((x) => x.language === 'pt' && x.translation);
+  const raw = { ...s, translation: { title: 'Unread English title', excerpt: 'Unread English text.', from: 'pt', reviewed: false }, captions: [s.title, s.excerpt] };
+  const home = homePage({ site, today: [raw], all: [raw], date: '2026-12-22' });
+  assert.ok(!home.includes('Unread English'), 'not even in the page data');
+  assert.ok(home.includes('In Portuguese') && home.includes(esc(s.title)));
+  assert.ok(!(pictureHtml(raw, 1, '') + textHtml(raw, 1)).includes('Unread English'));
+  const html = storyPage({ site, story: raw, channel: 1, prev: 'a', next: 'b', path: 's/x/' });
+  assert.ok(html.slice(0, html.indexOf('</head>')).includes(esc(s.title)) && !html.slice(0, html.indexOf('Rough machine translation')).includes('Unread English'));
+  assert.match(html, /Rough machine translation<\/h2><p><b>Unread English title/);
+});
+
+test('README: links come from the settings, counts from the data', async () => {
+  const text = await readFile(new URL('../../README.md', import.meta.url), 'utf8'), rejected = await read('rejected.json');
+  const out = fill(text, { site, data, rejected });
+  assert.ok(out.includes(`<${site.url}>`) && out.includes(`<${site.repo}>`) && out.includes(`**${data.stories.length} stories**`));
+  assert.ok(fill(text, { site: { url: '', repo: '' }, data, rejected }).includes('not published yet'));
 });

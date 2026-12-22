@@ -5,12 +5,12 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { RULES } from '../pipeline/filter.mjs';
 import { buildOg } from './og.mjs';
-import { cuttingPage, homePage, howPage, storyPage } from './templates.mjs';
+import { cuttingPage, homePage, howPage, slim, storyPage } from './templates.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.join(here, '..');
 const read = async (file) => JSON.parse(await readFile(path.join(root, file), 'utf8'));
 
-const RULE_TEXT = {
+export const RULE_TEXT = {
   fresh: 'Published in the last 14 days when it was picked.',
   'source-link': 'Links to the original article, and that page opened when we checked.',
   'not-duplicate': 'No other story has the same link or headline. The same event from several outlets becomes one story.',
@@ -42,15 +42,6 @@ export function channels(stories, ids) {
   const rest = stories.filter((s) => !today.includes(s)).sort((a, b) => b.published.localeCompare(a.published));
   return { today, all: [...today, ...rest] };
 }
-
-const FIELDS = ['id', 'slug', 'title', 'url', 'source', 'published', 'language', 'place', 'country', 'topic', 'captions'];
-/** Only what the TV needs, so the page stays light. */
-export const slim = (s) => ({
-  ...Object.fromEntries(FIELDS.map((k) => [k, s[k]])),
-  checks: s.checks.map(({ label, pass, reason }) => ({ label, pass, reason })),
-  ...(s.translation && { translation: { title: s.translation.title } }),
-  ...(s.alsoReportedBy && { alsoReportedBy: s.alsoReportedBy.map(({ source, url }) => ({ source, url })) }),
-});
 
 /** layout.json as simple boxes: the screen by its corner, the knob and button by their centres. */
 export function scenes(layout) {
@@ -95,7 +86,7 @@ export async function build({ outDir = path.join(root, 'dist'), site, og = true 
 
   // pages
   await put('stories.json', JSON.stringify(all.map(slim)));
-  await put('index.html', homePage({ site, today: seven.map(slim), all, date: today.date }));
+  await put('index.html', homePage({ site, today: seven, all, date: today.date }));
   const seen = new Set();
   for (const [i, story] of all.entries()) {
     const at = { site, story, channel: i + 1, prev: all.at(i - 1).slug, next: all[(i + 1) % all.length].slug };

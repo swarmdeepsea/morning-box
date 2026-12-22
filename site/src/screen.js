@@ -7,9 +7,11 @@ export const TOPICS = {
 export const LANGUAGES = { es: 'Spanish', pt: 'Portuguese' };
 export const DISCLAIMER = 'Checks are rules, not proof. Read the source.';
 
-export const titleOf = (s) => s.translation?.title ?? s.title;
+// The English version counts only once it has been read and marked as reviewed.
+export const reviewed = (s) => (s.translation?.reviewed ? s.translation : null);
+export const titleOf = (s) => reviewed(s)?.title ?? s.title;
 export const placeOf = (s) => (!s.place ? '' : !s.country || s.place === s.country ? s.place : `${s.place}, ${s.country}`);
-export const languageNote = (s) => (!LANGUAGES[s.language] ? '' : s.translation ? `Machine translation from ${LANGUAGES[s.language]}` : `In ${LANGUAGES[s.language]}`);
+export const languageNote = (s) => (!LANGUAGES[s.language] ? '' : reviewed(s) ? `Machine translation from ${LANGUAGES[s.language]}${s.translation.corrected ? ', corrected' : ''}` : `In ${LANGUAGES[s.language]}`);
 export const longDate = (iso) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 export const shortDate = (iso) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }).format(new Date(iso));
 
@@ -17,13 +19,13 @@ export const shortDate = (iso) => new Intl.DateTimeFormat('en-GB', { day: 'numer
 // The browser still measures, and shrinks further if a font or a very long word needs it.
 export const typeSize = (length, room = 4300, max = 9.6) => Math.min(max, Math.sqrt(room / Math.max(length, 1))).toFixed(2);
 
-const lang = (s) => (s.translation || s.language === 'en' ? '' : ` lang="${esc(s.language)}"`);
+const lang = (s) => (reviewed(s) || s.language === 'en' ? '' : ` lang="${esc(s.language)}"`);
 
 /** The picture side. `base` is the relative path to the site root. */
 export function pictureHtml(s, channel, base) {
   const note = languageNote(s);
   return `<div class="osd"><span class="osd-ch">CH ${String(channel).padStart(2, '0')}</span><span class="osd-place">${esc(placeOf(s) || TOPICS[s.topic])}</span><span class="ticks" aria-hidden="true">${s.captions.map((_, i) => `<i${i ? '' : ' class="now"'}></i>`).join('')}</span></div>
-<ol class="captions"${lang(s)}>${s.captions.map((c, i) =>
+<ol class="captions${note.length > 34 ? ' noted' : ''}"${lang(s)}>${s.captions.map((c, i) =>
     `<li class="caption${i ? '' : ' on'}${i ? ' said' : ' headline'}" style="--fs:${typeSize(c.length, i ? 4600 : c.length > 80 ? 3900 : 3400, i ? 8 : 9.6)}">${i ? '' : `<img class="prop" draggable="false" src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512">`}<span>${esc(c)}</span></li>`).join('')}</ol>
 <div class="foot"><span class="foot-note">${esc(note || s.source)}</span></div>`;
 }

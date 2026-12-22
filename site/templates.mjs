@@ -1,5 +1,14 @@
 // HTML for every page. No framework: plain functions that return strings. `base` is the relative path to the site root.
-import { DISCLAIMER, LANGUAGES, TOPICS, esc, languageNote, longDate, pictureHtml, placeOf, textHtml, titleOf } from './src/screen.js';
+import { DISCLAIMER, LANGUAGES, TOPICS, esc, languageNote, longDate, pictureHtml, placeOf, reviewed, textHtml, titleOf } from './src/screen.js';
+
+const FIELDS = ['id', 'slug', 'title', 'url', 'source', 'published', 'language', 'place', 'country', 'topic', 'captions'];
+/** Only what the TV needs, so the page stays light. */
+export const slim = (s) => ({
+  ...Object.fromEntries(FIELDS.map((k) => [k, s[k]])),
+  checks: s.checks.map(({ label, pass, reason }) => ({ label, pass, reason })),
+  ...(s.translation?.reviewed && { translation: { title: s.translation.title, reviewed: true, ...(s.translation.corrected && { corrected: true }) } }),
+  ...(s.alsoReportedBy && { alsoReportedBy: s.alsoReportedBy.map(({ source, url }) => ({ source, url })) }),
+});
 
 export const REGIONS = ['Africa', 'Asia', 'Europe', 'Latin America', 'North America', 'Oceania', 'World'];
 export const BOUNTY = 'https://poidh.xyz/base/bounty/1627';
@@ -78,7 +87,7 @@ ${site.repo ? `<a href="${esc(site.repo)}">Source code</a>` : ''}
 function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
   const s = story ?? stories[0];
   const home = mode === 'today';
-  const slim = home ? stories : [s];
+  const shown = (home ? stories : [s]).map(slim);
   return `<section class="tv" aria-label="Morning Box television">
 <div class="panel top">${home ? '<h1 class="wordmark">Morning Box</h1>' : `<a class="wordmark" href="${base}">Morning Box</a>`}<a class="btn" href="${home ? '#guide' : '#story'}">${home ? 'See TV Guide' : 'Read it'}${icon.down}</a></div>
 <div class="stage">
@@ -102,11 +111,11 @@ function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
 </div>
 <a class="btn plain cue" href="${home ? '#guide' : '#story'}">${home ? 'See TV Guide' : 'Read the story'}${icon.down}</a>
 <p class="sr" id="tv-live" aria-live="polite"></p>
-<script type="application/json" id="tv-data">${json({ mode, base, date, channel, prev, next, stories: slim })}</script>
+<script type="application/json" id="tv-data">${json({ mode, base, date, channel, prev, next, stories: shown })}</script>
 </section>`;
 }
 
-const rowHtml = (s, base) => `<li class="row" data-topic="${esc(s.topic)}" data-region="${esc(s.region)}"><a href="${base}s/${s.slug}/"><img src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512" loading="lazy"><span class="row-title"${!s.translation && s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(titleOf(s))}</span><span class="row-meta"><b>${esc(placeOf(s) || s.region)}</b><span class="dot"> · </span><span>${esc(s.source)}${languageNote(s) ? `. ${languageNote(s)}` : ''}</span><span class="dot"> · </span><time class="age" data-age datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></span></a></li>`;
+const rowHtml = (s, base) => `<li class="row" data-topic="${esc(s.topic)}" data-region="${esc(s.region)}"><a href="${base}s/${s.slug}/"><img src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512" loading="lazy"><span class="row-title"${!reviewed(s) && s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(titleOf(s))}</span><span class="row-meta"><b>${esc(placeOf(s) || s.region)}</b><span class="dot"> · </span><span>${esc(s.source)}${languageNote(s) ? `. ${languageNote(s)}` : ''}</span><span class="dot"> · </span><time class="age" data-age datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></span></a></li>`;
 
 const pills = (filter, options) => options.map(([value, label], i) => `<button type="button" class="pill" data-filter="${filter}" data-value="${esc(value)}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('');
 
@@ -141,9 +150,9 @@ export function homePage({ site, today, all, date }) {
 
 export function storyPage({ site, story: s, channel, prev, next, path }) {
   const base = '../../', title = titleOf(s), note = languageNote(s), lang = LANGUAGES[s.language];
-  const text = s.translation?.excerpt ?? s.excerpt;
+  const text = reviewed(s)?.excerpt ?? s.excerpt;
   const others = s.alsoReportedBy ?? [];
-  const own = s.translation || s.language === 'en' ? '' : ` lang="${esc(s.language)}"`;
+  const own = reviewed(s) || s.language === 'en' ? '' : ` lang="${esc(s.language)}"`;
   const body = `<a class="skip" href="#story">Skip to the story</a>${tvHtml({ base, mode: 'story', story: s, channel, prev, next })}
 <main id="story" class="wrap story"><article>
 <p class="where">${esc([placeOf(s) || s.region, TOPICS[s.topic]].join(' · '))}</p>
@@ -151,7 +160,8 @@ export function storyPage({ site, story: s, channel, prev, next, path }) {
 ${note ? `<p class="lang-note">${esc(note)}</p>` : ''}
 ${text ? `<p class="excerpt"${own}>${esc(text)}</p>` : ''}
 <div class="actions"><a class="btn dark" href="${esc(s.url)}" target="_blank" rel="noopener">Read it at ${esc(s.source)}</a><button type="button" class="btn share" data-title="${esc(title)}" hidden>Share this story</button><span class="share-said" role="status"></span></div>
-${s.translation ? `<section class="original"><h2>The original, in ${lang}</h2><p lang="${esc(s.language)}"><b>${esc(s.title)}</b></p>${s.excerpt ? `<p lang="${esc(s.language)}">${esc(s.excerpt)}</p>` : ''}</section>` : ''}
+${s.translation && !reviewed(s) ? `<section class="original rough"><h2>Rough machine translation</h2><p><b>${esc(s.translation.title)}</b></p>${s.translation.excerpt ? `<p>${esc(s.translation.excerpt)}</p>` : ''}<p>Nobody has checked this translation yet.</p></section>` : ''}
+${reviewed(s) ? `<section class="original"><h2>The original, in ${lang}</h2><p lang="${esc(s.language)}"><b>${esc(s.title)}</b></p>${s.excerpt ? `<p lang="${esc(s.language)}">${esc(s.excerpt)}</p>` : ''}</section>` : ''}
 <section class="about"><h2>Where it comes from</h2><dl><dt>Source</dt><dd>${esc(s.source)}</dd><dt>Published</dt><dd><time datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></dd><dt>Link</dt><dd>${out(s.url, s.url.replace(/^https:\/\/(www\.)?/, ''))}</dd></dl>
 ${others.length ? `<h3 style="margin-top:22px">Also reported by</h3><ul class="also">${others.map((o) => `<li>${out(o.url, o.source)}</li>`).join('')}</ul>` : ''}</section>
 <section class="about"><h2>What we checked</h2><ul class="checks">${s.checks.map((c) => `<li><b>${esc(c.label)}: ${c.pass ? 'pass' : 'fail'}</b>${esc(c.reason)}</li>`).join('')}</ul><p>${DISCLAIMER}</p></section>
@@ -184,8 +194,8 @@ export function howPage({ site, data, rules, ruleText }) {
 <p>Last refresh: <b>${when}</b>. ${good} of ${data.feeds.length} feeds answered.</p>
 <h2>The rules</h2><p>A story gets a channel only if it passes all ${rules.length}.</p><ul>${rules.map((r) => `<li><b>${esc(r.label)}.</b> ${esc(ruleText[r.id])}</li>`).join('')}</ul>
 <p>The rules read headlines and summaries, not whole articles. They can be wrong both ways. ${DISCLAIMER}</p><p class="plain-links"><a href="${base}cutting-room/">See what the rules turned away</a></p>
-<h2>Today’s seven</h2><p>Each day seven stories are chosen by date, from at least four regions and with no more than two from one source. How many you have watched is kept in your own browser and goes nowhere.</p>
-<h2>Translations</h2><p>Stories in Portuguese and Spanish are translated into English by a small open model that runs inside the refresh. Some were corrected afterwards, but most new ones are read by nobody first. If the numbers or names do not match the original, we show the original instead. The story page always has the original text.</p>
+<h2>Today’s seven</h2><p>Each day seven stories are chosen by a simple score. It favours kindness, community and nature, a person or animal doing something, a named place and a short headline. It marks down policy, business and series titles. There are at least four regions, and no more than two stories from one source. How many you have watched is kept in your own browser and goes nowhere.</p>
+<h2>Translations</h2><p>Stories in Portuguese and Spanish are translated into English by a small open model that runs inside the refresh. The TV and the guide show the English only after it has been reviewed, and say so when it was corrected. The review was done by an AI assistant, not by a native speaker. Until then you see the original headline, and a rough translation on the story page. The story page always has the original text.</p>
 <h2>Made with</h2><ul class="plain-links"><li>Clay scenes made for this project</li><li>Type: DynaPuff, Atkinson Hyperlegible Next and VT323, under the SIL Open Font License</li><li>Translation: OPUS-MT models by Helsinki-NLP</li></ul></div>
 <h2 style="margin-top:56px">The feeds</h2><table class="feeds"><thead><tr><th scope="col">Source</th><th scope="col">Last refresh</th><th scope="col" class="n">On the TV</th></tr></thead><tbody>${data.feeds.map((f) => `<tr><td>${f.homepage ? out(f.homepage, f.name) : esc(f.name)}</td><td>${f.ok ? `Read ${f.items} items` : 'Did not answer'}</td><td class="n">${f.inBox ?? 0}</td></tr>`).join('')}</tbody></table></main>`;
   return page({ site, base, path: 'how/', title: 'How it works | Morning Box', description: 'The feeds, the rules and the last refresh behind Morning Box.', image: 'og/home.jpg', body });
