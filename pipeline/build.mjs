@@ -34,10 +34,10 @@ function halves(text) {
 
 /**
  * HOOK. Returns the 2 or 3 silent captions the TV shows for a story: the headline, then the summary.
- * Only the publisher's own title and summary (or their translation) are used. Nothing is added.
+ * Only the publisher's own title and summary are used, or their translation once it has been reviewed. Nothing is added.
  */
 export function captionsFor(story) {
-  const { title, excerpt } = story.translation ?? story;
+  const { title, excerpt } = story.translation?.reviewed ? story.translation : story;
   const text = excerpt.replace(/^[\p{Lu}\s,.]{3,40}(?:, \p{L}+)? — /u, ''); // "JAKARTA — "
   const rest = text.length >= 25 ? halves(text) : [];
   return [title, ...(rest.length ? rest : [`Reported by ${story.source}`])];

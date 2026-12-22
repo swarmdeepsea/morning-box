@@ -1,39 +1,82 @@
 // "Today's 7": seven stories for one date, kept for the whole day even when new stories arrive.
+//
+// Every story gets a score from its headline. The rules are below, and nothing else counts:
+//   +3  topic is kindness            +2  topic is nature or community
+//   +3  a person or an animal does something ("Barber ... Help")
+//   +2  a named place                +2  90 characters or fewer
+//   +1  full three captions
+//   -4  a colon ("The Return: ..."), the mark of a series title
+//   -4  policy, politics or public money
+//   -4  business or a product launch
+//   -3  opens like a feature ("How", "Meet", "This", "The Architect Who")
+//   -3  alarming words ("fireball", "deadly"), even when it ends well
+//   -2  more than 7 days old
+// Seven are then taken from the top, spread over regions, sources and topics. A story under 4 points gets in only
+// if the day is too thin without it, and nothing repeats within 14 days while there are others.
+// The opener is the best one in which a person or an animal does something.
 import { createHash } from 'node:crypto';
+import { words } from './fetch.mjs';
 
 export const SEVEN = 7;
+const RULES = 3; // raise when the scoring changes, so that today is chosen again
 const KEEP_DAYS = 14;
 const luck = (date, id) => createHash('sha256').update(`${date}:${id}`).digest('hex');
-// Worth a place in the guide, but not the warmest way to start a morning.
-const DRY = /\b(?:invest\w*|fund(?:s|ing)?|framework|policy|regulat\w+|bill|COP\d+|grants?|summit|partners with|centres|adaptation|network|platform|strategy|resilien\w+|commissions?)\b/i;
-const isFull = (s) => s.captions.length === 3;
 
-/** Same date and same stories always give the same seven. */
-export function chooseToday(stories, date, avoid = new Set()) {
-  const age = (s) => (Date.parse(`${date}T23:59:59Z`) - Date.parse(s.published)) / 864e5;
-  const rank = (s) => (avoid.has(s.id) ? 4 : 0) + (age(s) > 7 ? 2 : 0) + (isFull(s) ? 0 : 1) + (DRY.test(s.captions[0]) ? 2 : 0);
-  const pool = [...stories].sort((a, b) => rank(a) - rank(b) || luck(date, a.id).localeCompare(luck(date, b.id)));
-  const picked = [];
-  const count = (key, value) => picked.filter((s) => s[key] === value).length;
-  // Strict first, then looser, so a thin day still gets seven. Never more than 2 from one source.
-  for (const [perRegion, perSource, perTopic] of [[1, 1, 2], [1, 1, 7], [2, 1, 3], [2, 2, 7], [7, 2, 7]]) {
-    for (const s of pool) {
-      if (picked.length === SEVEN) break;
-      if (picked.includes(s) || count('region', s.region) >= perRegion || count('source', s.source) >= perSource || count('topic', s.topic) >= perTopic) continue;
-      picked.push(s);
-    }
-  }
-  // Open with a short headline from a named place: it is the first thing anybody sees.
-  const opener = [...picked].sort((a, b) => (!!b.place - !!a.place) || a.captions[0].length - b.captions[0].length)[0];
-  return opener ? [opener, ...picked.filter((s) => s !== opener)].map((s) => s.id) : [];
+const WHO = words(`man|men|woman|women|boy|boys|girl|girls|child|children|kid|kids|baby|babies|newborn|teen|teens|teenager|mom|mum|mother|dad|father|parents|grandmother|grandma|grandfather|grandson|granddaughter|couple|family|families|son|daughter|brother|sister|friend|friends|stranger|strangers|neighbor|neighbors|neighbour|neighbours|villagers|residents|volunteer|volunteers|student|students|teacher|nurse|doctor|doctors|driver|barber|farmer|farmers|firefighter|firefighters|responders|inmates|judge|singer|artist|fighter|fan|survivor|adventurer|officer|refugees|dog|dogs|puppy|puppies|pup|cat|cats|kitten|horse|cow|elephant|elephants|bear|bears|cub|koala|koalas|kangaroo|chimpanzee|dingo|whale|dolphin|turtle|turtles|bird|birds|owl|squirrel|lion|lions|tiger|tigers|penguin|penguins|otter|seal|olive ridley|\\d+-YO`, 'iu');
+const DOES = words(`rescue|rescues|rescued|save|saves|saved|help|helps|helped|build|builds|built|give|gives|gave|donate|donates|donated|raise|raises|raised|adopt|adopts|adopted|free|frees|freed|teach|teaches|taught|sew|sews|sewed|find|finds|found|turn|turns|turned|plant|plants|planted|clear|clears|cleared|stop|stops|stopped|sing|sings|sang|surprise|surprises|surprised|swim|swims|swam|outlives|outlived|survives|survived|honour|honours|honor|honors|create|creates|created|lead|leads|led|carry|carries|carried|lift|lifts|lifted|return|returns|returned|protect|protects|protected|restore|restores|restored|bring|brings|brought|share|shares|shared|recycle|recycles|recycled|feed|feeds|fed|fly|flies|flew|rush|rushes|rushed|cheer|cheers|cheered|walks|walked|reunites|reunited|receives|received|gets|get|flags|unite|unites|learned|won|wins|is born|become|becomes`, 'iu');
+const POLICY = words(`policy|policies|law|bill|ban|bans|minister|ministry|government|governments|governor|senate|chamber|regulat\\p{L}*|court|framework|summit|COP\\d+|fund|funds|funding|funded|grant|grants|investment|invests|strategy|adaptation|resilience|resilient|SUS|runs for office|partners with|study|network`, 'iu');
+const BUSINESS = words(`business|businesses|startup|start-up|company|companies|crore|market|sales|selling|outselling|app|AI|platform|launch|launches|launched|product|device|boss|brand|commerciali[sz]e|award-winning|economy|livelihood|livelihoods`, 'iu');
+const ALARM = words(`fireball|explosion|trafficking|burning|deadly|deadliest|screams|killed|psychosis`, 'iu');
+const ACTS = 'someone does something', GOOD = 4;
+
+/** The English headline, or nothing when the only English one is an unread machine translation. */
+const headline = (s) => (s.language === 'en' ? s.title : s.translation?.reviewed ? s.translation.title : null);
+export const eligible = (s) => !!headline(s);
+
+/** Returns { score, why }, so a choice can always be explained. */
+export function scoreOf(s, date) {
+  const h = headline(s) ?? '', why = [];
+  const add = (points, reason, yes) => { if (yes) why.push([points, reason]); };
+  add(3, 'kindness', s.topic === 'kindness');
+  add(2, s.topic, s.topic === 'nature' || s.topic === 'community');
+  add(3, ACTS, WHO.test(h) && DOES.test(h));
+  add(2, 'named place', !!s.place);
+  add(2, 'short', h.length <= 90);
+  add(1, 'three captions', s.captions?.length === 3);
+  add(-4, 'colon title', /:\s/.test(h));
+  add(-4, 'policy', POLICY.test(h));
+  add(-4, 'business', BUSINESS.test(h));
+  add(-3, 'feature', /^\W*(?:how|why|what|meet|see|this|these|inside|at \d+|for \d+ years|from|in the|the (?:\w+ ){1,2}who)\b/i.test(h));
+  add(-3, 'alarming', ALARM.test(h));
+  add(-2, 'over a week old', (Date.parse(`${date}T23:59:59Z`) - Date.parse(s.published)) / 864e5 > 7);
+  return { score: why.reduce((n, [p]) => n + p, 0), why };
 }
 
-/** `state` is data/today.json: { date, ids, history: { date: ids } } */
+/** Same date and same stories always give the same seven, best first. */
+export function chooseToday(stories, date, avoid = new Set()) {
+  const pool = stories.filter(eligible).map((s) => { const { score, why } = scoreOf(s, date); return { s, score: score - (avoid.has(s.id) ? 100 : 0), acts: why.some(([, r]) => r === ACTS) }; })
+    .sort((a, b) => b.score - a.score || luck(date, a.s.id).localeCompare(luck(date, b.s.id)));
+  const picked = [];
+  const count = (key, value) => picked.filter(({ s }) => s[key] === value).length;
+  // Strict first, then looser, so a thin day still gets seven. Never more than 2 from one source.
+  for (const [perRegion, perSource, perTopic, least] of [[1, 1, 2, GOOD], [1, 1, 7, GOOD], [2, 1, 3, GOOD], [2, 2, 7, GOOD], [3, 2, 7, -50], [7, 2, 7, -Infinity]]) {
+    for (const p of pool) {
+      if (picked.length === SEVEN) break;
+      if (picked.includes(p) || p.score < least || count('region', p.s.region) >= perRegion || count('source', p.s.source) >= perSource || count('topic', p.s.topic) >= perTopic) continue;
+      picked.push(p);
+    }
+  }
+  picked.sort((a, b) => pool.indexOf(a) - pool.indexOf(b));
+  const opener = picked.find((p) => p.acts) ?? picked[0];
+  return [opener, ...picked.filter((p) => p !== opener)].filter(Boolean).map(({ s }) => s.id);
+}
+
+/** `state` is data/today.json: { date, rules, ids, history: { date: ids } } */
 export function updateToday(state, stories, now = new Date()) {
   const date = now.toISOString().slice(0, 10);
-  const live = new Set(stories.map((s) => s.id));
-  if (state?.date === date && state.ids.length === Math.min(SEVEN, stories.length) && state.ids.every((id) => live.has(id))) return state;
+  const able = stories.filter(eligible), live = new Set(able.map((s) => s.id));
+  if (state?.date === date && state.rules === RULES && state.ids.length === Math.min(SEVEN, able.length) && state.ids.every((id) => live.has(id))) return state;
   const history = Object.fromEntries(Object.entries({ ...state?.history, ...(state?.date && state.date !== date && { [state.date]: state.ids }) })
     .filter(([d]) => now - Date.parse(d) < KEEP_DAYS * 864e5));
-  return { date, ids: chooseToday(stories, date, new Set(Object.values(history).flat())), history };
+  return { date, rules: RULES, ids: chooseToday(stories, date, new Set(Object.values(history).flat())), history };
 }

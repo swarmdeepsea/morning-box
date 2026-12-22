@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:34:24.263Z",
+ "generatedAt": "2026-12-22T13:47:49.438Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 31
+   "inBox": 32
   },
   {
    "name": "The Optimist Daily",
@@ -119,7 +119,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 19
+   "inBox": 20
   },
   {
    "name": "Conexão Planeta",
@@ -298,6 +298,85 @@
    ]
   },
   {
+   "id": "ed9668457196",
+   "slug": "three-fifth-graders-raise-more-than-4-500-for-their-teacher-after-her-ed9668",
+   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+   "excerpt": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her…",
+   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+   "source": "Good News Network",
+   "published": "2026-12-22T13:30:33.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Utah",
+   "country": "United States",
+   "lat": 39.3,
+   "lon": -111.7,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Utah\") and what happened (\"Raise\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:47:06.788Z",
+   "captions": [
+    "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+    "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand.",
+    "On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her…"
+   ]
+  },
+  {
    "id": "a69cead5bef2",
    "slug": "get-in-woman-and-her-dog-surrounded-by-coyotes-rescued-by-stranger-a69cea",
    "title": "'Get In!': Woman and Her Dog Surrounded by Coyotes Rescued by Stranger Who Followed Her Screams",
@@ -453,6 +532,92 @@
     "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online",
     "retailers after legislation passed in mid-December. Personalized or dynamic pricing is often…"
    ]
+  },
+  {
+   "id": "7d34d917b945",
+   "slug": "senado-aprova-regulamentacao-da-profissao-de-brigadistas-florestais-7d34d9",
+   "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
+   "excerpt": "Uma vitória histórica para os homens e mulheres que arriscam a própria vida para salvar nossas florestas e nossos animais dos incêndios. O Senado aprovou nesta segunda-feira (21) o projeto que…",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-22T09:17:13.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"aprova\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Senado\") and what happened (\"aprova\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Senate approves regulation of the forest firefighter profession; bill goes to Lula for signature",
+    "A historic victory for men and women who risk their lives to save our forests and our animals from fires.",
+    "The Senate approved on Monday (21) the bill that…"
+   ],
+   "translation": {
+    "title": "Senate approves regulation of the forest firefighter profession; bill goes to Lula for signature",
+    "excerpt": "A historic victory for men and women who risk their lives to save our forests and our animals from fires. The Senate approved on Monday (21) the bill that…",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
+   }
   },
   {
    "id": "27c4da0cc707",
@@ -614,6 +779,7 @@
     "title": "SUS will offer 810 places on free doula courses to humanise births",
     "excerpt": "Anyone who has been through a birth knows the difference it makes to have someone at your side, holding your hand, calming you and explaining each step. Now SUS will train more of these professionals: there will be 810 places in…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -774,91 +940,6 @@
     "New marine species discovered in Argentina total 57, plus five new genera, identified in two weeks",
     "from deep-sea samples collected in the Mar del Plata Canyon, including a horned sea cucumber named…"
    ]
-  },
-  {
-   "id": "43c90c9effe8",
-   "slug": "moradores-usam-panela-para-resgatar-cachorrinha-e-filhotes-durante-43c90c",
-   "title": "Moradores usam panela para resgatar cachorrinha e filhotes durante enchente; vídeo",
-   "excerpt": "O amor pelos animais fez moradores de Santaní, no departamento de San Pedro, no Paraguai, improvisarem um resgate daqueles que emocionam. Eles usaram uma panela grande no resgate de cachorrinha e…",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/22/moradores-panela-resgate-cachorrinha-filhotes-enchente",
-   "source": "Só Notícia Boa",
-   "published": "2026-12-22T08:55:32.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "story",
-   "place": "Paraguay",
-   "country": "Paraguay",
-   "lat": -23,
-   "lon": -58,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"resgatar\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Paraguay\") and what happened (\"usam\")"
-    }
-   ],
-   "addedAt": "2026-12-22T13:16:53.407Z",
-   "captions": [
-    "Residents use a cooking pot to rescue a dog and her puppies during a flood",
-    "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay,",
-    "to improvise a moving rescue. They used a large pot to rescue the little dog and…"
-   ],
-   "translation": {
-    "title": "Residents use a cooking pot to rescue a dog and her puppies during a flood",
-    "excerpt": "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay, to improvise a moving rescue. They used a large pot to rescue the little dog and…",
-    "from": "pt",
-    "corrected": true
-   }
   },
   {
    "id": "64370e631da7",
@@ -1100,25 +1181,26 @@
     "title": "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
     "excerpt": "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over! Today (21) was their last day in the unhealthy enclosure in which…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
   {
-   "id": "574ef6383b75",
-   "slug": "new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-574ef6",
-   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-   "excerpt": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying…",
-   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-   "source": "Mongabay",
-   "published": "2026-12-22T00:11:12.000Z",
-   "language": "en",
-   "region": "Asia",
+   "id": "43c90c9effe8",
+   "slug": "moradores-usam-panela-para-resgatar-cachorrinha-e-filhotes-durante-43c90c",
+   "title": "Moradores usam panela para resgatar cachorrinha e filhotes durante enchente; vídeo",
+   "excerpt": "O amor pelos animais fez moradores de Santaní, no departamento de San Pedro, no Paraguai, improvisarem um resgate daqueles que emocionam. Eles usaram uma panela grande no resgate de cachorrinha e…",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/22/moradores-panela-resgate-cachorrinha-filhotes-enchente",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-22T08:55:32.000Z",
+   "language": "pt",
+   "region": "Latin America",
    "regionFrom": "story",
-   "place": "Sulawesi",
-   "country": "Indonesia",
-   "lat": -1.85,
-   "lon": 120.53,
-   "topic": "nature",
+   "place": "Paraguay",
+   "country": "Paraguay",
+   "lat": -23,
+   "lon": -58,
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
@@ -1166,21 +1248,28 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"New flying frog species\""
+     "reason": "Headline shows something going right: \"resgatar\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
+     "reason": "Names who or where (\"Paraguay\") and what happened (\"usam\")"
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-    "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays",
-    "its eggs in a jelly-like mass, a method not previously documented among the island’s flying…"
-   ]
+    "Residents use a cooking pot to rescue a dog and her puppies during a flood",
+    "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay,",
+    "to improvise a moving rescue. They used a large pot to rescue the little dog and…"
+   ],
+   "translation": {
+    "title": "Residents use a cooking pot to rescue a dog and her puppies during a flood",
+    "excerpt": "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay, to improvise a moving rescue. They used a large pot to rescue the little dog and…",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
+   }
   },
   {
    "id": "ff023cd28fd8",
@@ -1264,6 +1353,7 @@
     "title": "Brazilian who learned English on YouTube wins R$ 2.3 million scholarship in the USA",
     "excerpt": "Look how far this young Brazilian from a public school, who learned English on her own through YouTube, has come! At 17, Maria Fernanda Éssi, from Bahia, won a scholarship of more than R$ 2.3…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -1349,6 +1439,7 @@
     "title": "Stella the dog flies home to Recife with Azul after cancer treatment in SP",
     "excerpt": "Stella came home on her family's lap, inside the cabin, and the whole plane applauded. Stella the dog is returning home after finishing treatment in São Paulo and landing in Recife this…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -1434,6 +1525,7 @@
     "title": "Judge moved to tears as he frees innocent man after 19 years in prison in the USA",
     "excerpt": "A moving scene of justice and humanity, just before Christmas. Judge Javier Bailey II did not hide his emotion as he overturned the conviction of Andrew Hayes, a man who spent 19 years in prison…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -1593,6 +1685,85 @@
     "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
     "Think about the last time you laughed without holding back. Perhaps it was a friend's joke or an unexpected moment at work.",
     "You laughed without measuring your voice or wondering whether you were…"
+   ]
+  },
+  {
+   "id": "574ef6383b75",
+   "slug": "new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-574ef6",
+   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+   "excerpt": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying…",
+   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+   "source": "Mongabay",
+   "published": "2026-12-22T00:11:12.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Sulawesi",
+   "country": "Indonesia",
+   "lat": -1.85,
+   "lon": 120.53,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"New flying frog species\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+    "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays",
+    "its eggs in a jelly-like mass, a method not previously documented among the island’s flying…"
    ]
   },
   {
@@ -2460,13 +2631,15 @@
    "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
-    "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar",
-    "(Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…"
+    "The Brazilian state of Mato Grosso created two new wildlife refuges to protect the jaguar (Panthera",
+    "onca) in the Pantanal, the wetland that is home to the highest density of these cats in the…"
    ],
    "translation": {
     "title": "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
-    "excerpt": "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar (Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…",
-    "from": "es"
+    "excerpt": "The Brazilian state of Mato Grosso created two new wildlife refuges to protect the jaguar (Panthera onca) in the Pantanal, the wetland that is home to the highest density of these cats in the…",
+    "from": "es",
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -2551,6 +2724,7 @@
     "title": "New platform brings science and conservation closer for almost 190,000 Brazilian species",
     "excerpt": "Brazil now has a platform that gathers scientific information about almost 190,000 species of its biodiversity, in an effort to bring the knowledge produced by…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -3109,6 +3283,7 @@
     "title": "Indigenous and farming communities conserve 2000 hectares of páramo to help face climate change in Ecuador",
     "excerpt": "In the province of Cañar, in the Ecuadorian Andes, there are indigenous communities that for more than 30 years have been transforming the way they use and manage their territories to conserve the…",
     "from": "es",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -3273,6 +3448,7 @@
     "title": "Fighter gives up title and trip to Spain to honour his master",
     "excerpt": "A lesson in gratitude, respect and humility on the mat! The fighter hands the title to his master: Caio Jardim, a Brazilian jiu-jitsu fighter, gave up competing for the title of champion and a…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -3437,6 +3613,7 @@
     "title": "Black oncilla cub survives thanks to the care of a young Brazilian",
     "excerpt": "A lesson in love and dedication to animals! The black oncilla survives after having difficulty feeding since birth and receiving weeks of intensive care in Maragogi, on the coast…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -3522,6 +3699,7 @@
     "title": "103-year-old woman sews 150 comfort toys to give to nursery children at Christmas",
     "excerpt": "What spirit and what a generous heart! Dona Elcy Assunção Padilha, 103, sews more than 150 comfort toys in under three months as presents for children at a public nursery.",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -3599,14 +3777,16 @@
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
+    "Boy who spent 6 years waiting for adoption is adopted and will have a family this Christmas",
     "The best Christmas present this boy could get!",
-    "At 10, King, the boy gets family this Christmas, after spending about six years in the child care system."
+    "At 10, King is getting a family this Christmas, after spending about six years in the foster care system. And…"
    ],
    "translation": {
-    "title": "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
-    "excerpt": "The best Christmas present this boy could get! At 10, King, the boy gets family this Christmas, after spending about six years in the child care system.",
-    "from": "pt"
+    "title": "Boy who spent 6 years waiting for adoption is adopted and will have a family this Christmas",
+    "excerpt": "The best Christmas present this boy could get! At 10, King is getting a family this Christmas, after spending about six years in the foster care system. And…",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -3684,13 +3864,15 @@
    "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
     "Baby is born on a plane and wins free air tickets until the age of 18",
-    "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean.",
-    "So he won a present from the airline: an international trip for free a year until…"
+    "What luck! A baby was born on board a plane while his mother was crossing the Atlantic Ocean.",
+    "So the airline gave him a big present: one free international trip a year until…"
    ],
    "translation": {
     "title": "Baby is born on a plane and wins free air tickets until the age of 18",
-    "excerpt": "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean. So he won a present from the airline: an international trip for free a year until…",
-    "from": "pt"
+    "excerpt": "What luck! A baby was born on board a plane while his mother was crossing the Atlantic Ocean. So the airline gave him a big present: one free international trip a year until…",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -3774,7 +3956,8 @@
    "translation": {
     "title": "Lucas Pinheiro wins in Italy and expands world leadership in skiing",
     "excerpt": "Lucas Pinheiro Braathen came down the mountain under rain, with little visibility, and yet no one was faster than him in Alta Badia, Italy.",
-    "from": "pt"
+    "from": "pt",
+    "reviewed": true
    }
   },
   {
@@ -3851,13 +4034,16 @@
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Indigenous and farmers unite to protect ecological corridor in MS",
-    "Young indigenous people, very attentive, accompany the conversation…"
+    "Indigenous people and farmers unite to protect ecological corridor in MS",
+    "Eudes de Souza opens a large map on the wooden table in front of the fire brigade's post.",
+    "Young Indigenous people follow the conversation closely…"
    ],
    "translation": {
-    "title": "Indigenous and farmers unite to protect ecological corridor in MS",
-    "excerpt": "Young indigenous people, very attentive, accompany the conversation…",
-    "from": "pt"
+    "title": "Indigenous people and farmers unite to protect ecological corridor in MS",
+    "excerpt": "KADIWÉU INDIGENOUS LAND, MS — Eudes de Souza opens a large map on the wooden table in front of the fire brigade's post. Young Indigenous people follow the conversation closely…",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -4653,6 +4839,7 @@
     "title": "Baby has corn kernel removed from lung, smiles again and moves Brazil",
     "excerpt": "Arthur Monteiro smiled again in his hospital bed, his little eyes shining for the camera: the baby who had corn removed from his lung after a journey of almost 4,000 kilometres is recovering in…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -4738,6 +4925,7 @@
     "title": "They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000",
     "excerpt": "The room filled with teddy bears from wall to wall: the city of Plymouth, in England, asked for 570 bears for children in care and received more than 4,000 new soft toys for Christmas.",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -4823,6 +5011,7 @@
     "title": "Student with intellectual disability earns top marks for final Physics project",
     "excerpt": "Josué Costa de Souza held his work in his hands, smiled for the photo and made history: the student with an intellectual disability got top marks defending his final degree project, and…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -4908,6 +5097,7 @@
     "title": "Gabriel Medina wins fourth world surfing title in Hawaii",
     "excerpt": "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing: Medina secured the fourth world title of his career this Saturday, 19 December, at Pipeline, in Hawaii, in…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -5386,7 +5576,8 @@
    "translation": {
     "title": "Andrés McKinley, the American who helped El Salvador say no to gold",
     "excerpt": "The celebrations were planned before the law was passed.",
-    "from": "es"
+    "from": "es",
+    "reviewed": true
    }
   },
   {
@@ -5463,14 +5654,16 @@
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
-    "“I had never taken the time [to observe] and take pictures of birds.",
-    "See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…"
+    "Costa Rica: communities turned local water boards into key allies to conserve water in one third of the country",
+    "“I had never taken the time [to watch] and take pictures of birds.",
+    "You should see how beautiful!” says Gerardo Villalobos Salas about the Juan Pablo II property, one of three belonging to the…"
    ],
    "translation": {
-    "title": "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
-    "excerpt": "“I had never taken the time [to observe] and take pictures of birds. See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…",
-    "from": "es"
+    "title": "Costa Rica: communities turned local water boards into key allies to conserve water in one third of the country",
+    "excerpt": "“I had never taken the time [to watch] and take pictures of birds. You should see how beautiful!” says Gerardo Villalobos Salas about the Juan Pablo II property, one of three belonging to the…",
+    "from": "es",
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -5555,6 +5748,7 @@
     "title": "Rescued dogs become Christmas reindeer to cheer up children with cancer in SP",
     "excerpt": "With a Santa hat, a Christmas bandana and a badge on his chest, Caramelo lay down on the hospital floor and gave the smile of someone who knows he came to brighten a life. Beside him, Nami…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -5956,6 +6150,7 @@
     "title": "Roger becomes the first chimpanzee in the world to receive a pacemaker",
     "excerpt": "In an unprecedented procedure, never before performed on a great ape, a chimpanzee had a pacemaker fitted to his heart. Without it, Roger, aged 35, was at risk of dying.",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -6120,16 +6315,9 @@
     "title": "Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies",
     "excerpt": "It took two years, but finally, in the early hours of yesterday (17), the text proposing the regulation of the forest firefighter profession was approved in the Chamber of Deputies.",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
-   },
-   "alsoReportedBy": [
-    {
-     "source": "Só Notícia Boa",
-     "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
-     "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
-     "language": "pt"
-    }
-   ]
+   }
   },
   {
    "id": "56b71cd626a2",
@@ -6371,6 +6559,7 @@
     "title": "The yunco beats the European rabbit, an invasive species that had taken its home on Choros Island, Chile",
     "excerpt": "On Choros Island, in Chile, the yunco population went from 300 breeding pairs in 1980 to 89 876 in 2024. In 2013 the eradication of the European rabbit was completed, an invasive species that…",
     "from": "es",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -6771,6 +6960,7 @@
     "title": "Singer surprises church with Ave Maria and moves the congregation",
     "excerpt": "Luana Mendes was sitting on the church bench, in a white flowered dress with a microphone in her hand, when she began the Ave Maria and silence took over the parish of São José, in São Pedro, in…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -6935,6 +7125,7 @@
     "title": "Grandson finds 80-year-old grandmother's biological father and gives her a beautiful surprise",
     "excerpt": "Mauro Marques Filho sat Dona Joana down in front of the family to show an unforgettable presentation: the moment the grandmother discovers her biological father after waiting 80 years for the answer.",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -7809,6 +8000,7 @@
     "title": "Scientists help koalas have young and repopulate a park; there are now 25, after 20 years",
     "excerpt": "Look what human help can do for nature! A group of researchers and animal rescue teams managed to bring life back to a nature reserve that had gone more than 20 years without…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   },
@@ -12964,87 +13156,6 @@
  ],
  "grouped": [
   {
-   "id": "7d34d917b945",
-   "slug": "senado-aprova-regulamentacao-da-profissao-de-brigadistas-florestais-7d34d9",
-   "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
-   "excerpt": "Uma vitória histórica para os homens e mulheres que arriscam a própria vida para salvar nossas florestas e nossos animais dos incêndios. O Senado aprovou nesta segunda-feira (21) o projeto que…",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
-   "source": "Só Notícia Boa",
-   "published": "2026-12-22T09:17:13.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"aprova\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Senado\") and what happened (\"aprova\")"
-    }
-   ],
-   "addedAt": "2026-12-22T13:16:53.407Z",
-   "groupedInto": "fd4d8e99d0fd",
-   "translation": {
-    "title": "Senate approves regulation of the forest firefighter profession; bill goes to Lula for signature",
-    "excerpt": "A historic victory for men and women who risk their lives to save our forests and our animals from fires. The Senate approved on Monday (21) the bill that…",
-    "from": "pt",
-    "corrected": true
-   }
-  },
-  {
    "id": "6000cd49d38e",
    "slug": "bilionaria-mackenzie-scott-faz-doacao-de-r-6-1-bilhoes-para-combater-6000cd",
    "title": "Bilionária MacKenzie Scott faz doação de R$ 6,1 bilhões para combater a fome nos EUA",
@@ -13120,8 +13231,10 @@
    "groupedInto": "3450de16f54c",
    "translation": {
     "title": "Billionaire MacKenzie Scott donates R$ 6.1 billion to fight hunger in the US",
-    "excerpt": "Example of generosity! American writer and billionaire MacKenzie Scott made a donation equivalent to R$ 6.1 billion to fight hunger in the United States on Christmas Eve.",
-    "from": "pt"
+    "excerpt": "An example of generosity! American writer and billionaire MacKenzie Scott made a donation equivalent to R$ 6.1 billion to fight hunger in the United States, in the run-up to Christmas. The donation…",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -13277,6 +13390,7 @@
     "title": "Dingo pup buried in its den in Australian desert is saved after its mother's howls",
     "excerpt": "An unusual scene in the Simpson Desert, in the Australian interior, ended in a moving rescue. On noticing that a dingo (Canis lupus dingo), a wild canid, was behaving in a…",
     "from": "pt",
+    "reviewed": true,
     "corrected": true
    }
   }

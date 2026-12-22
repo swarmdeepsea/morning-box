@@ -1,5 +1,5 @@
 // Free, local machine translation of Spanish and Portuguese headlines and summaries into English.
-// Models: Helsinki-NLP OPUS-MT (Apache-2.0 / CC-BY-4.0), run on the CPU. No API keys, nothing leaves the machine.
+// Models: Helsinki-NLP OPUS-MT (Apache-2.0), run on the CPU. No API keys, nothing leaves the machine.
 //
 // These small models sometimes garble names and numbers, so nothing is trusted blindly: every number and
 // name in the original must survive. If one does not, the original text is shown instead.
@@ -74,8 +74,10 @@ export function localEngine() {
 }
 
 /**
- * Adds story.translation = { title, excerpt, from } to stories that need one.
- * `cache` maps cacheKey -> { text } or { text: null, problem }. Each text is translated once, pass or fail.
+ * Adds story.translation = { title, excerpt, from, reviewed } to stories that need one.
+ * `reviewed` is true only when every part was read and marked with `npm run review`, or corrected in `fixes`.
+ * Until then the site shows the original headline, and the English only as a rough translation on the story page.
+ * `cache` maps cacheKey -> { text, reviewed? } or { text: null, problem }. Each text is translated once, pass or fail.
  * `fixes` maps story ids to corrected translations written after reading them, or to null to show the original.
  */
 export async function translateStories(stories, { cache = {}, fixes = {}, engine = localEngine(), log = () => {} } = {}) {
@@ -95,16 +97,18 @@ export async function translateStories(stories, { cache = {}, fixes = {}, engine
     return null;
   };
   // Sentences that failed are left out; the original summary is always on the story page.
-  const summary = async (s) => {
+  const summary = async (s, used) => {
     const parts = [];
     for (const p of sentences(s.excerpt)) {
       let english = await one(p, s.language);
       if (!english) continue;
+      const key = cacheKey(s.language, p);
       if (p.endsWith('…')) { // the feed cut this sentence short, so the English must look cut short too
         english = `${english.replace(/[.…,;\s]+$/, '')}…`;
         if (english.length < 45) continue;
       }
       parts.push(english);
+      used.push(key);
     }
     return parts.join(' ');
   };
@@ -116,8 +120,10 @@ export async function translateStories(stories, { cache = {}, fixes = {}, engine
       const fix = fixes[s.id];
       const title = fix === null ? null : fix?.title ?? await one(tidy(s.title), s.language);
       if (!title) { out.push(rest); continue; }
-      const excerpt = fix?.excerpt ?? await summary(s);
-      out.push({ ...rest, translation: { title, excerpt, from: s.language, ...(fix && { corrected: true }) } });
+      const used = [cacheKey(s.language, tidy(s.title))];
+      const excerpt = fix?.excerpt ?? await summary(s, used);
+      const reviewed = !!fix || used.every((k) => next[k].reviewed);
+      out.push({ ...rest, translation: { title, excerpt, from: s.language, reviewed, ...(fix && { corrected: true }) } });
     } catch (e) { // the model could not be loaded: keep the original, try again next time
       log(`translation unavailable: ${e.message}`);
       out.push(s);
@@ -125,5 +131,8 @@ export async function translateStories(stories, { cache = {}, fixes = {}, engine
   }
   return { stories: out, cache: next };
 }
+
+/** The cache keys behind one story's translation: its headline and each sentence of its summary. */
+export const keysOf = (s) => [tidy(s.title), ...sentences(s.excerpt)].map((t) => cacheKey(s.language, t));
 
 export const loadFixes = async () => JSON.parse(await readFile(new URL('./translation-fixes.json', import.meta.url), 'utf8'));
