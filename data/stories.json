@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:17:35.711Z",
+ "generatedAt": "2026-12-22T13:34:24.263Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 40,
    "error": null,
-   "inBox": 6
+   "inBox": 7
   },
   {
    "name": "Happy Eco News",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 23
+   "inBox": 24
   },
   {
    "name": "Village Square",
@@ -219,6 +219,162 @@
   }
  ],
  "stories": [
+  {
+   "id": "6c3a49535961",
+   "slug": "inspired-by-the-2001-gujarat-earthquake-he-built-a-startup-to-6c3a49",
+   "title": "Inspired by the 2001 Gujarat Earthquake, He Built a Startup to Strengthen India’s Space Capabilities",
+   "excerpt": "",
+   "url": "https://thebetterindia.com/web-stories/technology/satellite-technology-disaster-management-sanjay-nakkanti-dhruva-space-startup-india-12936881",
+   "source": "The Better India",
+   "published": "2026-12-22T13:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Gujarat",
+   "country": "India",
+   "lat": 22.26,
+   "lon": 71.19,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Gujarat\") and what happened (\"Built\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:34:14.071Z",
+   "captions": [
+    "Inspired by the 2001 Gujarat Earthquake, He Built a Startup to Strengthen India’s Space Capabilities",
+    "Reported by The Better India"
+   ]
+  },
+  {
+   "id": "a69cead5bef2",
+   "slug": "get-in-woman-and-her-dog-surrounded-by-coyotes-rescued-by-stranger-a69cea",
+   "title": "'Get In!': Woman and Her Dog Surrounded by Coyotes Rescued by Stranger Who Followed Her Screams",
+   "excerpt": "",
+   "url": "https://www.sunnyskyz.com/good-news/6382/and-039-Get-In-and-039-Woman-and-Her-Dog-Surrounded-by-Coyotes-Rescued-by-Stranger-Who-Followed-Her-Screams",
+   "source": "Sunny Skyz",
+   "published": "2026-12-22T13:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Rescued\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Woman\") and what happened (\"Get\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:34:14.071Z",
+   "captions": [
+    "'Get In!': Woman and Her Dog Surrounded by Coyotes Rescued by Stranger Who Followed Her Screams",
+    "Reported by Sunny Skyz"
+   ]
+  },
   {
    "id": "bd7b0012013f",
    "slug": "new-york-becomes-second-us-city-to-ban-surveillance-pricing-bd7b00",
@@ -449,17 +605,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "SUS will offer 810 places on free doula courses to humanise births",
+    "Anyone who has been through a birth knows the difference it makes to have someone at your side, holding your hand,",
+    "calming you and explaining each step. Now SUS will train more of these professionals: there will be 810 places in…"
+   ],
    "translation": {
     "title": "SUS will offer 810 places on free doula courses to humanise births",
     "excerpt": "Anyone who has been through a birth knows the difference it makes to have someone at your side, holding your hand, calming you and explaining each step. Now SUS will train more of these professionals: there will be 810 places in…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "SUS will offer 810 places on free doula courses to humanise births",
-    "Anyone who has been through a birth knows the difference it makes to have someone at your side, holding your hand,",
-    "calming you and explaining each step. Now SUS will train more of these professionals: there will be 810 places in…"
-   ]
+   }
   },
   {
    "id": "3fd114f61af5",
@@ -692,17 +848,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Residents use a cooking pot to rescue a dog and her puppies during a flood",
+    "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay,",
+    "to improvise a moving rescue. They used a large pot to rescue the little dog and…"
+   ],
    "translation": {
     "title": "Residents use a cooking pot to rescue a dog and her puppies during a flood",
     "excerpt": "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay, to improvise a moving rescue. They used a large pot to rescue the little dog and…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Residents use a cooking pot to rescue a dog and her puppies during a flood",
-    "Love for animals led residents of Santaní, in the department of San Pedro, Paraguay,",
-    "to improvise a moving rescue. They used a large pot to rescue the little dog and…"
-   ]
+   }
   },
   {
    "id": "64370e631da7",
@@ -781,85 +937,6 @@
     "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
     "Denmark ending mink fur farming shows how planned phase-outs",
     "can protect animals and give workers time to adjust."
-   ]
-  },
-  {
-   "id": "8979479fae37",
-   "slug": "instead-of-burning-dry-leaves-this-scientist-turns-them-into-fuel-for-897947",
-   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-   "excerpt": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there was…",
-   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-   "source": "The Better India",
-   "published": "2026-12-22T06:26:33.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Pune",
-   "country": "India",
-   "lat": 18.52,
-   "lon": 73.86,
-   "topic": "science",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
-    }
-   ],
-   "addedAt": "2026-12-22T13:16:53.407Z",
-   "captions": [
-    "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-    "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar",
-    "sight on her way to school: fields of sugarcane stretching across the landscape. But there was…"
    ]
   },
   {
@@ -1014,17 +1091,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
+    "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!",
+    "Today (21) was their last day in the unhealthy enclosure in which…"
+   ],
    "translation": {
     "title": "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
     "excerpt": "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over! Today (21) was their last day in the unhealthy enclosure in which…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
-    "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!",
-    "Today (21) was their last day in the unhealthy enclosure in which…"
-   ]
+   }
   },
   {
    "id": "574ef6383b75",
@@ -1106,85 +1183,6 @@
    ]
   },
   {
-   "id": "0c29fd3d5547",
-   "slug": "this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-0c29fd",
-   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-   "excerpt": "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from…",
-   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
-   "source": "The Optimist Daily",
-   "published": "2026-12-22T00:00:31.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Original source",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Canadian\") and what happened (\"breaks\")"
-    }
-   ],
-   "addedAt": "2026-12-22T13:16:53.407Z",
-   "captions": [
-    "This food packaging breaks down like an orange peel, and it’s made from seaweed",
-    "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March.",
-    "Alaagi, the Halifax company behind it, has 13 letters of intent from…"
-   ]
-  },
-  {
    "id": "ff023cd28fd8",
    "slug": "brasileira-que-aprendeu-ingles-pelo-youtube-ganha-bolsa-de-r-2-3-ff023c",
    "title": "Brasileira que aprendeu inglês pelo YouTube ganha bolsa de R$ 2,3 milhões nos EUA",
@@ -1257,17 +1255,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Brazilian who learned English on YouTube wins R$ 2.3 million scholarship in the USA",
+    "Look how far this young Brazilian from a public school, who learned English on her own through YouTube, has come!",
+    "At 17, Maria Fernanda Éssi, from Bahia, won a scholarship of more than R$ 2.3…"
+   ],
    "translation": {
     "title": "Brazilian who learned English on YouTube wins R$ 2.3 million scholarship in the USA",
     "excerpt": "Look how far this young Brazilian from a public school, who learned English on her own through YouTube, has come! At 17, Maria Fernanda Éssi, from Bahia, won a scholarship of more than R$ 2.3…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Brazilian who learned English on YouTube wins R$ 2.3 million scholarship in the USA",
-    "Look how far this young Brazilian from a public school, who learned English on her own through YouTube, has come!",
-    "At 17, Maria Fernanda Éssi, from Bahia, won a scholarship of more than R$ 2.3…"
-   ]
+   }
   },
   {
    "id": "b63c67b6e823",
@@ -1342,17 +1340,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Stella the dog flies home to Recife with Azul after cancer treatment in SP",
+    "Stella came home on her family's lap, inside the cabin, and the whole plane applauded.",
+    "Stella the dog is returning home after finishing treatment in São Paulo and landing in Recife this…"
+   ],
    "translation": {
     "title": "Stella the dog flies home to Recife with Azul after cancer treatment in SP",
     "excerpt": "Stella came home on her family's lap, inside the cabin, and the whole plane applauded. Stella the dog is returning home after finishing treatment in São Paulo and landing in Recife this…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Stella the dog flies home to Recife with Azul after cancer treatment in SP",
-    "Stella came home on her family's lap, inside the cabin, and the whole plane applauded.",
-    "Stella the dog is returning home after finishing treatment in São Paulo and landing in Recife this…"
-   ]
+   }
   },
   {
    "id": "88e981852031",
@@ -1427,16 +1425,95 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Judge moved to tears as he frees innocent man after 19 years in prison in the USA",
+    "A moving scene of justice and humanity, just before Christmas.",
+    "Judge Javier Bailey II did not hide his emotion as he overturned the conviction of Andrew Hayes, a man who spent 19 years in prison…"
+   ],
    "translation": {
     "title": "Judge moved to tears as he frees innocent man after 19 years in prison in the USA",
     "excerpt": "A moving scene of justice and humanity, just before Christmas. Judge Javier Bailey II did not hide his emotion as he overturned the conviction of Andrew Hayes, a man who spent 19 years in prison…",
     "from": "pt",
     "corrected": true
-   },
+   }
+  },
+  {
+   "id": "8979479fae37",
+   "slug": "instead-of-burning-dry-leaves-this-scientist-turns-them-into-fuel-for-897947",
+   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+   "excerpt": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there was…",
+   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+   "source": "The Better India",
+   "published": "2026-12-22T06:26:33.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Pune",
+   "country": "India",
+   "lat": 18.52,
+   "lon": 73.86,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
    "captions": [
-    "Judge moved to tears as he frees innocent man after 19 years in prison in the USA",
-    "A moving scene of justice and humanity, just before Christmas.",
-    "Judge Javier Bailey II did not hide his emotion as he overturned the conviction of Andrew Hayes, a man who spent 19 years in prison…"
+    "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+    "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar",
+    "sight on her way to school: fields of sugarcane stretching across the landscape. But there was…"
    ]
   },
   {
@@ -1516,6 +1593,85 @@
     "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
     "Think about the last time you laughed without holding back. Perhaps it was a friend's joke or an unexpected moment at work.",
     "You laughed without measuring your voice or wondering whether you were…"
+   ]
+  },
+  {
+   "id": "0c29fd3d5547",
+   "slug": "this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-0c29fd",
+   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+   "excerpt": "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March. Alaagi, the Halifax company behind it, has 13 letters of intent from…",
+   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-22T00:00:31.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Original source",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Canadian\") and what happened (\"breaks\")"
+    }
+   ],
+   "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+    "A food wrapper made from seaweed, which breaks down in a backyard compost bin, could be on Canadian grocery shelves by March.",
+    "Alaagi, the Halifax company behind it, has 13 letters of intent from…"
    ]
   },
   {
@@ -2302,16 +2458,16 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
-   "translation": {
-    "title": "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
-    "excerpt": "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar (Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…",
-    "from": "es"
-   },
    "captions": [
     "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
     "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar",
     "(Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…"
-   ]
+   ],
+   "translation": {
+    "title": "Brazil protects another 44,000 hectares to conserve the jaguar in the Pantanal, the wetland with the highest density of these cats in the world",
+    "excerpt": "The Brazilian state of Mato Grosso created two new wildlife shelters to protect the jaguar (Panthera onca) in the Pantanal, the wetland that houses the highest density of these cats in the…",
+    "from": "es"
+   }
   },
   {
    "id": "18e2f2ed7a68",
@@ -2386,17 +2542,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "New platform brings science and conservation closer for almost 190,000 Brazilian species",
+    "Brazil now has a platform that gathers scientific information about almost 190,000",
+    "species of its biodiversity, in an effort to bring the knowledge produced by…"
+   ],
    "translation": {
     "title": "New platform brings science and conservation closer for almost 190,000 Brazilian species",
     "excerpt": "Brazil now has a platform that gathers scientific information about almost 190,000 species of its biodiversity, in an effort to bring the knowledge produced by…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "New platform brings science and conservation closer for almost 190,000 Brazilian species",
-    "Brazil now has a platform that gathers scientific information about almost 190,000",
-    "species of its biodiversity, in an effort to bring the knowledge produced by…"
-   ]
+   }
   },
   {
    "id": "e2775528bcab",
@@ -2944,17 +3100,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Indigenous and farming communities conserve 2000 hectares of páramo to help face climate change in Ecuador",
+    "In the province of Cañar, in the Ecuadorian Andes, there are indigenous communities that for more",
+    "than 30 years have been transforming the way they use and manage their territories to conserve the…"
+   ],
    "translation": {
     "title": "Indigenous and farming communities conserve 2000 hectares of páramo to help face climate change in Ecuador",
     "excerpt": "In the province of Cañar, in the Ecuadorian Andes, there are indigenous communities that for more than 30 years have been transforming the way they use and manage their territories to conserve the…",
     "from": "es",
     "corrected": true
-   },
-   "captions": [
-    "Indigenous and farming communities conserve 2000 hectares of páramo to help face climate change in Ecuador",
-    "In the province of Cañar, in the Ecuadorian Andes, there are indigenous communities that for more",
-    "than 30 years have been transforming the way they use and manage their territories to conserve the…"
-   ]
+   }
   },
   {
    "id": "5001405f6c91",
@@ -3108,17 +3264,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Fighter gives up title and trip to Spain to honour his master",
+    "A lesson in gratitude, respect and humility on the mat! The fighter hands the title to his master:",
+    "Caio Jardim, a Brazilian jiu-jitsu fighter, gave up competing for the title of champion and a…"
+   ],
    "translation": {
     "title": "Fighter gives up title and trip to Spain to honour his master",
     "excerpt": "A lesson in gratitude, respect and humility on the mat! The fighter hands the title to his master: Caio Jardim, a Brazilian jiu-jitsu fighter, gave up competing for the title of champion and a…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Fighter gives up title and trip to Spain to honour his master",
-    "A lesson in gratitude, respect and humility on the mat! The fighter hands the title to his master:",
-    "Caio Jardim, a Brazilian jiu-jitsu fighter, gave up competing for the title of champion and a…"
-   ]
+   }
   },
   {
    "id": "aa1b06223abb",
@@ -3272,17 +3428,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Black oncilla cub survives thanks to the care of a young Brazilian",
+    "A lesson in love and dedication to animals!",
+    "The black oncilla survives after having difficulty feeding since birth and receiving weeks of intensive care in Maragogi, on the coast…"
+   ],
    "translation": {
     "title": "Black oncilla cub survives thanks to the care of a young Brazilian",
     "excerpt": "A lesson in love and dedication to animals! The black oncilla survives after having difficulty feeding since birth and receiving weeks of intensive care in Maragogi, on the coast…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Black oncilla cub survives thanks to the care of a young Brazilian",
-    "A lesson in love and dedication to animals!",
-    "The black oncilla survives after having difficulty feeding since birth and receiving weeks of intensive care in Maragogi, on the coast…"
-   ]
+   }
   },
   {
    "id": "999bc2ea3f3c",
@@ -3357,17 +3513,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "103-year-old woman sews 150 comfort toys to give to nursery children at Christmas",
+    "What spirit and what a generous heart! Dona Elcy Assunção Padilha, 103,",
+    "sews more than 150 comfort toys in under three months as presents for children at a public nursery."
+   ],
    "translation": {
     "title": "103-year-old woman sews 150 comfort toys to give to nursery children at Christmas",
     "excerpt": "What spirit and what a generous heart! Dona Elcy Assunção Padilha, 103, sews more than 150 comfort toys in under three months as presents for children at a public nursery.",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "103-year-old woman sews 150 comfort toys to give to nursery children at Christmas",
-    "What spirit and what a generous heart! Dona Elcy Assunção Padilha, 103,",
-    "sews more than 150 comfort toys in under three months as presents for children at a public nursery."
-   ]
+   }
   },
   {
    "id": "9dd10065922e",
@@ -3442,16 +3598,16 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
-   "translation": {
-    "title": "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
-    "excerpt": "The best Christmas present this boy could get! At 10, King, the boy gets family this Christmas, after spending about six years in the child care system.",
-    "from": "pt"
-   },
    "captions": [
     "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
     "The best Christmas present this boy could get!",
     "At 10, King, the boy gets family this Christmas, after spending about six years in the child care system."
-   ]
+   ],
+   "translation": {
+    "title": "Child who spent 6 years waiting for adoption is adopted and will have family this Christmas",
+    "excerpt": "The best Christmas present this boy could get! At 10, King, the boy gets family this Christmas, after spending about six years in the child care system.",
+    "from": "pt"
+   }
   },
   {
    "id": "e7527ec838f6",
@@ -3526,16 +3682,16 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
-   "translation": {
-    "title": "Baby is born on a plane and wins free air tickets until the age of 18",
-    "excerpt": "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean. So he won a present from the airline: an international trip for free a year until…",
-    "from": "pt"
-   },
    "captions": [
     "Baby is born on a plane and wins free air tickets until the age of 18",
     "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean.",
     "So he won a present from the airline: an international trip for free a year until…"
-   ]
+   ],
+   "translation": {
+    "title": "Baby is born on a plane and wins free air tickets until the age of 18",
+    "excerpt": "Look at the luck! A baby is born inside a plane, while his mother was crossing the Atlantic Ocean. So he won a present from the airline: an international trip for free a year until…",
+    "from": "pt"
+   }
   },
   {
    "id": "21a55cbd3842",
@@ -3610,16 +3766,16 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
-   "translation": {
-    "title": "Lucas Pinheiro wins in Italy and expands world leadership in skiing",
-    "excerpt": "Lucas Pinheiro Braathen came down the mountain under rain, with little visibility, and yet no one was faster than him in Alta Badia, Italy.",
-    "from": "pt"
-   },
    "captions": [
     "Lucas Pinheiro wins in Italy and expands world leadership in skiing",
     "Lucas Pinheiro Braathen came down the mountain under rain,",
     "with little visibility, and yet no one was faster than him in Alta Badia, Italy."
-   ]
+   ],
+   "translation": {
+    "title": "Lucas Pinheiro wins in Italy and expands world leadership in skiing",
+    "excerpt": "Lucas Pinheiro Braathen came down the mountain under rain, with little visibility, and yet no one was faster than him in Alta Badia, Italy.",
+    "from": "pt"
+   }
   },
   {
    "id": "b406d000a4f5",
@@ -3694,15 +3850,15 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Indigenous and farmers unite to protect ecological corridor in MS",
+    "Young indigenous people, very attentive, accompany the conversation…"
+   ],
    "translation": {
     "title": "Indigenous and farmers unite to protect ecological corridor in MS",
     "excerpt": "Young indigenous people, very attentive, accompany the conversation…",
     "from": "pt"
-   },
-   "captions": [
-    "Indigenous and farmers unite to protect ecological corridor in MS",
-    "Young indigenous people, very attentive, accompany the conversation…"
-   ]
+   }
   },
   {
    "id": "29080a921f23",
@@ -4488,17 +4644,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Baby has corn kernel removed from lung, smiles again and moves Brazil",
+    "Arthur Monteiro smiled again in his hospital bed, his little eyes shining for the camera:",
+    "the baby who had corn removed from his lung after a journey of almost 4,000 kilometres is recovering in…"
+   ],
    "translation": {
     "title": "Baby has corn kernel removed from lung, smiles again and moves Brazil",
     "excerpt": "Arthur Monteiro smiled again in his hospital bed, his little eyes shining for the camera: the baby who had corn removed from his lung after a journey of almost 4,000 kilometres is recovering in…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Baby has corn kernel removed from lung, smiles again and moves Brazil",
-    "Arthur Monteiro smiled again in his hospital bed, his little eyes shining for the camera:",
-    "the baby who had corn removed from his lung after a journey of almost 4,000 kilometres is recovering in…"
-   ]
+   }
   },
   {
    "id": "71cec35747bf",
@@ -4573,17 +4729,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000",
+    "The room filled with teddy bears from wall to wall: the city of Plymouth, in England,",
+    "asked for 570 bears for children in care and received more than 4,000 new soft toys for Christmas."
+   ],
    "translation": {
     "title": "They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000",
     "excerpt": "The room filled with teddy bears from wall to wall: the city of Plymouth, in England, asked for 570 bears for children in care and received more than 4,000 new soft toys for Christmas.",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "They asked for 570 teddy bears for children without family at Christmas and the city sent 4,000",
-    "The room filled with teddy bears from wall to wall: the city of Plymouth, in England,",
-    "asked for 570 bears for children in care and received more than 4,000 new soft toys for Christmas."
-   ]
+   }
   },
   {
    "id": "0dabb202d802",
@@ -4658,17 +4814,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Student with intellectual disability earns top marks for final Physics project",
+    "Josué Costa de Souza held his work in his hands, smiled for the photo and made history:",
+    "the student with an intellectual disability got top marks defending his final degree project, and…"
+   ],
    "translation": {
     "title": "Student with intellectual disability earns top marks for final Physics project",
     "excerpt": "Josué Costa de Souza held his work in his hands, smiled for the photo and made history: the student with an intellectual disability got top marks defending his final degree project, and…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Student with intellectual disability earns top marks for final Physics project",
-    "Josué Costa de Souza held his work in his hands, smiled for the photo and made history:",
-    "the student with an intellectual disability got top marks defending his final degree project, and…"
-   ]
+   }
   },
   {
    "id": "1a39517c8b39",
@@ -4743,17 +4899,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Gabriel Medina wins fourth world surfing title in Hawaii",
+    "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing:",
+    "Medina secured the fourth world title of his career this Saturday, 19 December, at Pipeline, in Hawaii, in…"
+   ],
    "translation": {
     "title": "Gabriel Medina wins fourth world surfing title in Hawaii",
     "excerpt": "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing: Medina secured the fourth world title of his career this Saturday, 19 December, at Pipeline, in Hawaii, in…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Gabriel Medina wins fourth world surfing title in Hawaii",
-    "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing:",
-    "Medina secured the fourth world title of his career this Saturday, 19 December, at Pipeline, in Hawaii, in…"
-   ]
+   }
   },
   {
    "id": "ee29b278601a",
@@ -5223,15 +5379,15 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Andrés McKinley, the American who helped El Salvador say no to gold",
+    "The celebrations were planned before the law was passed."
+   ],
    "translation": {
     "title": "Andrés McKinley, the American who helped El Salvador say no to gold",
     "excerpt": "The celebrations were planned before the law was passed.",
     "from": "es"
-   },
-   "captions": [
-    "Andrés McKinley, the American who helped El Salvador say no to gold",
-    "The celebrations were planned before the law was passed."
-   ]
+   }
   },
   {
    "id": "d769c56c58c1",
@@ -5306,16 +5462,16 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
-   "translation": {
-    "title": "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
-    "excerpt": "“I had never taken the time [to observe] and take pictures of birds. See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…",
-    "from": "es"
-   },
    "captions": [
     "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
     "“I had never taken the time [to observe] and take pictures of birds.",
     "See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…"
-   ]
+   ],
+   "translation": {
+    "title": "Costa Rica: Communities transformed aqueducts into central allies to conserve water in one third of the country",
+    "excerpt": "“I had never taken the time [to observe] and take pictures of birds. See what a beauty!” says Gerardo Villalobos Salas on the Juan Pablo II property, one of the three belonging to the…",
+    "from": "es"
+   }
   },
   {
    "id": "2a25ab064164",
@@ -5390,17 +5546,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Rescued dogs become Christmas reindeer to cheer up children with cancer in SP",
+    "With a Santa hat, a Christmas bandana and a badge on his chest, Caramelo lay down on the hospital",
+    "floor and gave the smile of someone who knows he came to brighten a life. Beside him, Nami…"
+   ],
    "translation": {
     "title": "Rescued dogs become Christmas reindeer to cheer up children with cancer in SP",
     "excerpt": "With a Santa hat, a Christmas bandana and a badge on his chest, Caramelo lay down on the hospital floor and gave the smile of someone who knows he came to brighten a life. Beside him, Nami…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Rescued dogs become Christmas reindeer to cheer up children with cancer in SP",
-    "With a Santa hat, a Christmas bandana and a badge on his chest, Caramelo lay down on the hospital",
-    "floor and gave the smile of someone who knows he came to brighten a life. Beside him, Nami…"
-   ]
+   }
   },
   {
    "id": "429e0b74635d",
@@ -5791,17 +5947,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Roger becomes the first chimpanzee in the world to receive a pacemaker",
+    "In an unprecedented procedure, never before performed on a great ape, a chimpanzee had a pacemaker fitted to his heart.",
+    "Without it, Roger, aged 35, was at risk of dying."
+   ],
    "translation": {
     "title": "Roger becomes the first chimpanzee in the world to receive a pacemaker",
     "excerpt": "In an unprecedented procedure, never before performed on a great ape, a chimpanzee had a pacemaker fitted to his heart. Without it, Roger, aged 35, was at risk of dying.",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Roger becomes the first chimpanzee in the world to receive a pacemaker",
-    "In an unprecedented procedure, never before performed on a great ape, a chimpanzee had a pacemaker fitted to his heart.",
-    "Without it, Roger, aged 35, was at risk of dying."
-   ]
+   }
   },
   {
    "id": "76eaf4f21973",
@@ -5955,6 +6111,11 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies",
+    "It took two years, but finally, in the early hours of yesterday (17),",
+    "the text proposing the regulation of the forest firefighter profession was approved in the Chamber of Deputies."
+   ],
    "translation": {
     "title": "Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies",
     "excerpt": "It took two years, but finally, in the early hours of yesterday (17), the text proposing the regulation of the forest firefighter profession was approved in the Chamber of Deputies.",
@@ -5968,11 +6129,6 @@
      "url": "https://www.sonoticiaboa.com.br/2026/12/22/brigadistas-florestais-regulamentacao-profissao-direitos",
      "language": "pt"
     }
-   ],
-   "captions": [
-    "Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies",
-    "It took two years, but finally, in the early hours of yesterday (17),",
-    "the text proposing the regulation of the forest firefighter profession was approved in the Chamber of Deputies."
    ]
   },
   {
@@ -6206,17 +6362,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "The yunco beats the European rabbit, an invasive species that had taken its home on Choros Island, Chile",
+    "On Choros Island, in Chile, the yunco population went from 300 breeding pairs in 1980 to 89 876 in 2024.",
+    "In 2013 the eradication of the European rabbit was completed, an invasive species that…"
+   ],
    "translation": {
     "title": "The yunco beats the European rabbit, an invasive species that had taken its home on Choros Island, Chile",
     "excerpt": "On Choros Island, in Chile, the yunco population went from 300 breeding pairs in 1980 to 89 876 in 2024. In 2013 the eradication of the European rabbit was completed, an invasive species that…",
     "from": "es",
     "corrected": true
-   },
-   "captions": [
-    "The yunco beats the European rabbit, an invasive species that had taken its home on Choros Island, Chile",
-    "On Choros Island, in Chile, the yunco population went from 300 breeding pairs in 1980 to 89 876 in 2024.",
-    "In 2013 the eradication of the European rabbit was completed, an invasive species that…"
-   ]
+   }
   },
   {
    "id": "3e2b664aea5d",
@@ -6606,17 +6762,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Singer surprises church with Ave Maria and moves the congregation",
+    "Luana Mendes was sitting on the church bench, in a white flowered dress with a microphone in her hand,",
+    "when she began the Ave Maria and silence took over the parish of São José, in São Pedro, in…"
+   ],
    "translation": {
     "title": "Singer surprises church with Ave Maria and moves the congregation",
     "excerpt": "Luana Mendes was sitting on the church bench, in a white flowered dress with a microphone in her hand, when she began the Ave Maria and silence took over the parish of São José, in São Pedro, in…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Singer surprises church with Ave Maria and moves the congregation",
-    "Luana Mendes was sitting on the church bench, in a white flowered dress with a microphone in her hand,",
-    "when she began the Ave Maria and silence took over the parish of São José, in São Pedro, in…"
-   ]
+   }
   },
   {
    "id": "d19adc5282c6",
@@ -6770,17 +6926,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Grandson finds 80-year-old grandmother's biological father and gives her a beautiful surprise",
+    "Mauro Marques Filho sat Dona Joana down in front of the family to show an unforgettable presentation:",
+    "the moment the grandmother discovers her biological father after waiting 80 years for the answer."
+   ],
    "translation": {
     "title": "Grandson finds 80-year-old grandmother's biological father and gives her a beautiful surprise",
     "excerpt": "Mauro Marques Filho sat Dona Joana down in front of the family to show an unforgettable presentation: the moment the grandmother discovers her biological father after waiting 80 years for the answer.",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Grandson finds 80-year-old grandmother's biological father and gives her a beautiful surprise",
-    "Mauro Marques Filho sat Dona Joana down in front of the family to show an unforgettable presentation:",
-    "the moment the grandmother discovers her biological father after waiting 80 years for the answer."
-   ]
+   }
   },
   {
    "id": "5d4476ee7477",
@@ -7644,17 +7800,17 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Scientists help koalas have young and repopulate a park; there are now 25, after 20 years",
+    "Look what human help can do for nature! A group of researchers and animal rescue teams",
+    "managed to bring life back to a nature reserve that had gone more than 20 years without…"
+   ],
    "translation": {
     "title": "Scientists help koalas have young and repopulate a park; there are now 25, after 20 years",
     "excerpt": "Look what human help can do for nature! A group of researchers and animal rescue teams managed to bring life back to a nature reserve that had gone more than 20 years without…",
     "from": "pt",
     "corrected": true
-   },
-   "captions": [
-    "Scientists help koalas have young and repopulate a park; there are now 25, after 20 years",
-    "Look what human help can do for nature! A group of researchers and animal rescue teams",
-    "managed to bring life back to a nature reserve that had gone more than 20 years without…"
-   ]
+   }
   },
   {
    "id": "81c50357ab7a",
@@ -8281,6 +8437,11 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+    "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift",
+    "to Feeding America is coming their way, and many are already planning more food, deliveries and meals…"
+   ],
    "alsoReportedBy": [
     {
      "source": "Só Notícia Boa",
@@ -8288,11 +8449,6 @@
      "url": "https://www.sonoticiaboa.com.br/2026/12/19/mackenzie-scott-doa-bilhoes-combater-fome",
      "language": "pt"
     }
-   ],
-   "captions": [
-    "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
-    "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift",
-    "to Feeding America is coming their way, and many are already planning more food, deliveries and meals…"
    ]
   },
   {
@@ -9551,6 +9707,11 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "captions": [
+    "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
+    "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend.",
+    "Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving…"
+   ],
    "alsoReportedBy": [
     {
      "source": "Sunny Skyz",
@@ -9564,11 +9725,6 @@
      "url": "https://conexaoplaneta.com.br/blog/filhote-de-dingo-fica-soterrado-em-toca-em-deserto-da-australia-e-e-salvo-apos-uivos-da-mae/",
      "language": "pt"
     }
-   ],
-   "captions": [
-    "Mother Dingo Flags Down Motorist to Help Rescue Her Pup, Buried Alive",
-    "In order to save her pup from being buried alive, a mother dingo in an Australian desert had to play man’s best friend.",
-    "Behind the wheel of his vehicle, Chris Wallace noticed the animal behaving…"
    ]
   },
   {
@@ -12880,13 +13036,13 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "groupedInto": "fd4d8e99d0fd",
    "translation": {
     "title": "Senate approves regulation of the forest firefighter profession; bill goes to Lula for signature",
     "excerpt": "A historic victory for men and women who risk their lives to save our forests and our animals from fires. The Senate approved on Monday (21) the bill that…",
     "from": "pt",
     "corrected": true
-   },
-   "groupedInto": "fd4d8e99d0fd"
+   }
   },
   {
    "id": "6000cd49d38e",
@@ -12961,12 +13117,12 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "groupedInto": "3450de16f54c",
    "translation": {
     "title": "Billionaire MacKenzie Scott donates R$ 6.1 billion to fight hunger in the US",
     "excerpt": "Example of generosity! American writer and billionaire MacKenzie Scott made a donation equivalent to R$ 6.1 billion to fight hunger in the United States on Christmas Eve.",
     "from": "pt"
-   },
-   "groupedInto": "3450de16f54c"
+   }
   },
   {
    "id": "974d2e2e1f07",
@@ -13116,13 +13272,13 @@
     }
    ],
    "addedAt": "2026-12-22T13:16:53.407Z",
+   "groupedInto": "0c411e4beb6f",
    "translation": {
     "title": "Dingo pup buried in its den in Australian desert is saved after its mother's howls",
     "excerpt": "An unusual scene in the Simpson Desert, in the Australian interior, ended in a moving rescue. On noticing that a dingo (Canis lupus dingo), a wild canid, was behaving in a…",
     "from": "pt",
     "corrected": true
-   },
-   "groupedInto": "0c411e4beb6f"
+   }
   }
  ]
 }

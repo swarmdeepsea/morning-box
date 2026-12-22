@@ -106,7 +106,7 @@ function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
 </section>`;
 }
 
-const rowHtml = (s, base) => `<li class="row" data-topic="${esc(s.topic)}" data-region="${esc(s.region)}"><a href="${base}s/${s.slug}/"><img src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512" loading="lazy"><span class="row-title"${!s.translation && s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(titleOf(s))}</span><span class="row-meta"><b>${esc(placeOf(s) || s.region)}</b><span class="dot"> · </span><span>${esc(s.source)}${LANGUAGES[s.language] ? ` (${LANGUAGES[s.language]})` : ''}</span><span class="dot"> · </span><time class="age" data-age datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></span></a></li>`;
+const rowHtml = (s, base) => `<li class="row" data-topic="${esc(s.topic)}" data-region="${esc(s.region)}"><a href="${base}s/${s.slug}/"><img src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512" loading="lazy"><span class="row-title"${!s.translation && s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(titleOf(s))}</span><span class="row-meta"><b>${esc(placeOf(s) || s.region)}</b><span class="dot"> · </span><span>${esc(s.source)}${languageNote(s) ? `. ${languageNote(s)}` : ''}</span><span class="dot"> · </span><time class="age" data-age datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></span></a></li>`;
 
 const pills = (filter, options) => options.map(([value, label], i) => `<button type="button" class="pill" data-filter="${filter}" data-value="${esc(value)}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('');
 

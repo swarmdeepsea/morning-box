@@ -181,7 +181,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 @media not all and (min-aspect-ratio: 4/3) { .cue { display: none; } }
 @media (max-width: 380px) { .top .wordmark { font-size: 1.6rem; } .dots { gap: 4px; } .dots i { width: 11px; height: 11px; } .count { gap: 8px; } .meta { gap: 0 8px; } .meta .count, .meta .sound { font-size: 0.95rem; } }
-@media (min-aspect-ratio: 4/3) and (max-height: 540px) { .tv { height: 56.25vw; min-height: 400px; } .panel.low .tagline, .panel.low .sound { display: none; } .top { top: 3vw; } .panel.low { top: 15vw; } .panel.low .steps { flex-wrap: nowrap; gap: 6px; width: 100%; padding-right: 0; } .panel.low .steps .btn { padding: 0 6px; font-size: 0.85rem; min-width: 44px; flex: 0 0 44px; } .panel.low .steps .read { flex: 1 1 0; } .dots { display: none; } .text-on .stage { transform: scale(1.2); } }
+@media (min-aspect-ratio: 4/3) and (max-height: 540px) { .tv { height: 56.25vw; min-height: 400px; } .panel.low .tagline, .panel.low .sound { display: none; } .top { top: 3vw; } .panel.low { top: 15vw; } .panel.low .steps { gap: 6px; width: 100%; } .panel.low .steps .btn { padding: 0 6px; font-size: 0.85rem; min-width: 44px; flex: 0 0 44px; } .panel.low .steps .read { flex: 1 0 100%; order: 3; font-size: 1rem; } .dots { display: none; } .text-on .stage { transform: scale(1.2); } }
 
 /* ---------- below the set ---------- */
 .wrap { max-width: 1240px; margin: 0 auto; padding: clamp(48px, 7vw, 96px) var(--edge); }
