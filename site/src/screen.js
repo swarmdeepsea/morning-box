@@ -32,18 +32,18 @@ export function pictureHtml(s, channel, base) {
 
 /** The teletext side: two pages, Source and Checks. */
 export function textHtml(s, channel) {
-  const others = s.alsoReportedBy ?? [];
+  // Every .tt-u is one row that must stay whole. The browser spreads them over pages, "1/2", when they do not all fit.
   const note = languageNote(s);
   const link = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-  return `<div class="tt-head"><span class="tt-page">P${100 + channel}</span><span class="tt-name">MORNING BOX</span><span class="tt-date">${esc(shortDate(s.published))}</span></div>
+  const row = (name, html) => `<div class="tt-u tt-row"><dt>${name}</dt><dd>${html}</dd></div>`;
+  return `<div class="tt-head"><span class="tt-page">P${100 + channel}<span class="tt-count"></span></span><span class="tt-name">MORNING BOX</span><span class="tt-date">${esc(shortDate(s.published))}</span></div>
 <div class="tt-body" data-page="source" tabindex="0" role="region" aria-label="Source">
-<p class="tt-link">${link(s.url, `Read it at ${s.source}`)}</p>
-<p class="tt-title"${s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(s.title)}</p>
-<dl><dt>Source</dt><dd>${esc(s.source)}</dd>${s.author ? `<dt>Author</dt><dd>${esc(s.author)}</dd>` : ''}<dt>Published</dt><dd>${esc(longDate(s.published))}</dd>${s.place ? `<dt>Place</dt><dd>${esc(placeOf(s))}</dd>` : ''}${note ? `<dt>Language</dt><dd>${esc(note)}</dd>` : ''}</dl>
-${others.length ? `<p class="tt-sub">Also reported by</p><ul class="tt-others">${others.map((o) => `<li>${link(o.url, o.source)}</li>`).join('')}</ul>` : ''}
-<p class="tt-warn">${DISCLAIMER}</p></div>
+<p class="tt-u tt-link">${link(s.url, `Read it at ${s.source}`)}</p>
+<p class="tt-u tt-title"${s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(s.title)}</p>
+<dl>${row('Source', esc(s.author ? `${s.source}, by ${s.author}` : s.source))}${row('Published', esc(longDate(s.published)))}${s.place ? row('Place', esc(placeOf(s))) : ''}${note ? row('Language', esc(note)) : ''}${(s.alsoReportedBy ?? []).map((o) => row('Also at', link(o.url, o.source))).join('')}</dl>
+<p class="tt-u tt-warn">${DISCLAIMER}</p></div>
 <div class="tt-body" data-page="checks" tabindex="0" role="region" aria-label="Checks" hidden>
-<ul class="tt-checks">${s.checks.map((c) => `<li><b>${c.pass ? 'PASS' : 'FAIL'}</b> <span><em>${esc(c.label)}</em> ${esc(c.reason)}</span></li>`).join('')}</ul>
-<p class="tt-warn">${DISCLAIMER}</p></div>
+<ul class="tt-checks">${s.checks.map((c) => `<li class="tt-u"><b>${c.pass ? 'PASS' : 'FAIL'}</b> <span><em>${esc(c.label)}</em> ${esc(c.reason)}</span></li>`).join('')}</ul>
+<p class="tt-u tt-warn">${DISCLAIMER}</p></div>
 <div class="tt-keys"><button type="button" class="k-red" data-tt="back">Story</button><button type="button" class="k-green" data-tt="source" aria-pressed="true">Source</button><button type="button" class="k-yellow" data-tt="checks" aria-pressed="false">Checks</button></div>`;
 }

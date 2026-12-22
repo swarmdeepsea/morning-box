@@ -25,7 +25,7 @@ function startTv(tv) {
   const base = boot.base;
   const screen = $('.screen', tv), picture = $('.picture', tv), text = $('.text', tv), end = $('.ending', tv);
   const knob = $('.knob', tv), knobArt = $('.knob img', tv), txt = $('.txt', tv), live = $('#tv-live');
-  const state = { list: boot.stories, at: 0, mode: boot.mode, caption: 0, timer: 0, turn: 0, textOn: false, ended: false, paused: false };
+  const state = { list: boot.stories, at: 0, mode: boot.mode, caption: 0, timer: 0, turn: 0, textOn: false, ended: false, paused: false, sheet: 0 };
   const dayKey = `morning-box:${boot.date}`;
   const watched = new Set((store.get(dayKey) ?? []).filter((id) => boot.stories.some((s) => s.id === id)));
   const story = () => state.list[state.at];
@@ -192,12 +192,34 @@ function startTv(tv) {
     picture.inert = on;
     if (on) page('source');
   }
-  function page(name) {
+  // Shares the rows of a text page over as many sheets as it takes to show each one whole.
+  function sheetsOf(body) {
+    const rows = $$('.tt-u', body), out = [];
+    for (const r of rows) r.hidden = false;
+    const spots = rows.map((r) => [r.offsetTop, r.offsetTop + r.offsetHeight]);
+    let top = 0;
+    rows.forEach((r, i) => {
+      if (!out.length || spots[i][1] - top > body.clientHeight - 2) { out.push([]); top = spots[i][0]; }
+      out.at(-1).push(r);
+    });
+    return out;
+  }
+  function page(name, sheet = 0, keepFocus = false) {
     for (const p of $$('.tt-body', text)) p.hidden = p.dataset.page !== name;
-    for (const b of $$('[data-tt]', text)) if (b.dataset.tt !== 'back') b.setAttribute('aria-pressed', String(b.dataset.tt === name));
-    const shown = $(`[data-page="${name}"]`, text);
+    const shown = $(`[data-page="${name}"]`, text), sheets = sheetsOf(shown);
+    state.sheet = sheet % sheets.length;
+    sheets.forEach((rows, i) => { for (const r of rows) r.hidden = i !== state.sheet; });
+    const count = sheets.length > 1 ? ` ${state.sheet + 1}/${sheets.length}` : '';
+    $('.tt-count', text).textContent = count;
+    for (const b of $$('[data-tt]', text)) {
+      if (b.dataset.tt === 'back') continue;
+      const here = b.dataset.tt === name, label = b.dataset.tt === 'source' ? 'Source' : 'Checks';
+      b.setAttribute('aria-pressed', String(here));
+      b.textContent = here ? label + count : label;
+      if (here && count) b.setAttribute('aria-label', `${label}${count}, show the next page`); else b.removeAttribute('aria-label');
+    }
     shown.scrollTop = 0;
-    if (state.textOn) shown.focus({ preventScroll: true });
+    if (state.textOn && !keepFocus) shown.focus({ preventScroll: true });
   }
   let cameFrom = null; // where the keyboard was before the text page opened
   const toggleText = () => {
@@ -211,7 +233,11 @@ function startTv(tv) {
   txt.addEventListener('click', toggleText);
   text.addEventListener('click', (e) => {
     const key = e.target.closest('[data-tt]')?.dataset.tt;
-    if (key === 'back') toggleText(); else if (key) page(key);
+    if (key === 'back') toggleText();
+    else if (key) {
+      const again = !$(`[data-page="${key}"]`, text).hidden; // the same key again turns the page
+      page(key, again ? state.sheet + 1 : 0, again && e.detail === 0); // from the keyboard, stay on the key
+    }
   });
 
   // --- hands on the set
@@ -282,8 +308,9 @@ function startTv(tv) {
   });
 
   still.addEventListener('change', draw);
-  addEventListener('resize', fit);
-  document.fonts?.ready.then(fit);
+  const refit = () => { fit(); if (state.textOn) page($('.tt-body:not([hidden])', text).dataset.page, state.sheet); };
+  addEventListener('resize', refit);
+  document.fonts?.ready.then(refit);
   setText(false);
   fit();
   showCaption(0);

@@ -77,7 +77,9 @@ async function home(size) {
   ok(`${at} TXT button opens the text page`, (await page.locator('[data-page=source]').isVisible()) && (await page.locator('.tt-link a').getAttribute('href')) === stories[2].url);
   ok(`${at} TXT text inside the screen`, !(await spills(page)).length, (await spills(page)).join('; '));
   await page.locator('[data-tt=checks]').click();
-  ok(`${at} TXT lists every check`, (await page.locator('.tt-checks li:visible').count()) === stories[2].checks.length);
+  let listed = 0;
+  for (let i = 0, n = await sheetCount(page); i < n; i++) { listed += await page.locator('.tt-checks li:visible').count(); await page.locator('[data-tt=checks]').click(); }
+  ok(`${at} TXT lists every check`, listed === stories[2].checks.length, `${listed}`);
   const keys = await page.locator('.tt-keys').boundingBox();
   ok(`${at} TXT page fits the window`, keys.x >= 0 && keys.x + keys.width <= size[0] && keys.y + keys.height <= size[1]);
   await page.keyboard.press('t');
@@ -205,6 +207,53 @@ async function storyPages(size) {
   await ctx.close();
 }
 
+const sheetCount = async (page) => Number((await page.locator('.tt-count').textContent()).split('/')[1] ?? 1);
+/** What is wrong with the text page on show, and which of its rows are visible. */
+const readSheet = (page, name) => page.evaluate((n) => {
+  const body = document.querySelector(`[data-page=${n}]`), b = body.getBoundingClientRect(), keys = document.querySelector('.tt-keys').getBoundingClientRect();
+  const bad = [], shown = [], rows = [...body.querySelectorAll('.tt-u')];
+  rows.forEach((row, i) => {
+    if (!row.checkVisibility()) return;
+    shown.push(i);
+    const words = document.createRange();
+    words.selectNodeContents(row);
+    const t = words.getBoundingClientRect(), box = row.getBoundingClientRect(), what = row.textContent.slice(0, 30);
+    if (Math.max(t.bottom, box.bottom) > Math.min(keys.top, b.bottom) + 0.5) bad.push(`under the buttons: ${what}`);
+    if (t.top < b.top - 1 || t.right > b.right + 1) bad.push(`cut off: ${what}`);
+    if ([row, ...row.querySelectorAll('*')].some((e) => parseFloat(getComputedStyle(e).fontSize) < 12)) bad.push(`under 12 px: ${what}`);
+  });
+  for (const k of document.querySelectorAll('.tt-keys button')) if (k.scrollWidth > k.clientWidth + 1) bad.push(`button too narrow: ${k.textContent}`);
+  return { bad, shown, total: rows.length, cue: document.querySelector(`[data-tt=${n}]`).textContent };
+}, name);
+
+// Today's seven and the longest headlines: every text row is whole, clear of the buttons, and on some sheet.
+async function teletext(size) {
+  const at = size.join('x'), { ctx, page } = await open(size), out = [], most = { source: 1, checks: 1 };
+  for (const s of new Set([...stories.slice(0, 7), ...longest])) {
+    await page.goto(`${url}s/${s.slug}/`, { waitUntil: 'networkidle' });
+    await page.keyboard.press('t');
+    await page.waitForTimeout(700);
+    for (const name of ['source', 'checks']) {
+      if (name === 'checks') await page.locator('[data-tt=checks]').click();
+      const sheets = await sheetCount(page), seen = new Set(), where = `${s.slug.slice(0, 24)} ${name}`;
+      most[name] = Math.max(most[name], sheets);
+      let total = 0;
+      for (let i = 1; i <= sheets; i++) {
+        const r = await readSheet(page, name);
+        total = r.total;
+        for (const row of r.shown) seen.add(row);
+        if (r.bad.length) out.push(`${where} ${i}: ${r.bad.join(', ')}`);
+        if (sheets > 1 && !r.cue.endsWith(` ${i}/${sheets}`)) out.push(`${where}: no page cue`);
+        if (sheets > 1) await page.locator(`[data-tt=${name}]`).click();
+      }
+      if (seen.size !== total) out.push(`${where}: ${seen.size} of ${total} rows shown`);
+    }
+  }
+  ok(`${at} TXT rows are whole and clear of the buttons`, !out.length, out.slice(0, 5).join(' | '));
+  console.log(`${at} TXT pages at most: Source ${most.source}, Checks ${most.checks}`);
+  await ctx.close();
+}
+
 async function quiet(size) {
   const at = size.join('x'), a = await open(size, { reducedMotion: 'reduce' });
   await a.page.goto(url, { waitUntil: 'networkidle' });
@@ -239,7 +288,7 @@ async function weight(size) {
 }
 
 const run = (fn, size) => fn(size).catch((e) => ok(`${size.join('x')} ${fn.name} stopped early`, false, e.message.split('\n')[0]));
-await Promise.all(SIZES.flatMap((s) => [run(home, s), run(storyPages, s), run(quiet, s)]));
+await Promise.all(SIZES.flatMap((s) => [run(home, s), run(storyPages, s), run(teletext, s), run(quiet, s)]));
 if (!isWebkit) for (const s of SIZES.slice(0, 2)) await weight(s);
 await browser.close();
 server.close();

@@ -106,19 +106,21 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .tt-page { color: var(--butter); }
 .tt-body { flex: 1; min-height: 0; overflow-y: auto; padding: 0 1cqw; scrollbar-color: var(--wood) #14110f; scrollbar-width: thin; }
 .tt-body:focus-visible { outline: 2px solid var(--butter); outline-offset: 0; box-shadow: none; }
-.tt-title { color: var(--butter); margin-bottom: 0.45em; }
-.tt-body dl { display: grid; grid-template-columns: auto 1fr; gap: 0 1.5ch; margin: 0; }
+.tt-body { position: relative; }
+.tt-title { color: var(--butter); padding-bottom: 0.35em; }
+.tt-body dl { margin: 0; }
+.tt-row { display: grid; grid-template-columns: 9ch 1fr; gap: 0 1.2ch; }
 .tt-body dt { color: var(--sky); }
 .tt-body dd { margin: 0; }
-.tt-link { margin: 0.3em 0; }
-.tt-link a, .tt-others a { display: inline-flex; align-items: center; min-height: 44px; color: var(--butter); text-decoration-color: currentColor; }
-.tt-sub { color: var(--sky); }
-.tt-warn { color: #9fd08f; padding: 0.3em 0 0.5em; }
+.tt-link a, .tt-row a { display: inline-flex; align-items: center; min-height: 44px; color: var(--butter); text-decoration-color: currentColor; }
+.tt-row:has(a) { align-items: center; }
+.tt-count { color: var(--cream); }
+.tt-warn { color: #9fd08f; padding: 0.3em 0 0.1em; }
 .tt-checks li { display: grid; grid-template-columns: 5ch 1fr; margin-bottom: 0.4em; }
 .tt-checks b { font-weight: 400; color: #9fd08f; }
 .tt-checks em { font-style: normal; color: var(--butter); display: block; }
 .tt-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5cqw; padding-top: 1.5cqw; }
-.tt-keys button { min-height: 44px; border: 0; color: var(--ink); font: inherit; border-radius: 1.2cqw; }
+.tt-keys button { min-height: 44px; padding: 0 2px; white-space: nowrap; border: 0; color: var(--ink); font: inherit; border-radius: 1.2cqw; }
 .tt-keys button:focus-visible { outline-color: var(--cream); box-shadow: none; }
 .tt-keys [aria-pressed=true] { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 3px; }
 .k-red { background: #ef7a56; } .k-green { background: #8fc487; } .k-yellow { background: var(--butter); }
