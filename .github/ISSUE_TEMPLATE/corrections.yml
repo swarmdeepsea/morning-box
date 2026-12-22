@@ -1,0 +1,45 @@
+name: Correction or removal
+description: Something is wrong with a story, or you publish it and want it changed or taken down.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We show a headline, a short summary from the feed and a link. If any of that is wrong, or you would rather not be here, tell us.
+        This form is public. Please leave out private details.
+  - type: input
+    id: page
+    attributes:
+      label: Which story?
+      description: The Morning Box page or the publisher's page.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What should happen?
+      options:
+        - Correct the place or topic
+        - Correct the translation
+        - Correct something else
+        - Remove the story
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who are you?
+      options:
+        - A reader
+        - The publisher or author
+        - Someone in the story
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong, and what would be right?
+    validations:
+      required: true
