@@ -77,7 +77,7 @@ export function noBait(story) {
 const PROMO = words([
   'sponsored(?: content| post)?(?= by|:|$)', 'advertorial', 'paid (?:post|partnership|content)', 'in partnership with', 'partner content', 'promo code', 'discount', 'coupon', 'black friday', 'cyber monday', 'gift guide', 'gift ideas', 'host gifts',
   'shop (?:now|the)', 'buy now', 'use code', 'giveaway', 'best deals', 'casino', 'betting', 'patrocinado', 'publieditorial', 'contenido patrocinado', 'conteúdo de marca', 'cupom', 'press release',
-  '(?:please )?donate (?:now|today|here)', 'support our', 'introducing', 'all in one place', 'integration launch', 'new (?:collection|range)', '\\p{L}+ series to cover', 'outdoor gear', 'help us (?:reach|raise|keep|fund|continue)', 'make a donation', 'give today', 'matching gift', 'end-of-year appeal', 'vakinha', 'faça uma doação', 'haz una donación',
+  '(?:please )?donate (?:now|today|here)', 'support our', 'introducing', 'all in one place', 'integration launch', '\\p{L}+ series to cover', 'outdoor gear', 'help us (?:reach|raise|keep|fund|continue)', 'make a donation', 'give today', 'matching gift', 'end-of-year appeal', 'vakinha', 'faça uma doação', 'haz una donación',
   'join our', 'call for (?:applications|entries|papers|proposals)', 'apply (?:now|by)', 'register now', 'subscribe', 'subscribers', 'we(?:’|\')re hiring', 'job opening', 'inscrições abertas', 'webinar',
 ].join('|'));
 export function noAdvert(story) {
@@ -132,7 +132,7 @@ export function noHarm(story) {
 // ("mixed" in sources.json) must also show something going right.
 const PROBLEM = words([
   'exposes?', 'fault lines', 'scrutiny', 'gaps? persist\\p{L}*', 'broken promises', 'threat(?:s|en|ens|ened|ening)?', 'under (?:threat|pressure|siege)', 'at risk', 'risks?', 'in danger', 'endangering', 'crisis', 'crises', 'collaps\\p{L}+', 'declin(?:e|es|ing)', 'disappear\\p{L}*', 'vanish\\p{L}*', 'loses?', 'losing', 'loss', 'worsen\\p{L}*', 'worst',
-  'fear', 'fears', 'alarm\\p{L}*', 'warn(?:s|ed|ing|ings)?', 'conflicts?', 'controvers\\p{L}+', 'lawsuits?', 'sue[sd]?', 'protest\\p{L}*', 'opposition', 'oppose[sd]?', 'fail(?:s|ed|ure|ures|ing)?', 'struggl\\p{L}+', 'suffer\\p{L}*', 'pollut\\p{L}+', 'contaminat\\p{L}+', 'toxic', 'deforestation', 'destr(?:oy|uct)\\p{L}*', 'damag\\p{L}+', 'drought', 'poor monsoon', 'floods?', 'wildfires?', 'outbreak',
+  'fear', 'fears', 'alarm\\p{L}*', 'warn(?:s|ed|ing|ings)?', 'conflicts?', 'controvers\\p{L}+', 'lawsuits?', 'sue[sd]?', 'protest\\p{L}*', 'opposition', 'oppose[sd]?', 'fail(?:s|ed|ure|ures|ing)?', 'hardships?', 'struggl\\p{L}+', 'suffer\\p{L}*', 'pollut\\p{L}+', 'contaminat\\p{L}+', 'toxic', 'deforestation', 'destr(?:oy|uct)\\p{L}*', 'damag\\p{L}+', 'drought', 'poor monsoon', 'floods?', 'wildfires?', 'outbreak',
   'delay(?:s|ed)?', 'stalled', 'backlash', 'anti-lgbtq\\+?', 'discriminat\\p{L}+', 'inequalit\\p{L}+', 'displac\\p{L}+', 'evict\\p{L}+', 'burden', 'shortages?', 'hunger', 'rotten', 'blocked', 'concerns?', 'hidden (?:cost|risk)', 'junk-food effect', 'not in my backyard', 'fall(?:s|ing)? short', 'needs? (?:long-term|urgent)', 'too late', 'must', 'should', 'without (?:water|power)', 'extinct(?:ion)?', 'invasive', 'outpaced', 'puts? .{3,40} to the test',
   'ameaça\\p{L}*', 'risco', 'crise', 'desmatamento', 'polêmica', 'alerta\\p{L}*', 'denúncia\\p{L}*', 'denuncia\\p{L}*', 'disputa', 'declínio', 'invasor\\p{L}*', 'contaminação', 'poluição', 'seca', 'enchente', 'investigação', 'perde\\p{L}*', 'deve(?:m)?', 'sumiram',
   'amenaza\\p{L}*', 'riesgo', 'crisis', 'deforestación', 'polémica', 'alarma', 'derrames?', 'mínimo histórico', 'contaminación', 'acciones judiciales', 'sequía', 'conflictos?', 'pérdida', 'perder', 'grietas', 'rechazo', 'sin control', 'asedio', 'expuls\\p{L}+', 'despojo', 'temor', 'vulner\\p{L}+', 'impactos?', 'debe(?:n)?', 'megaminer\\p{L}+',
@@ -160,12 +160,14 @@ export function goodOutcome(story, { mixed = false } = {}) {
 const ADVICE = [
   [/^how to\b|\bhow to\b.*\b(?:your|you)\b|^cómo (?!.*\b(?:logr|recuper|salv|proteg))|^como (?:fazer|usar|escolher|evitar|cuidar)/iu, 'Advice'],
   [/^(?:why|when|what|which|who|where|is|are|can|could|do|does|should|will|qué|que|por qué|por que|quando|cuándo)\b(?!.*\b(?:rescued|saved)\b)/iu, 'Explainer or question'],
-  [/\bhow (?:\p{L}+ ){1,5}(?:are|is|can|works?|powers?)\b/iu, 'Explainer'],
+  [/\bhow (?:\p{L}+ ){1,5}(?:are|is|can|works?|powers?)\b(?! (?:winning|saving|helping|bringing|rescuing|protecting|turning|reviving|restoring))/iu, 'Explainer'],
+  [/^[^:–—]*\b(?:could|might) (?:soon |help|become|be)\b/iu, 'Speculation'],
+  [/^join\b/iu, 'Invitation'],
   [/\b1[5-9]\d\d\b/u, 'About the past'],
   [words('concurso|sorteio|apostas|mega da virada|inscrições|line-?up|se declara|marido|juros|imposto|superlua|horários|\\d+º salário|novo filme|completa \\d+ anos|a fazenda|bbb|red carpet|net worth'), 'Service notice or celebrity item'],
   [/^¿|\?\s*$/u, 'Question'],
   [/\b(?:you|your|you['’]re|yours|você|vocês|sua região|tu|tus|usted)\b/iu, 'Talks to the reader'],
-  [words("tips|guide to|explained|explainer|things to know|here['’]s (?:how|why|what)|what to know|commentary|opinion|op-ed|editor['’]s review|editorial|opinião|opinión|comentario|comentário|q&a|interview|entrevista|review|analysis|recipe|receita|receta|facts|vs\\.?|a beginner|step[- ]by[- ]step|dicas|saiba|entenda|veja como|confira|curated conversations|the (?:magnificent )?history of|the science (?:of|behind)|the case for|in defen[cs]e of|report 20\\d\\d|workshop report"), 'Advice, opinion or background'],
+  [words("tips|guide to|explained|explainer|things to know|here['’]s (?:how|why|what)|what to know|commentary|opinion|op-ed|editor['’]s review|editorial|opinião|opinión|comentario|comentário|q&a|interview|entrevista|review|analysis|recipe|receita|receta|facts|vs\\.?|a beginner|step[- ]by[- ]step|dicas|saiba|entenda|veja como|confira|curated conversations|the (?:magnificent )?history of|the science (?:of|behind)|the case for|the future of|inside (?:a|the)|in defen[cs]e of|report 20\\d\\d|workshop report"), 'Advice, opinion or background'],
 ];
 const ACTION = words([
   // English, present and past
@@ -178,7 +180,7 @@ const ACTION = words([
   '(?:aprueb|lanz|rescat|salv|cre|ayud|don|gan|logr|descubr|inaugur|plant|constru|transform|vuelv|recib|proteg|conserv|recuper|restaur|abr|ofrec|encuentr|un|reduc|desarroll|entreg|celebr|identific|regres|nac|declar|renac)(?:a|an|ó|aron|e|en|ió|ieron|io|yó)',
 ].join('|'));
 const ACTOR = words([
-  '(?:wo)?m[ae]n', 'boys?', 'girls?', 'couple', 'mother', 'father', 'mom', 'dad', 'grandm\\p{L}+', 'grandfather', 'grandpa', 'sisters?', 'brothers?', 'famil(?:y|ies)', 'kids', 'child(?:ren)?', 'teens?', 'teenagers?', 'students?', 'teachers?', 'schools?', 'doctors?', 'nurses?', 'surgeons?', 'scientists?', 'researchers?', 'engineers?', 'farmers?', 'fishers?', 'villagers?', 'neighbou?rs', 'volunteers?', 'residents', 'officers?', 'drivers?', 'barber', 'firefighters?', 'communit(?:y|ies)', 'tribes?', 'village', 'city', 'town', 'company', 'startup', 'nonprofit', 'charity', 'university', 'hospital', 'museum', 'zoo', 'park', 'team', 'artists?', 'inventor', 'veterans?', 'inmates', 'dogs?', 'cats?', 'puppy', 'species', 'project', 'court', 'government', 'council', 'group', 'network', 'app', 'fans?', 'strangers?', 'entrepreneurs?', '\\d+-(?:yo|year-old)',
+  '(?:wo)?m[ae]n', 'boys?', 'girls?', 'couple', 'mother', 'father', 'mom', 'dad', 'grandm\\p{L}+', 'grandfather', 'grandpa', 'sisters?', 'brothers?', 'famil(?:y|ies)', 'kids', 'child(?:ren)?', 'teens?', 'teenagers?', 'students?', 'teachers?', 'schools?', 'doctors?', 'nurses?', 'surgeons?', 'scientists?', 'researchers?', 'engineers?', 'farmers?', 'fishers?', 'villagers?', 'neighbou?rs', 'volunteers?', 'residents', 'officers?', 'drivers?', 'barber', 'firefighters?', 'communit(?:y|ies)', 'tribes?', 'village', 'city', 'town', 'company', 'startup', 'nonprofit', 'charity', 'university', 'hospital', 'museum', 'zoo', 'park', 'team', 'artists?', 'inventor', 'veterans?', 'inmates', 'dogs?', 'cats?', 'puppy', 'species', 'project', 'court', 'trial', 'government', 'council', 'group', 'network', 'app', 'fans?', 'strangers?', 'entrepreneurs?', '\\d+-(?:yo|year-old)',
   'cientistas', 'pesquisador\\p{L}*', 'indígenas', 'moradores', 'menin[oa]s?', 'mulher(?:es)?', 'homem', 'jovem', 'professor\\p{L}*', 'estudantes?', 'médic\\p{L}+', 'cachorr\\p{L}+', 'cadela', 'gat[oa]', 'família', 'casal', 'juiz', 'senado', 'câmara', 'brasileir\\p{L}+', 'crianças?', 'idos[oa]', 'mãe', 'pai',
   'científicos', 'comunidades?', 'mujer(?:es)?', 'hombres?', 'niñ[oa]s?', 'jóvenes', 'pueblo', 'campesin\\p{L}+', 'familias?',
 ].join('|'));
