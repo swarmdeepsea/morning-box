@@ -1,13 +1,45 @@
 {
- "generatedAt": "2026-12-22T13:47:49.438Z",
+ "generatedAt": "2026-12-22T14:32:43.296Z",
  "rejected": [
+  {
+   "id": "f251b86537f0",
+   "title": "Strengthening health security through law: Namibia advances implementation of the International Health Regulations",
+   "url": "https://www.afro.who.int/countries/namibia/news/strengthening-health-security-through-law-namibia-advances-implementation-international-health",
+   "source": "WHO Africa",
+   "published": "2026-12-22T14:08:54.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6c3a49535961",
+   "title": "Inspired by the 2001 Gujarat Earthquake, He Built a Startup to Strengthen India’s Space Capabilities",
+   "url": "https://thebetterindia.com/web-stories/technology/satellite-technology-disaster-management-sanjay-nakkanti-dhruva-space-startup-india-12936881",
+   "source": "The Better India",
+   "published": "2026-12-22T13:30:37.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, a business profile: \"Built a Startup\""
+    }
+   ]
+  },
   {
    "id": "bb17c0ae37e2",
    "title": "After Abuja, Nigeria moves to turn AMR commitments into action",
    "url": "https://www.afro.who.int/countries/nigeria/news/after-abuja-nigeria-moves-turn-amr-commitments-action",
    "source": "WHO Africa",
    "published": "2026-12-22T13:01:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -21,7 +53,7 @@
    "url": "https://spaceinafrica.com/2026/12/22/starlinks-kenya-subscribers-grow-45-year-on-year-but-market-share-remains-below-1/",
    "source": "Space in Africa",
    "published": "2026-12-22T12:57:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -39,7 +71,7 @@
    "url": "https://india.mongabay.com/2026/12/the-year-climate-impacts-outpaced-climate-talks/",
    "source": "Mongabay India",
    "published": "2026-12-22T12:36:14.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -57,7 +89,7 @@
    "url": "https://farmersreviewafrica.com/imf-agrees-to-599-million-climate-financing-package-for-ethiopia/",
    "source": "Farmers Review Africa",
    "published": "2026-12-22T12:34:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -71,7 +103,7 @@
    "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
    "source": "The Better India",
    "published": "2026-12-22T11:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -85,7 +117,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/22/retrospectiva-2026-brasileiras-brasileiros-emocionaram",
    "source": "Só Notícia Boa",
    "published": "2026-12-22T10:22:22.000Z",
-   "rejectedAt": "2026-12-22T13:34:14.071Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -99,7 +131,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/22/ranking-nomes-de-bebe-mais-registrados-2026",
    "source": "Só Notícia Boa",
    "published": "2026-12-22T09:29:45.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -117,11 +149,25 @@
    "url": "https://villagesquare.in/the-odisha-sambalpuri-sari-that-says-yes-to-marriage/",
    "source": "Village Square",
    "published": "2026-12-22T09:25:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "3fd114f61af5",
+   "title": "Uganda launches construction of FMD vaccine plant, targets 45 million doses annually",
+   "url": "https://farmersreviewafrica.com/uganda-launches-construction-of-fmd-vaccine-plant-targets-45-million-doses-annually/",
+   "source": "Farmers Review Africa",
+   "published": "2026-12-22T09:01:43.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces a plan, not a result: \"launches construction\""
     }
    ]
   },
@@ -131,7 +177,7 @@
    "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
    "source": "Mongabay",
    "published": "2026-12-22T09:00:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -149,7 +195,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/22/superlua-de-dezembro-maior-lua-cheia-2026",
    "source": "Só Notícia Boa",
    "published": "2026-12-22T08:29:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -167,7 +213,7 @@
    "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/",
    "source": "Global Voices",
    "published": "2026-12-22T08:19:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -185,7 +231,7 @@
    "url": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
    "source": "Mongabay Brasil",
    "published": "2026-12-22T08:00:36.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -199,7 +245,7 @@
    "url": "https://www.goodnewsnetwork.org/events061222/",
    "source": "Good News Network",
    "published": "2026-12-22T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -217,7 +263,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
    "source": "Mongabay",
    "published": "2026-12-22T07:24:19.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -230,12 +276,26 @@
    ]
   },
   {
+   "id": "d927043116c1",
+   "title": "SCIDAR Partners with Three State Governments to Revitalise Six Primary Healthcare Centres, Commissions First Two Facilities",
+   "url": "https://nigeriahealthwatch.com/articles/press-release/scidar-partners-with-three-state-governments-to-revitalise-six-primary-healthcare-centres-commissions-first-two-facilities/",
+   "source": "Nigeria Health Watch",
+   "published": "2026-12-22T05:40:30.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces a partnership: \"Partners with\""
+    }
+   ]
+  },
+  {
    "id": "d9e32ea7d48b",
    "title": "Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change",
    "url": "https://thebetterindia.com/gardening/winter-gardening-mistakes-to-avoid-12896225",
    "source": "The Better India",
    "published": "2026-12-22T05:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -248,12 +308,26 @@
    ]
   },
   {
+   "id": "9d4599d1eac0",
+   "title": "At 22, She Learned to Stop Laughing Loudly in Uniform. At 57, This IPS Officer Wants No Woman to Shrink",
+   "url": "https://thebetterindia.com/governance/ips-charu-sinha-spot-it-stop-it-workplace-handbook-working-wom-12933779",
+   "source": "The Better India",
+   "published": "2026-12-22T02:30:37.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, promotes a book or course: named in the page address"
+    }
+   ]
+  },
+  {
    "id": "1b3173f7f301",
    "title": "Why Expect Holiday Traditions to Stay the Same, Even as Life Continually Changes?",
    "url": "https://nicenews.com/culture/why-expect-holiday-traditions-stay-same-even-as-life-continually-changes/",
    "source": "Nice News",
    "published": "2026-12-22T02:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -267,7 +341,7 @@
    "url": "https://www.optimistdaily.com/2026/12/the-science-of-surviving-holiday-sleep-loss-from-10-minute-naps-to-brisk-walks/",
    "source": "The Optimist Daily",
    "published": "2026-12-22T00:00:33.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -280,12 +354,26 @@
    ]
   },
   {
+   "id": "0c29fd3d5547",
+   "title": "This food packaging breaks down like an orange peel, and it’s made from seaweed",
+   "url": "https://www.optimistdaily.com/2026/12/this-food-packaging-breaks-down-like-an-orange-peel-and-its-made-from-seaweed/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-22T00:00:31.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, a product pitch: \"This food packaging\""
+    }
+   ]
+  },
+  {
    "id": "f089a15d3e3e",
    "title": "WHO and partners assess progress in strengthening diabetes and hypertension care in Ghana",
    "url": "https://www.afro.who.int/countries/ghana/news/who-and-partners-assess-progress-strengthening-diabetes-and-hypertension-care-ghana",
    "source": "WHO Africa",
    "published": "2026-12-21T23:14:45.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -303,7 +391,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/nuevo-mapa-interactivo-el-nino-podria-alterar-lluvias-temperaturas/",
    "source": "Mongabay Latam",
    "published": "2026-12-21T22:24:25.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -321,7 +409,7 @@
    "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
    "source": "Mongabay",
    "published": "2026-12-21T21:54:50.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -339,7 +427,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/arrecife-mesoamericano-minimo-historico-reducirse-cobertura-coral-mitad/",
    "source": "Mongabay Latam",
    "published": "2026-12-21T21:26:53.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -357,7 +445,7 @@
    "url": "https://conexaoplaneta.com.br/blog/suprema-corte-da-india-abre-nova-investigacao-sobre-zoologico-de-herdeiro-de-bilionario/",
    "source": "Conexão Planeta",
    "published": "2026-12-21T21:08:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -371,11 +459,15 @@
    "url": "https://www.afro.who.int/countries/ghana/news/ghana-supports-namibia-strengthen-national-health-security-preparedness",
    "source": "WHO Africa",
    "published": "2026-12-21T20:41:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
     }
    ]
   },
@@ -385,7 +477,7 @@
    "url": "https://www.afro.who.int/countries/ghana/news/who-ghana-deploys-epidemiologist-support-ebola-response-drc",
    "source": "WHO Africa",
    "published": "2026-12-21T20:14:44.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -403,7 +495,7 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/mongabay-conquista-premio-ari-banrisul-com-serie-sobre-mercurio-na-amazonia/",
    "source": "Mongabay Brasil",
    "published": "2026-12-21T18:58:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -417,7 +509,7 @@
    "url": "https://www.afro.who.int/countries/ghana/news/african-countries-strengthen-collaboration-advance-sexual-and-reproductive-health-and-rights",
    "source": "WHO Africa",
    "published": "2026-12-21T18:33:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -435,7 +527,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
    "source": "Mongabay",
    "published": "2026-12-21T18:25:45.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -449,7 +541,7 @@
    "url": "https://www.afro.who.int/countries/ghana/news/ghana-intensifies-yellow-fever-vaccination-efforts-interrupt-outbreak-transmission-two-regions",
    "source": "WHO Africa",
    "published": "2026-12-21T17:54:10.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -467,7 +559,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
    "source": "Mongabay",
    "published": "2026-12-21T17:53:19.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -485,7 +577,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/chile-derrames-minera-contaminan-cuenca-rio-mapocho-kast-acciones-judiciales/",
    "source": "Mongabay Latam",
    "published": "2026-12-21T17:37:58.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -503,7 +595,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
    "source": "Mongabay",
    "published": "2026-12-21T17:28:06.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -521,7 +613,7 @@
    "url": "https://conexaoplaneta.com.br/blog/morte-de-bebe-atacado-por-guaxinim-reacende-debate-sobre-domesticacao-de-animais-silvestres-nos-eua/",
    "source": "Conexão Planeta",
    "published": "2026-12-21T16:48:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -543,7 +635,7 @@
    "url": "https://spaceinafrica.com/2026/12/21/does-every-african-country-need-a-national-space-agency/",
    "source": "Space in Africa",
    "published": "2026-12-21T15:32:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -561,7 +653,7 @@
    "url": "https://farmersreviewafrica.com/zimbabwe-targets-1-5-million-tonne-strategic-grain-reserve-by-2030/",
    "source": "Farmers Review Africa",
    "published": "2026-12-21T14:44:58.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -575,7 +667,7 @@
    "url": "https://es.mongabay.com/2026/12/arenas-negras-amazonia-colombiana-grietas-control-minero-blanqueo-minerales-transicion/",
    "source": "Mongabay Latam",
    "published": "2026-12-21T13:45:01.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -593,7 +685,7 @@
    "url": "https://india.mongabay.com/2026/12/operation-gaja-shows-why-elephant-management-needs-long-term-vision/",
    "source": "Mongabay India",
    "published": "2026-12-21T13:44:12.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -607,7 +699,7 @@
    "url": "https://es.mongabay.com/2026/12/pueblo-indigena-uru-murato-recuperar-lago-poopo-bolivia/",
    "source": "Mongabay Latam",
    "published": "2026-12-21T13:33:46.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -621,7 +713,7 @@
    "url": "https://www.cam.ac.uk/news/philanthropist-jennifer-gross-gives-ps2m-to-support-sustainability-mission-at-cambridges-whittle",
    "source": "University of Cambridge",
    "published": "2026-12-21T12:51:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -635,7 +727,7 @@
    "url": "https://es.mongabay.com/2026/12/animales-en-peligro-latinoamerica-2026/",
    "source": "Mongabay Latam",
    "published": "2026-12-21T12:40:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -657,7 +749,7 @@
    "url": "https://india.mongabay.com/2026/12/el-nino-puts-indias-climate-readiness-to-the-test-editors-review/",
    "source": "Mongabay India",
    "published": "2026-12-21T11:59:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -675,7 +767,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/21/retrospectiva-2026-melhores-boas-acoes",
    "source": "Só Notícia Boa",
    "published": "2026-12-21T10:43:05.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-bait",
@@ -701,7 +793,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/21/comer-nozes-reduzir-risco-diabetes-estudo-harvard",
    "source": "Só Notícia Boa",
    "published": "2026-12-21T10:03:49.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -715,7 +807,7 @@
    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
    "source": "University of Cambridge",
    "published": "2026-12-21T10:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -729,7 +821,7 @@
    "url": "https://thebetterindia.com/farming/why-green-peas-taste-sweeter-in-winter-12932519",
    "source": "The Better India",
    "published": "2026-12-21T09:20:16.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -743,7 +835,7 @@
    "url": "https://happyeconews.com/best-protein-sources-for-people-and-the-planet/",
    "source": "Happy Eco News",
    "published": "2026-12-21T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -757,7 +849,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/21/concurso-da-anpd-abre-50-vagas-com-salario-de-r-177-mil-em-brasilia",
    "source": "Só Notícia Boa",
    "published": "2026-12-21T08:59:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -775,7 +867,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/21/xuxa-emociona-maracana-show-amor-inclusao",
    "source": "Só Notícia Boa",
    "published": "2026-12-21T08:56:53.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -789,7 +881,7 @@
    "url": "https://farmersreviewafrica.com/how-to-safely-introduce-improved-tilapia-breeds/",
    "source": "Farmers Review Africa",
    "published": "2026-12-21T08:51:44.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -803,7 +895,7 @@
    "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
    "source": "Global Voices",
    "published": "2026-12-21T08:45:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -817,7 +909,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/21/verao-calor-acima-media-regioes-el-nino",
    "source": "Só Notícia Boa",
    "published": "2026-12-21T08:21:29.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -835,7 +927,7 @@
    "url": "https://farmersreviewafrica.com/new-drought-tolerant-disease-resistant-maize-hybrids-for-southern-africa-now-open-for-licensing/",
    "source": "Farmers Review Africa",
    "published": "2026-12-21T08:12:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -849,7 +941,7 @@
    "url": "https://www.goodnewsnetwork.org/events061221/",
    "source": "Good News Network",
    "published": "2026-12-21T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -867,7 +959,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/africas-farms-should-be-run-like",
    "source": "How we made it in Africa",
    "published": "2026-12-21T07:09:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -881,11 +973,25 @@
    "url": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
    "source": "Mongabay",
    "published": "2026-12-21T07:00:44.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"alarmed\""
+    }
+   ]
+  },
+  {
+   "id": "34cf65f4a53b",
+   "title": "EIB Climate Adaptation Investment in Europe Set to Double by 2030",
+   "url": "https://happyeconews.com/eib-climate-adaptation-investment-in-europe/",
+   "source": "Happy Eco News",
+   "published": "2026-12-21T07:00:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces a plan, not a result: \"Set to Double\""
     }
    ]
   },
@@ -895,7 +1001,7 @@
    "url": "https://thebetterindia.com/culture/kashmir-hokh-syun-sun-dried-vegetables-winter-food-security-12932055",
    "source": "The Better India",
    "published": "2026-12-21T06:30:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -909,7 +1015,7 @@
    "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/",
    "source": "Mongabay",
    "published": "2026-12-21T05:43:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -923,7 +1029,7 @@
    "url": "https://thebetterindia.com/sustainability/traditional-himalayan-homes-winter-design-12922888",
    "source": "The Better India",
    "published": "2026-12-21T05:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -937,7 +1043,7 @@
    "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
    "source": "Mongabay",
    "published": "2026-12-21T01:36:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -959,7 +1065,7 @@
    "url": "https://www.optimistdaily.com/2026/12/host-gifts-decoded-gifts-to-bring-and-gifts-to-ditch-this-season/",
    "source": "The Optimist Daily",
    "published": "2026-12-21T00:00:58.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -977,7 +1083,7 @@
    "url": "https://www.optimistdaily.com/2026/12/why-surgical-trainees-could-soon-practice-on-3d-printed-body-parts/",
    "source": "The Optimist Daily",
    "published": "2026-12-21T00:00:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -991,7 +1097,7 @@
    "url": "https://nigeriahealthwatch.com/article/resources/nigeria-us-health-cooperation-memorandum-of-understanding/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-20T20:01:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1005,7 +1111,7 @@
    "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
    "source": "Good News Network",
    "published": "2026-12-20T17:21:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1019,7 +1125,7 @@
    "url": "https://conexaoplaneta.com.br/blog/maior-tributo-a-raoni-e-manter-viva-a-luta-que-ele-nunca-abandonou/",
    "source": "Conexão Planeta",
    "published": "2026-12-20T15:52:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1033,7 +1139,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/20/ney-matogrosso-pabllo-vittar-alceu-valenca-posse-lula",
    "source": "Só Notícia Boa",
    "published": "2026-12-20T14:28:42.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1051,7 +1157,7 @@
    "url": "https://es.mongabay.com/2026/12/expansion-centros-datos-inteligencia-artificial-megamineria-argentina-amenaza-aves-guaneras-peru/",
    "source": "Mongabay Latam",
    "published": "2026-12-20T14:25:33.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1069,7 +1175,7 @@
    "url": "https://es.mongabay.com/2026/12/balance-ambiental-latinoamerica-2026/",
    "source": "Mongabay Latam",
    "published": "2026-12-20T14:19:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1095,7 +1201,7 @@
    "url": "https://es.mongabay.com/2026/12/clima-mexico-cambio-entrevista-francisco-estrada/",
    "source": "Mongabay Latam",
    "published": "2026-12-20T14:07:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1113,7 +1219,7 @@
    "url": "https://spaceinafrica.com/2026/12/20/eutelsat-brings-faster-mobile-backhaul-to-remote-namibia-through-q-kon-and-mtc/",
    "source": "Space in Africa",
    "published": "2026-12-20T13:43:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1127,7 +1233,7 @@
    "url": "https://thebetterindia.com/changemakers/inspiring-indian-women-2026-12922971",
    "source": "The Better India",
    "published": "2026-12-20T13:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1141,7 +1247,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/20/sabrina-sato-declaracao-amor-nicolas-prattes-parto",
    "source": "Só Notícia Boa",
    "published": "2026-12-20T11:00:23.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1159,7 +1265,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/20/reforma-tributaria-devolucao-impostos-contas-2027",
    "source": "Só Notícia Boa",
    "published": "2026-12-20T10:40:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1177,7 +1283,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/20/pai-ve-neve-pela-primeira-vez",
    "source": "Só Notícia Boa",
    "published": "2026-12-20T10:29:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1191,7 +1297,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/20/mega-da-virada-horario-sorteio-prazo-apostas",
    "source": "Só Notícia Boa",
    "published": "2026-12-20T10:28:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1209,7 +1315,7 @@
    "url": "https://spaceinafrica.com/2026/12/20/airtel-africa-extends-starlink-direct-to-cell-services-to-seychelles/",
    "source": "Space in Africa",
    "published": "2026-12-20T09:10:41.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1227,7 +1333,7 @@
    "url": "https://www.goodnewsnetwork.org/events061220/",
    "source": "Good News Network",
    "published": "2026-12-20T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1245,7 +1351,7 @@
    "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/",
    "source": "Global Voices",
    "published": "2026-12-20T04:45:53.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1259,7 +1365,7 @@
    "url": "https://nicenews.com/culture/good-news-stories-from-2026/",
    "source": "Nice News",
    "published": "2026-12-19T23:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1277,7 +1383,7 @@
    "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
    "source": "Good News Network",
    "published": "2026-12-19T20:54:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1295,7 +1401,7 @@
    "url": "https://spaceinafrica.com/2026/12/19/moroccan-aerospace-firm-qube-testing-collaborates-with-chilean-partners-on-space-testing-and-training/",
    "source": "Space in Africa",
    "published": "2026-12-19T19:47:13.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1309,7 +1415,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/senado-argentino-aprueba-proyecto-super-rigi-alertan-riesgos-agua-territorios/",
    "source": "Mongabay Latam",
    "published": "2026-12-19T15:42:23.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1323,7 +1429,7 @@
    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-latinoamerica-2026/",
    "source": "Mongabay Latam",
    "published": "2026-12-19T14:00:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1341,7 +1447,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026",
    "source": "Good Good Good",
    "published": "2026-12-19T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1359,7 +1465,7 @@
    "url": "https://www.asianscientist.com/2026/12/environment/the-junk-food-effect-why-urban-waters-may-be-bad-for-fish/",
    "source": "Asian Scientist",
    "published": "2026-12-19T11:15:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1377,7 +1483,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/19/nasce-uma-estrela-barbra-streisand-50-anos",
    "source": "Só Notícia Boa",
    "published": "2026-12-19T10:40:23.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1391,7 +1497,7 @@
    "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
    "source": "Mongabay",
    "published": "2026-12-19T09:56:31.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1409,7 +1515,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/19/concurso-receita-federal-2026-vagas-salarios-inscricoes",
    "source": "Só Notícia Boa",
    "published": "2026-12-19T09:40:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1427,7 +1533,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/19/retrospectiva-google-noticias-boas-2026",
    "source": "Só Notícia Boa",
    "published": "2026-12-19T09:06:17.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1449,7 +1555,7 @@
    "url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/",
    "source": "Global Voices",
    "published": "2026-12-19T08:46:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1467,7 +1573,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/19/corredor-diminui-ritmo-pai-linha-chegada-filhas",
    "source": "Só Notícia Boa",
    "published": "2026-12-19T08:06:58.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1485,7 +1591,7 @@
    "url": "https://farmersreviewafrica.com/fish-traders-in-western-kenya-boost-earnings-thanks-to-cross-border-market-links/",
    "source": "Farmers Review Africa",
    "published": "2026-12-19T08:00:34.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1499,7 +1605,7 @@
    "url": "https://www.goodnewsnetwork.org/events061219/",
    "source": "Good News Network",
    "published": "2026-12-19T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1517,7 +1623,7 @@
    "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
    "source": "The Better India",
    "published": "2026-12-19T02:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1531,7 +1637,7 @@
    "url": "https://spaceinafrica.com/2026/12/19/senegal-unveils-space4dev-in-berlin-to-lay-the-groundwork-for-space-cooperation-with-germany/",
    "source": "Space in Africa",
    "published": "2026-12-19T00:50:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1544,12 +1650,26 @@
    ]
   },
   {
+   "id": "3f92254998fe",
+   "title": "South Sudan Moves to Establish Its First Space Science Laboratory",
+   "url": "https://spaceinafrica.com/2026/12/18/south-sudan-moves-to-establish-its-first-space-science-laboratory/",
+   "source": "Space in Africa",
+   "published": "2026-12-18T23:44:14.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces a plan, not a result: \"Moves to Establish\""
+    }
+   ]
+  },
+  {
    "id": "5d6fad01e4cb",
    "title": "Casi la mitad de los acuerdos mundiales sobre minerales críticos son secretos",
    "url": "https://es.mongabay.com/short-article/2026/12/acuerdos-mundiales-sobre-minerales-criticos-secretos/",
    "source": "Mongabay Latam",
    "published": "2026-12-18T22:20:50.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1567,7 +1687,7 @@
    "url": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
    "source": "Good Good Good",
    "published": "2026-12-18T21:26:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1581,7 +1701,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
    "source": "Mongabay",
    "published": "2026-12-18T21:16:42.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1599,7 +1719,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
    "source": "Mongabay",
    "published": "2026-12-18T21:14:22.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1617,7 +1737,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/amazonia-sur-peru-mayor-deforestacion-mineria-oro/",
    "source": "Mongabay Latam",
    "published": "2026-12-18T21:14:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1635,7 +1755,7 @@
    "url": "https://conexaoplaneta.com.br/blog/raoni-tera-documentario-sobre-sua-vida-com-coproducao-de-leonardo-dicaprio-e-angelina-jolie/",
    "source": "Conexão Planeta",
    "published": "2026-12-18T19:50:17.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -1653,7 +1773,7 @@
    "url": "https://nicenews.com/culture/feel-good-movies-to-watch-on-repeat/",
    "source": "Nice News",
    "published": "2026-12-18T18:54:22.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1671,7 +1791,7 @@
    "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
    "source": "Global Voices",
    "published": "2026-12-18T18:37:30.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1685,7 +1805,7 @@
    "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
    "source": "Mongabay",
    "published": "2026-12-18T18:11:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1699,7 +1819,7 @@
    "url": "https://conexaoplaneta.com.br/blog/mais-de-60-mil-especimes-da-fauna-e-flora-sao-apreendidos-em-operacao-global-contra-o-trafico/",
    "source": "Conexão Planeta",
    "published": "2026-12-18T17:11:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -1721,7 +1841,7 @@
    "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
    "source": "Mongabay",
    "published": "2026-12-18T16:41:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1739,7 +1859,7 @@
    "url": "https://www.optimistdaily.com/2026/12/podcast-transcript-december-18th-2026-free-birth-care-safer-social-feeds-and-fewer-oil-imports-our-last-roundup-of-2026/",
    "source": "The Optimist Daily",
    "published": "2026-12-18T16:30:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -1753,7 +1873,7 @@
    "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
    "source": "Good News Network",
    "published": "2026-12-18T16:30:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1767,7 +1887,7 @@
    "url": "https://www.afro.who.int/countries/uganda/news/uganda-advances-tobacco-control-through-sustainable-farming-livelihoods-masindi",
    "source": "WHO Africa",
    "published": "2026-12-18T16:22:24.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1785,7 +1905,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
    "source": "Mongabay",
    "published": "2026-12-18T15:37:13.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1799,7 +1919,7 @@
    "url": "https://india.mongabay.com/2026/12/sulphate-pollution-from-coal-plants-can-travel-hundreds-of-kilometres-study-finds/",
    "source": "Mongabay India",
    "published": "2026-12-18T14:40:16.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1813,7 +1933,7 @@
    "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
    "source": "Mongabay",
    "published": "2026-12-18T14:21:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1831,7 +1951,7 @@
    "url": "https://es.mongabay.com/2026/12/mongabay-historia-evolucion-periodismo-ambiental/",
    "source": "Mongabay Latam",
    "published": "2026-12-18T14:00:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -1853,7 +1973,7 @@
    "url": "https://es.mongabay.com/2026/12/peru-defensores-amenazados-falta-proteccion-estado/",
    "source": "Mongabay Latam",
    "published": "2026-12-18T13:45:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1867,7 +1987,7 @@
    "url": "https://spaceinafrica.com/2026/12/18/nec-xon-and-eutelsat-widen-access-to-oneweb-leo-services-across-africa/",
    "source": "Space in Africa",
    "published": "2026-12-18T13:40:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1885,7 +2005,7 @@
    "url": "https://es.mongabay.com/2026/12/camaras-registran-abandono-aves-guaneras-islas-peru-impacto-el-nino/",
    "source": "Mongabay Latam",
    "published": "2026-12-18T13:33:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1903,7 +2023,7 @@
    "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
    "source": "Mongabay",
    "published": "2026-12-18T13:17:07.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1921,7 +2041,7 @@
    "url": "https://www.cam.ac.uk/research/news/evidence-stacks-up-researchers-detail-some-of-the-universes-first-stars",
    "source": "University of Cambridge",
    "published": "2026-12-18T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1935,7 +2055,7 @@
    "url": "https://india.mongabay.com/2026/12/improved-weather-monitoring-could-help-mitigate-cloudburst-damage/",
    "source": "Mongabay India",
    "published": "2026-12-18T12:49:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1949,7 +2069,7 @@
    "url": "https://spaceinafrica.com/2026/12/18/african-investors-account-for-54-of-newspace-deals-but-only-34-of-investment-value/",
    "source": "Space in Africa",
    "published": "2026-12-18T12:04:57.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -1967,7 +2087,7 @@
    "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
    "source": "The Better India",
    "published": "2026-12-18T11:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -1981,7 +2101,7 @@
    "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
    "source": "Good News Network",
    "published": "2026-12-18T11:30:12.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -1995,7 +2115,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/documentario-raoni-leonardo-dicaprio-angelina-jolie-sting",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T11:24:54.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2009,7 +2129,7 @@
    "url": "https://farmersreviewafrica.com/carbon-credits-alone-unlikely-to-close-financing-gap-facing-farmers-study-finds/",
    "source": "Farmers Review Africa",
    "published": "2026-12-18T11:17:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2023,7 +2143,7 @@
    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-bolivia-2026-pueblos-indigenas-desaparicion-proteccion-especies/",
    "source": "Mongabay Latam",
    "published": "2026-12-18T11:09:11.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2045,7 +2165,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/arara-voa-a-65-km-h",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T11:07:36.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2063,7 +2183,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/selton-mello-perda-pais-filme-internacional",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T10:52:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2077,7 +2197,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/banho-de-lama-no-ultimo-dia-de-aula",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T10:43:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2095,7 +2215,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/cao-chupando-manga",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T10:11:01.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2113,7 +2233,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/minha-casa-minha-vida-juros-menores-imoveis-290-mil",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T09:56:33.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2131,7 +2251,7 @@
    "url": "https://nigeriahealthwatch.com/articles/thought-leadership/what-health-diplomacy-means-for-the-survival-of-a-mother-and-her-baby/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-18T09:44:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2149,7 +2269,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/13-salario-prazo-pagamento-atraso-denuncia",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T09:33:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2167,7 +2287,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/serginho-vence-a-fazenda-dependencia-quimica",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T09:15:29.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2181,7 +2301,7 @@
    "url": "https://happyeconews.com/from-bottle-to-beach-how-recycling-glass-into-sand-powers-a-circular-economy/",
    "source": "Happy Eco News",
    "published": "2026-12-18T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2195,7 +2315,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/18/pix-2027-protecao-golpes-devolucao-dinheiro",
    "source": "Só Notícia Boa",
    "published": "2026-12-18T08:45:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2209,7 +2329,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
    "source": "Mongabay",
    "published": "2026-12-18T08:41:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2223,7 +2343,7 @@
    "url": "https://thebetterindia.com/sustainability/chillai-kalan-kashmir-winter-snowfall-benefits-12921148",
    "source": "The Better India",
    "published": "2026-12-18T08:37:05.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2237,7 +2357,7 @@
    "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-18T08:00:27.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2251,7 +2371,7 @@
    "url": "https://www.goodnewsnetwork.org/events061218/",
    "source": "Good News Network",
    "published": "2026-12-18T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2269,7 +2389,7 @@
    "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
    "source": "The Better India",
    "published": "2026-12-18T06:50:36.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2283,7 +2403,7 @@
    "url": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/",
    "source": "Mongabay",
    "published": "2026-12-18T06:11:12.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2301,7 +2421,7 @@
    "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
    "source": "Global Voices",
    "published": "2026-12-18T06:00:54.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -2323,7 +2443,7 @@
    "url": "https://thebetterindia.com/web-stories/food/turmeric-winter-uses-haldi-recipes-12918778",
    "source": "The Better India",
    "published": "2026-12-18T05:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2341,7 +2461,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
    "source": "Mongabay",
    "published": "2026-12-18T04:07:17.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2359,7 +2479,7 @@
    "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
    "source": "Mongabay",
    "published": "2026-12-18T01:59:57.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2373,7 +2493,7 @@
    "url": "https://www.optimistdaily.com/2026/12/uk-students-are-pushing-fossil-fuel-recruitment-off-campus/",
    "source": "The Optimist Daily",
    "published": "2026-12-18T00:00:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2387,7 +2507,7 @@
    "url": "https://www.optimistdaily.com/2026/12/one-garment-one-material-inside-a-design-approach-to-recyclable-clothing/",
    "source": "The Optimist Daily",
    "published": "2026-12-18T00:00:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2401,7 +2521,7 @@
    "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
    "source": "Nice News",
    "published": "2026-12-17T23:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2415,7 +2535,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/mantarrayas-caribe-mexicano-heridas-pesca-embarcaciones-proteccion-marina/",
    "source": "Mongabay Latam",
    "published": "2026-12-17T21:35:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2433,7 +2553,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/insectos-no-tienen-que-ser-utiles-para-salvarlos/",
    "source": "Mongabay Latam",
    "published": "2026-12-17T19:11:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2447,7 +2567,7 @@
    "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
    "source": "Global Voices",
    "published": "2026-12-17T18:40:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2465,7 +2585,7 @@
    "url": "https://happyeconews.com/these-6-green-games-are-helping-the-planet-level-up/",
    "source": "Happy Eco News",
    "published": "2026-12-17T18:26:41.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2483,7 +2603,7 @@
    "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
    "source": "Good Good Good",
    "published": "2026-12-17T18:07:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2497,7 +2617,7 @@
    "url": "https://www.afro.who.int/countries/mauritius/news/mauritius-advances-national-health-security-preparedness-through-development-its-national-action",
    "source": "WHO Africa",
    "published": "2026-12-17T18:01:13.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2515,7 +2635,7 @@
    "url": "https://www.afro.who.int/countries/kenya/news/kenyas-medicines-regulator-reaches-who-maturity-level-3-milestone-kenyan-made-medicines",
    "source": "WHO Africa",
    "published": "2026-12-17T16:42:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2529,7 +2649,7 @@
    "url": "https://india.mongabay.com/short-article/2026/12/dozens-of-workers-die-in-west-bengal-coal-mine-explosion/",
    "source": "Mongabay India",
    "published": "2026-12-17T16:17:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -2551,7 +2671,7 @@
    "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
    "source": "Good News Network",
    "published": "2026-12-17T14:00:31.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2565,7 +2685,7 @@
    "url": "https://es.mongabay.com/2026/12/balance-ambiental-chile-2026-retrocesos-regulatorios-recortes-presupuestarios/",
    "source": "Mongabay Latam",
    "published": "2026-12-17T14:00:10.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2587,7 +2707,7 @@
    "url": "https://es.mongabay.com/2026/12/paraguay-data-centers-inteligencia-artificial-energia/",
    "source": "Mongabay Latam",
    "published": "2026-12-17T13:45:58.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2605,7 +2725,7 @@
    "url": "https://es.mongabay.com/2026/12/venezuela-aguas-servidas-boom-inmobiliario-cercan-humedal-isla-margarita/",
    "source": "Mongabay Latam",
    "published": "2026-12-17T13:33:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2619,7 +2739,7 @@
    "url": "https://farmersreviewafrica.com/icarda-to-support-smallholder-farmers-with-low-cost-user-friendly-digital-tools-for-smarter-soil-crop-management/",
    "source": "Farmers Review Africa",
    "published": "2026-12-17T13:25:29.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2633,7 +2753,7 @@
    "url": "https://india.mongabay.com/2026/12/not-in-my-backyard-say-maharashtra-villagers-to-chemical-plant/",
    "source": "Mongabay India",
    "published": "2026-12-17T13:18:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2647,7 +2767,7 @@
    "url": "https://thebetterindia.com/governance/goa-netravali-villages-mining-stopped-cleaner-streams-better-crops-12917930",
    "source": "The Better India",
    "published": "2026-12-17T12:30:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2661,7 +2781,7 @@
    "url": "https://farmersreviewafrica.com/meet-ghanas-2026-best-farmer-with-8200-acres-under-mixed-farming-1-7-million-fish-22000-exotic-birds-1215-cattle-and-more/",
    "source": "Farmers Review Africa",
    "published": "2026-12-17T12:15:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2683,7 +2803,7 @@
    "url": "https://thebetterindia.com/changemakers/breathe-easy-india-aqi-air-pollution-solutions-12918038",
    "source": "The Better India",
    "published": "2026-12-17T11:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -2697,7 +2817,7 @@
    "url": "https://es.mongabay.com/2026/12/mejores-reportajes-ambientales-argentina-2026-industrias-extractivas-especies-recuperan/",
    "source": "Mongabay Latam",
    "published": "2026-12-17T11:12:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -2711,7 +2831,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/17/gatinha-dorme-rede-caminhao-strada",
    "source": "Só Notícia Boa",
    "published": "2026-12-17T10:35:15.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2725,7 +2845,7 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/17/idoso-95-anos-assistencia-tecnica-familia",
    "source": "Só Notícia Boa",
    "published": "2026-12-17T10:27:24.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2739,7 +2859,7 @@
    "url": "https://nigeriahealthwatch.com/articles/thought-leadership/curated-conversations-oby-ezekwesili-on-why-health-must-be-part-of-nigerias-2027-elections-agenda/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-17T10:24:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2757,25 +2877,11 @@
    "url": "https://www.sonoticiaboa.com.br/2026/12/17/menino-cafe-manha-natal-garis",
    "source": "Só Notícia Boa",
    "published": "2026-12-17T10:17:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
-    }
-   ]
-  },
-  {
-   "id": "ed7fd9476257",
-   "title": "Nova carteira de identidade supera 70 milhões de emissões; veja como tirar a sua",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/17/nova-carteira-identidade-como-tirar-gratis",
-   "source": "Só Notícia Boa",
-   "published": "2026-12-17T10:13:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
-   "reasons": [
-    {
-     "rule": "concrete",
-     "reason": "Advice, opinion or background, not a specific event: \"veja como\""
     }
    ]
   },
@@ -2785,7 +2891,7 @@
    "url": "https://brasil.mongabay.com/2026/12/declinio-da-pesca-ornamental-expoe-disputa-pelos-igarapes-do-rio-negro/",
    "source": "Mongabay Brasil",
    "published": "2026-12-17T09:00:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2803,7 +2909,7 @@
    "url": "https://rewildingeurope.com/news/a-new-school-for-a-wilder-europe/",
    "source": "Rewilding Europe",
    "published": "2026-12-17T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2817,7 +2923,7 @@
    "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-17T08:00:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2831,11 +2937,25 @@
    "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
    "source": "The Better India",
    "published": "2026-12-17T07:16:39.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
      "reason": "About the past, not a specific event: \"1947\""
+    }
+   ]
+  },
+  {
+   "id": "65f79355aa81",
+   "title": "Shark Trust Leads Work on Protecting Sharks from Overfishing Worldwide",
+   "url": "https://happyeconews.com/protecting-sharks-from-overfishing-worldwide/",
+   "source": "Happy Eco News",
+   "published": "2026-12-17T07:00:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, an organisation describing its own work: \"Leads Work on\""
     }
    ]
   },
@@ -2845,7 +2965,7 @@
    "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
    "source": "Global Voices",
    "published": "2026-12-17T06:36:42.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2863,7 +2983,7 @@
    "url": "https://thebetterindia.com/startup/sidekick-affordable-dog-wheelchairs-india-12916224",
    "source": "The Better India",
    "published": "2026-12-17T03:25:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2877,7 +2997,7 @@
    "url": "https://www.asianscientist.com/2026/12/general/yeast-and-light-offer-a-new-route-to-hydrogen-storage/",
    "source": "Asian Scientist",
    "published": "2026-12-17T02:52:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2891,7 +3011,7 @@
    "url": "https://www.optimistdaily.com/2026/12/fermented-foods-vs-probiotics-what-your-gut-gets-from-each/",
    "source": "The Optimist Daily",
    "published": "2026-12-17T00:00:24.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2905,7 +3025,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/",
    "source": "Mongabay Latam",
    "published": "2026-12-16T22:33:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2923,7 +3043,7 @@
    "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
    "source": "Global Voices",
    "published": "2026-12-16T20:11:50.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2937,7 +3057,7 @@
    "url": "https://es.mongabay.com/short-article/2026/12/ciencia-ciudadana-salvar-perezoso-crin-deforestacion-descargas-electricas-brasil/",
    "source": "Mongabay Latam",
    "published": "2026-12-16T19:15:12.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2951,7 +3071,7 @@
    "url": "https://nigeriahealthwatch.com/articles/thought-leadership/nigerias-first-pharmaceutical-api-plant-and-the-future-of-local-medicine-production/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-16T18:57:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2965,7 +3085,7 @@
    "url": "https://happyeconews.com/fundraising-without-the-trash-how-students-are-making-school-fundraisers-low-waste/",
    "source": "Happy Eco News",
    "published": "2026-12-16T17:32:54.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -2979,7 +3099,7 @@
    "url": "https://nigeriahealthwatch.com/article/resources/report/api-workshop-report-2026/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-16T17:08:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -2997,8 +3117,12 @@
    "url": "https://www.ukri.org/news/sir-warren-east-appointed-to-ukri-board/",
    "source": "UK Research and Innovation",
    "published": "2026-12-16T15:49:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, organisation news: \"appointed\""
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -3015,7 +3139,7 @@
    "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
    "source": "Mongabay India",
    "published": "2026-12-16T15:18:04.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3033,7 +3157,7 @@
    "url": "https://thebetterindia.com/governance/ncw-marital-rape-report-rti-femat-consultations-supreme-court-12916008",
    "source": "The Better India",
    "published": "2026-12-16T15:10:10.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -3047,7 +3171,7 @@
    "url": "https://www.ukri.org/news/shaping-the-feast-of-christmas-future/",
    "source": "UK Research and Innovation",
    "published": "2026-12-16T15:02:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3065,7 +3189,7 @@
    "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-16T14:47:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3083,7 +3207,7 @@
    "url": "https://thebetterindia.com/health-care/narendra-dabholkar-anti-superstition-law-maharashtra-12915808",
    "source": "The Better India",
    "published": "2026-12-16T13:34:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3097,7 +3221,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6378/MacKenzie-Scott-Donates-Record-1-Billion-to-Feeding-America",
    "source": "Sunny Skyz",
    "published": "2026-12-16T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3111,7 +3235,7 @@
    "url": "https://www.ukri.org/news/global-experts-publish-roadmap-for-space-weather-resilience/",
    "source": "UK Research and Innovation",
    "published": "2026-12-16T12:35:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3129,7 +3253,7 @@
    "url": "https://brasil.mongabay.com/2026/12/meta-deve-frear-garimpo-ostentacao-nas-redes-sociais-alertam-especialistas/",
    "source": "Mongabay Brasil",
    "published": "2026-12-16T09:00:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -3151,7 +3275,7 @@
    "url": "https://happyeconews.com/what-happens-when-environmental-education-moves-beyond-the-classroom/",
    "source": "Happy Eco News",
    "published": "2026-12-16T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3165,7 +3289,7 @@
    "url": "https://www.goodnewsnetwork.org/events061216/",
    "source": "Good News Network",
    "published": "2026-12-16T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3183,11 +3307,11 @@
    "url": "https://thebetterindia.com/startup/start-a-business-with-no-external-funding-guide-indian-founders-12911891",
    "source": "The Better India",
    "published": "2026-12-16T06:30:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
-     "rule": "concrete",
-     "reason": "Does not name who did it or where"
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, a business profile: \"Start a Business\""
     }
    ]
   },
@@ -3197,7 +3321,7 @@
    "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
    "source": "Global Voices",
    "published": "2026-12-16T06:29:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3215,7 +3339,7 @@
    "url": "https://www.optimistdaily.com/2026/12/spit-balls-silk-wrapped-bugs-and-other-gifts-animals-give-each-other/",
    "source": "The Optimist Daily",
    "published": "2026-12-16T00:00:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3229,7 +3353,7 @@
    "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/",
    "source": "Global Voices",
    "published": "2026-12-15T20:48:47.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3243,7 +3367,7 @@
    "url": "https://india.mongabay.com/video/2026/12/the-hidden-disease-risks-of-the-exotic-parrot-trade/",
    "source": "Mongabay India",
    "published": "2026-12-15T19:10:15.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3261,7 +3385,7 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/como-o-el-nino-pode-afetar-sua-regiao-plataforma-oferece-projecoes-climaticas/",
    "source": "Mongabay Brasil",
    "published": "2026-12-15T19:09:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3279,7 +3403,7 @@
    "url": "https://india.mongabay.com/2026/12/a-tigers-capture-exposes-fault-lines-in-wildlife-conservation-and-communication/",
    "source": "Mongabay India",
    "published": "2026-12-15T15:11:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3293,7 +3417,7 @@
    "url": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
    "source": "Mongabay Brasil",
    "published": "2026-12-15T14:49:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3307,7 +3431,7 @@
    "url": "https://india.mongabay.com/2026/12/recognising-community-forest-rights-has-potential-for-conservation-at-scale-commentary/",
    "source": "Mongabay India",
    "published": "2026-12-15T14:09:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3325,7 +3449,7 @@
    "url": "https://thebetterindia.com/startup/indian-startups-2026-innovations-social-impact-12911648",
    "source": "The Better India",
    "published": "2026-12-15T13:32:23.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3343,7 +3467,7 @@
    "url": "https://spaceinafrica.com/2026/12/15/starlink-surpasses-fibre-in-zimbabwe-as-subscriptions-reach-a-record-106691/",
    "source": "Space in Africa",
    "published": "2026-12-15T11:49:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3357,7 +3481,7 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/ignoradas-por-estudo-anterior-especies-invasoras-ameacam-30-dos-hotspots-de-vertebrados/",
    "source": "Mongabay Brasil",
    "published": "2026-12-15T10:34:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3375,7 +3499,7 @@
    "url": "https://thebetterindia.com/health-care/best-time-walk-winter-air-pollution-aqi-12911199",
    "source": "The Better India",
    "published": "2026-12-15T09:40:34.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3388,12 +3512,26 @@
    ]
   },
   {
+   "id": "9ddbecadf395",
+   "title": "This Self-Cooling Film Works Like Sweat to Keep Electronics From Overheating",
+   "url": "https://happyeconews.com/this-self-cooling-film/",
+   "source": "Happy Eco News",
+   "published": "2026-12-15T09:00:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, a product pitch: \"This Self-Cooling Film\""
+    }
+   ]
+  },
+  {
    "id": "fa27883f72b6",
    "title": "How Filipino internet users pushed back against the Discord platform ban",
    "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
    "source": "Global Voices",
    "published": "2026-12-15T08:27:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3407,7 +3545,7 @@
    "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/insecurity-hampers-democratic-republic-congos-ebola-response",
    "source": "WHO Africa",
    "published": "2026-12-15T08:03:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3425,7 +3563,7 @@
    "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-15T08:00:47.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3439,7 +3577,7 @@
    "url": "https://www.goodnewsnetwork.org/events061215/",
    "source": "Good News Network",
    "published": "2026-12-15T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3457,7 +3595,7 @@
    "url": "https://thebetterindia.com/travel/coorg-india-top-trending-travel-destination-experiences-guide-12910688",
    "source": "The Better India",
    "published": "2026-12-15T07:54:46.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3470,12 +3608,26 @@
    ]
   },
   {
+   "id": "12ca89a6bb5b",
+   "title": "Animal Welfare and Biodiversity Get a Practical Policy Guide at UN Biodiversity Summit",
+   "url": "https://happyeconews.com/animal-welfare-and-biodiversity-policy-guide/",
+   "source": "Happy Eco News",
+   "published": "2026-12-15T07:00:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, launch announcement: \"Policy Guide at\""
+    }
+   ]
+  },
+  {
    "id": "1db4083e5545",
    "title": "Winter Is Coming for Your Balcony Garden and 8 Ways to Stop It",
    "url": "https://thebetterindia.com/web-stories/gardening/winter-plant-care-urban-gardens-12896051",
    "source": "The Better India",
    "published": "2026-12-15T04:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3493,7 +3645,7 @@
    "url": "https://nicenews.com/culture/why-you-may-be-right-to-exit-a-party-without-saying-goodbye/",
    "source": "Nice News",
    "published": "2026-12-15T02:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3507,7 +3659,7 @@
    "url": "https://india.mongabay.com/2026/12/coastal-aquifers-face-seawater-intrusion-risk/",
    "source": "Mongabay India",
    "published": "2026-12-14T17:39:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3525,11 +3677,25 @@
    "url": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
    "source": "Good News Network",
    "published": "2026-12-14T17:02:06.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8189a6587e8b",
+   "title": "KSrelief support helps bring polio vaccines and essential health services to millions of children across Africa and Asia",
+   "url": "https://www.afro.who.int/news/ksrelief-support-helps-bring-polio-vaccines-and-essential-health-services-millions-children",
+   "source": "WHO Africa",
+   "published": "2026-12-14T15:42:59.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, an organisation describing its own work: \"support helps\""
     }
    ]
   },
@@ -3539,7 +3705,7 @@
    "url": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
    "source": "Good News Network",
    "published": "2026-12-14T14:26:34.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3553,7 +3719,7 @@
    "url": "https://www.sanbi.org/news/bringing-people-biodiversity-and-mining-together-for-a-more-sustainable-future/",
    "source": "SANBI",
    "published": "2026-12-14T14:26:10.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3567,7 +3733,7 @@
    "url": "https://rewildingeurope.com/news/rewilding-europe-launches-pioneering-guide-to-measure-rewildings-social-impact/",
    "source": "Rewilding Europe",
    "published": "2026-12-14T13:58:13.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -3585,7 +3751,7 @@
    "url": "https://www.afro.who.int/news/enhancing-financial-protection-affordable-healthcare-africa",
    "source": "WHO Africa",
    "published": "2026-12-14T12:12:50.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3599,7 +3765,7 @@
    "url": "https://india.mongabay.com/2026/12/rising-temperatures-and-erratic-rainfall-put-indias-tea-industry-under-pressure/",
    "source": "Mongabay India",
    "published": "2026-12-14T12:05:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3617,7 +3783,7 @@
    "url": "https://www.ukri.org/news/a-very-science-christmas-wonder-is-where-discovery-begins/",
    "source": "UK Research and Innovation",
    "published": "2026-12-14T09:00:16.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3631,7 +3797,7 @@
    "url": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
    "source": "Mongabay Brasil",
    "published": "2026-12-14T09:00:13.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3645,7 +3811,7 @@
    "url": "https://www.ukri.org/news/independent-review-of-specialist-research-providers-announced/",
    "source": "UK Research and Innovation",
    "published": "2026-12-14T09:00:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3663,7 +3829,7 @@
    "url": "https://happyeconews.com/the-international-permaculture-convergence/",
    "source": "Happy Eco News",
    "published": "2026-12-14T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3677,7 +3843,7 @@
    "url": "https://thebetterindia.com/changemakers/india-tiger-conservation-project-tiger-mk-ranjitsinh-jhala-iucn-species-survival-commissions-lifetime-achievement-award-12906638",
    "source": "The Better India",
    "published": "2026-12-14T08:05:50.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3691,11 +3857,25 @@
    "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-14T08:00:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
      "reason": "Explainer or question, not a specific event: \"Why\""
+    }
+   ]
+  },
+  {
+   "id": "6167425f4bf6",
+   "title": "Climate Adaptation Funding for East Africa Gets a $35 Million Boost",
+   "url": "https://happyeconews.com/climate-adaptation-funding-for-east-africa/",
+   "source": "Happy Eco News",
+   "published": "2026-12-14T07:00:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces money, not what it did: \"Funding for East Africa Gets a $35 Million Boost\""
     }
    ]
   },
@@ -3705,7 +3885,7 @@
    "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
    "source": "Global Voices",
    "published": "2026-12-14T06:00:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3723,7 +3903,7 @@
    "url": "https://thebetterindia.com/culture/rasgulla-dispute-gi-tag-recipe-ownership-india-12899832",
    "source": "The Better India",
    "published": "2026-12-14T05:30:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3737,7 +3917,7 @@
    "url": "https://thebetterindia.com/governance/telangana-bharosa-centres-sexual-abuse-survivor-support-12899938",
    "source": "The Better India",
    "published": "2026-12-14T02:30:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -3751,7 +3931,7 @@
    "url": "https://nicenews.com/environment/127th-audubon-christmas-bird-count-2026/",
    "source": "Nice News",
    "published": "2026-12-13T23:30:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3765,7 +3945,7 @@
    "url": "https://thebetterindia.com/culture/indian-films-forgotten-history-folk-heritage-2026-12895964",
    "source": "The Better India",
    "published": "2026-12-13T13:30:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3783,7 +3963,7 @@
    "url": "https://www.goodnewsnetwork.org/events061213/",
    "source": "Good News Network",
    "published": "2026-12-13T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3796,26 +3976,12 @@
    ]
   },
   {
-   "id": "84182c0e6a0c",
-   "title": "You Don’t Need a Garden to Grow Strawberries: Uttarakhand Gardener Shares Her Simple Grow Bag Method",
-   "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
-   "source": "The Better India",
-   "published": "2026-12-13T02:30:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
-   "reasons": [
-    {
-     "rule": "concrete",
-     "reason": "Talks to the reader, not a specific event: \"You\""
-    }
-   ]
-  },
-  {
    "id": "2755f2b1103e",
    "title": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
    "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/",
    "source": "Global Voices",
    "published": "2026-12-13T00:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -3833,7 +3999,7 @@
    "url": "https://www.afro.who.int/countries/sierra-leone/news/who-supports-induction-sierra-leones-tobacco-and-nicotine-control-council",
    "source": "WHO Africa",
    "published": "2026-12-12T20:03:15.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3851,7 +4017,7 @@
    "url": "https://nigeriahealthwatch.com/articles/community-health-watch/ppfn-chanchaga-expands-access-to-free-maternal-and-child-healthcare-in-niger-state-but-other-gaps-persistent/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-12T16:42:02.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3865,7 +4031,7 @@
    "url": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
    "source": "Good News Network",
    "published": "2026-12-12T13:00:14.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -3879,7 +4045,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/stanbic-ibtc-bank-leads-charge-in",
    "source": "How we made it in Africa",
    "published": "2026-12-12T11:35:46.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -3893,7 +4059,7 @@
    "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-12-2026/",
    "source": "Good News Network",
    "published": "2026-12-12T11:00:54.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3911,7 +4077,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026",
    "source": "Good Good Good",
    "published": "2026-12-12T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -3924,34 +4090,16 @@
    ]
   },
   {
-   "id": "fff8ea1de1d4",
-   "title": "Good News in History, December 12",
-   "url": "https://www.goodnewsnetwork.org/events061212/",
-   "source": "Good News Network",
-   "published": "2026-12-12T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "id": "297476a619f3",
+   "title": "This new app brings back the magic of voicemails, with strangers leaving uplifting messages for anyone who needs it",
+   "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
+   "source": "Good Good Good",
+   "published": "2026-12-11T22:04:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
-     "rule": "no-roundup",
-     "reason": "Roundup or regular column: \"Good News in History\""
-    },
-    {
-     "rule": "concrete",
-     "reason": "Headline does not say what somebody did"
-    }
-   ]
-  },
-  {
-   "id": "fe6723371792",
-   "title": "Goodbye, Punch: The Orphaned Monkey Who Won the World’s Heart Leaves a Legacy of Kindness",
-   "url": "https://www.goodnewsnetwork.org/goodbye-punch-the-orphaned-monkey-who-won-the-worlds-heart-leaves-a-legacy-of-kindness/",
-   "source": "Good News Network",
-   "published": "2026-12-11T16:51:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
-   "reasons": [
-    {
-     "rule": "concrete",
-     "reason": "Does not name who did it or where"
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, a product pitch: \"This new app\""
     }
    ]
   },
@@ -3961,7 +4109,7 @@
    "url": "https://www.afro.who.int/news/who-supports-induction-sierra-leones-tobacco-and-nicotine-control-council",
    "source": "WHO Africa",
    "published": "2026-12-11T16:45:34.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -3979,11 +4127,25 @@
    "url": "https://india.mongabay.com/2026/12/myristica-swamps-reveal-freshwater-biodiversity/",
    "source": "Mongabay India",
    "published": "2026-12-11T14:58:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "b2e12c8a37df",
+   "title": "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
+   "url": "https://www.cam.ac.uk/research/news/two-cambridge-led-hubs-win-more-than-ps28m-in-funding-to-develop-and-commercialise-secure-resilient",
+   "source": "University of Cambridge",
+   "published": "2026-12-11T14:41:53.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces money, not what it did: \"win more than £28m in funding\""
     }
    ]
   },
@@ -3993,7 +4155,7 @@
    "url": "https://india.mongabay.com/2026/12/irrigation-can-carry-arsenic-into-rice-yet-fixes-stop-at-the-tap-commentary/",
    "source": "Mongabay India",
    "published": "2026-12-11T13:46:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4011,7 +4173,7 @@
    "url": "https://villagesquare.in/trekking-with-awe-and-respect-har-ki-dun-trek-bio-toilets/",
    "source": "Village Square",
    "published": "2026-12-11T12:32:22.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -4025,7 +4187,7 @@
    "url": "https://www.afro.who.int/countries/south-africa/news/universal-health-coverage-day-2026-message-shenaaz-el-halabi-who-representative-south-africa",
    "source": "WHO Africa",
    "published": "2026-12-11T11:38:57.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4043,7 +4205,7 @@
    "url": "https://www.ukri.org/news/80-million-boost-for-future-connectivity-hubs/",
    "source": "UK Research and Innovation",
    "published": "2026-12-11T09:00:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4061,7 +4223,7 @@
    "url": "https://happyeconews.com/the-heart-and-hardship-of-wildlife-rehabilitation-a-fawn-a-baby-skunk-and-the-stories-that-keep-rehabilitators-going/",
    "source": "Happy Eco News",
    "published": "2026-12-11T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4075,7 +4237,7 @@
    "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-11T08:00:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -4089,7 +4251,7 @@
    "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
    "source": "Good Good Good",
    "published": "2026-12-10T22:13:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -4103,7 +4265,7 @@
    "url": "https://india.mongabay.com/2026/12/three-years-on-the-aravalli-green-wall-exists-mostly-on-paper/",
    "source": "Mongabay India",
    "published": "2026-12-10T16:38:49.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4121,7 +4283,7 @@
    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-10T15:53:44.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -4135,7 +4297,7 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/serie-da-mongabay-sobre-microplasticos-na-amazonia-leva-prata-de-correspondentes-da-onu/",
    "source": "Mongabay Brasil",
    "published": "2026-12-10T15:26:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-advert",
@@ -4153,7 +4315,7 @@
    "url": "https://india.mongabay.com/short-article/2026/12/a-national-bioclimatic-atlas-to-support-ecological-research/",
    "source": "Mongabay India",
    "published": "2026-12-10T14:03:07.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4167,11 +4329,39 @@
    "url": "https://www.sunnyskyz.com/good-news/6374/Two-Delivery-Drivers-Discovered-a-Bedridden-Woman-Living-Alone-What-They-Did-Next-Changed-Her-Life",
    "source": "Sunny Skyz",
    "published": "2026-12-10T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-bait",
      "reason": "Bait wording: \"What They Did Next\""
+    }
+   ]
+  },
+  {
+   "id": "2448662ad3a6",
+   "title": "Cambridge researchers awarded European Research Council mid-career grants",
+   "url": "https://www.cam.ac.uk/research/news/cambridge-researchers-awarded-european-research-council-mid-career-grants",
+   "source": "University of Cambridge",
+   "published": "2026-12-10T11:00:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces money, not what it did: \"awarded European Research Council mid-career grants\""
+    }
+   ]
+  },
+  {
+   "id": "e81a4bf384ef",
+   "title": "SANBI opens year-round garden and zoo access to international visitors",
+   "url": "https://www.sanbi.org/news/sanbi-opens-year-round-garden-and-zoo-access-to-international-visitors/",
+   "source": "SANBI",
+   "published": "2026-12-10T10:01:40.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, organisation news: \"access to international\""
     }
    ]
   },
@@ -4181,7 +4371,7 @@
    "url": "https://www.ukri.org/news/new-partnership-to-transform-national-knowledge-exchange-metrics/",
    "source": "UK Research and Innovation",
    "published": "2026-12-10T09:00:19.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4195,7 +4385,7 @@
    "url": "https://brasil.mongabay.com/2026/12/fibra-optica-avanca-por-rios-da-amazonia-em-meio-a-desafios-estruturais/",
    "source": "Mongabay Brasil",
    "published": "2026-12-10T09:00:14.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4208,26 +4398,12 @@
    ]
   },
   {
-   "id": "78dd47f5b5d6",
-   "title": "Joint media release: WHO Nigeria and WHO Regional Office for the Western Pacific",
-   "url": "https://www.afro.who.int/countries/nigeria/news/joint-media-release-who-nigeria-and-who-regional-office-western-pacific",
-   "source": "WHO Africa",
-   "published": "2026-12-10T08:53:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
-   "reasons": [
-    {
-     "rule": "good-outcome",
-     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
-    }
-   ]
-  },
-  {
    "id": "181b7455f2dd",
    "title": "Simply restoring biodiversity won’t make ecosystems healthier, say researchers",
    "url": "https://www.cam.ac.uk/research/news/simply-restoring-biodiversity-wont-make-ecosystems-healthier-say-researchers",
    "source": "University of Cambridge",
    "published": "2026-12-09T19:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "concrete",
@@ -4241,7 +4417,7 @@
    "url": "https://india.mongabay.com/short-article/2026/12/the-dolphin-that-sees-with-sound/",
    "source": "Mongabay India",
    "published": "2026-12-09T17:27:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4255,7 +4431,7 @@
    "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-09T14:50:35.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-roundup",
@@ -4273,7 +4449,7 @@
    "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel",
    "source": "University of Cambridge",
    "published": "2026-12-09T14:42:58.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4287,7 +4463,7 @@
    "url": "https://www.cam.ac.uk/news/update-from-nazir-afzal-obe-on-part-one-of-independent-review-following-the-death-of-professor-jason",
    "source": "University of Cambridge",
    "published": "2026-12-09T12:00:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "no-harm",
@@ -4309,7 +4485,7 @@
    "url": "https://villagesquare.in/maharashtra-drought-when-the-rain-failed-beeds-women-had-no-old-crops-to-fall-back-on/",
    "source": "Village Square",
    "published": "2026-12-09T10:51:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4327,7 +4503,7 @@
    "url": "https://www.cam.ac.uk/news/ai-in-2027-expert-analysis-from-professor-neil-lawrence",
    "source": "University of Cambridge",
    "published": "2026-12-09T09:05:27.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -4340,16 +4516,44 @@
    ]
   },
   {
+   "id": "2b35ec582980",
+   "title": "Africa’s Business Heroes crowns 2026 Grand Prize Winner in Kigali",
+   "url": "https://www.howwemadeitinafrica.com/p/africas-business-heroes-crowns-2026",
+   "source": "How we made it in Africa",
+   "published": "2026-12-09T08:25:37.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, organisation news: \"Grand Prize Winner\""
+    }
+   ]
+  },
+  {
    "id": "c3760c3a067b",
    "title": "Bombas movidas a energia solar levam água limpa ao interior de Moçambique",
    "url": "https://brasil.mongabay.com/2026/12/bombas-movidas-a-energia-solar-levam-agua-limpa-ao-interior-de-mocambique/",
    "source": "Mongabay Brasil",
    "published": "2026-12-09T08:18:57.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "bc2bab9b1608",
+   "title": "New members bring fresh perspectives to the European Rewilding Network",
+   "url": "https://rewildingeurope.com/news/new-members-bring-fresh-perspectives-to-the-european-rewilding-network/",
+   "source": "Rewilding Europe",
+   "published": "2026-12-08T16:03:00.000Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, organisation news: \"New members\""
     }
    ]
   },
@@ -4359,7 +4563,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6372/Man-Pulls-Unconscious-Man-From-Train-Tracks-Less-Than-a-Second-Before-Train-Speeds-Through",
    "source": "Sunny Skyz",
    "published": "2026-12-08T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4373,7 +4577,7 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/brasil-ganha-plataforma-para-orientar-restauracao-com-especies-nativas/",
    "source": "Mongabay Brasil",
    "published": "2026-12-08T12:26:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4387,7 +4591,7 @@
    "url": "https://www.cam.ac.uk/research/news/global-collections-to-drive-new-research-on-health-and-wellbeing",
    "source": "University of Cambridge",
    "published": "2026-12-08T10:45:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4405,7 +4609,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/lessons-from-growing-a-popcorn-business",
    "source": "How we made it in Africa",
    "published": "2026-12-08T08:24:41.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4419,11 +4623,15 @@
    "url": "https://www.cam.ac.uk/research/news/black-hole-signal-is-real-but-not-from-the-point-of-no-return-study-suggests",
    "source": "University of Cambridge",
    "published": "2026-12-08T05:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
      "reason": "Published 2026-12-08, more than 14 days before it was checked"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
     }
    ]
   },
@@ -4433,7 +4641,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna",
    "source": "Good Good Good",
    "published": "2026-12-07T20:05:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4451,7 +4659,7 @@
    "url": "https://www.goodgoodgood.co/articles/record-number-latinas-congress",
    "source": "Good Good Good",
    "published": "2026-12-07T15:55:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4465,7 +4673,7 @@
    "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil",
    "source": "Good Good Good",
    "published": "2026-12-07T15:38:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4479,7 +4687,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6371/Neighbors-Spend-20-000-to-Pave-Road-So-Mother-in-Wheelchair-Can-Finally-Reach-Her-Childrenand-039-s-School-Bus-Stop",
    "source": "Sunny Skyz",
    "published": "2026-12-07T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4493,7 +4701,7 @@
    "url": "https://villagesquare.in/training-young-women-to-lead/",
    "source": "Village Square",
    "published": "2026-12-07T10:23:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4507,7 +4715,7 @@
    "url": "https://www.cam.ac.uk/research/news/extreme-cold-traps-low-income-households-in-a-vicious-cycle-of-heating-emissions",
    "source": "University of Cambridge",
    "published": "2026-12-07T10:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4525,7 +4733,7 @@
    "url": "https://www.ukri.org/news/proqure-drives-quantum-computing-towards-commercial-reality/",
    "source": "UK Research and Innovation",
    "published": "2026-12-07T09:00:33.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4543,7 +4751,7 @@
    "url": "https://brasil.mongabay.com/2026/12/pocas-de-garimpo-contaminadas-por-cianeto-ameacam-indigenas-na-amazonia/",
    "source": "Mongabay Brasil",
    "published": "2026-12-07T09:00:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4569,7 +4777,7 @@
    "url": "https://reasonstobecheerful.world/translating-books-into-uzbek/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-07T08:00:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4587,7 +4795,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
    "source": "Good Good Good",
    "published": "2026-12-05T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4609,7 +4817,7 @@
    "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah",
    "source": "Good Good Good",
    "published": "2026-12-04T21:07:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4623,7 +4831,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6370/Man-Unclogs-Storm-Drain-at-Flooded-Apartment-Complex-Then-Rushes-to-Hospital-Where-Wife-Is-in-Labor",
    "source": "Sunny Skyz",
    "published": "2026-12-04T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4637,7 +4845,7 @@
    "url": "https://www.cam.ac.uk/research/news/ai-points-researchers-to-novel-coronaviruses-in-museums-frozen-bats",
    "source": "University of Cambridge",
    "published": "2026-12-04T10:00:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4659,7 +4867,7 @@
    "url": "https://www.cam.ac.uk/research/news/ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
    "source": "University of Cambridge",
    "published": "2026-12-04T10:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4673,7 +4881,7 @@
    "url": "https://villagesquare.in/four-days-a-year-ziros-women-want-more/",
    "source": "Village Square",
    "published": "2026-12-04T08:09:17.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4691,7 +4899,7 @@
    "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods",
    "source": "Good Good Good",
    "published": "2026-12-03T21:02:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4705,7 +4913,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets",
    "source": "Good Good Good",
    "published": "2026-12-03T15:06:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4719,7 +4927,7 @@
    "url": "https://www.ukri.org/news/space-firms-boost-sustainability-in-oceans-and-orbit/",
    "source": "UK Research and Innovation",
    "published": "2026-12-03T14:58:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4741,7 +4949,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/building-a-mobility-business-in-benin",
    "source": "How we made it in Africa",
    "published": "2026-12-03T13:37:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4759,7 +4967,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6369/and-039-I-Wasnand-039-t-Letting-Him-Get-Awayand-039-Two-Women-Chase-Down-Stolen-Van-to-Help-Beloved-Deli-Owner",
    "source": "Sunny Skyz",
    "published": "2026-12-03T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4773,7 +4981,7 @@
    "url": "https://brasil.mongabay.com/2026/12/fotos-e-ia-documentam-regresso-de-baleias-jubarte-ao-rio-de-janeiro/",
    "source": "Mongabay Brasil",
    "published": "2026-12-03T12:14:10.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4795,7 +5003,7 @@
    "url": "https://www.ukri.org/news/minimising-light-pollutions-effects-on-people-and-wildlife/",
    "source": "UK Research and Innovation",
    "published": "2026-12-02T14:22:30.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4817,7 +5025,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6368/High-School-Senior-Runs-Back-Into-Burning-Home-to-Save-His-Brothers-and-Sisters",
    "source": "Sunny Skyz",
    "published": "2026-12-02T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4831,11 +5039,15 @@
    "url": "https://www.howwemadeitinafrica.com/p/the-nigerian-startup-offering-access",
    "source": "How we made it in Africa",
    "published": "2026-12-02T12:30:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
      "reason": "Published 2026-12-02, more than 14 days before it was checked"
+    },
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, a product pitch: \"The Nigerian startup\""
     },
     {
      "rule": "good-outcome",
@@ -4849,7 +5061,7 @@
    "url": "https://villagesquare.in/women-vendors-follow-temple-fairs-across-north-karnataka/",
    "source": "Village Square",
    "published": "2026-12-02T10:47:51.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4863,7 +5075,7 @@
    "url": "https://brasil.mongabay.com/2026/12/busca-por-terras-raras-avanca-em-minas-gerais-sob-riscos-de-contaminacao/",
    "source": "Mongabay Brasil",
    "published": "2026-12-02T07:00:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4885,7 +5097,7 @@
    "url": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid",
    "source": "Good Good Good",
    "published": "2026-12-01T21:45:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4899,7 +5111,7 @@
    "url": "https://www.goodgoodgood.co/articles/indigenous-elders-storytelling-holograms",
    "source": "Good Good Good",
    "published": "2026-12-01T16:04:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4913,7 +5125,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6367/Missing-Grandfather-With-Alzheimer-s-Found-More-Than-100-Miles-Away-Playing-Piano-on-a-Stranger-s-Front-Lawn",
    "source": "Sunny Skyz",
    "published": "2026-12-01T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4927,7 +5139,7 @@
    "url": "https://www.ukri.org/news/ukri-launches-sparkhub-to-make-research-more-sustainable/",
    "source": "UK Research and Innovation",
    "published": "2026-12-01T09:00:27.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4945,7 +5157,7 @@
    "url": "https://www.ukri.org/news/20-million-programme-to-accelerate-critical-minerals-innovation/",
    "source": "UK Research and Innovation",
    "published": "2026-12-01T09:00:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4967,7 +5179,7 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/oncas-pintadas-do-pantanal-sao-mais-sociaveis-do-que-se-imaginava-revela-estudo/",
    "source": "Mongabay Brasil",
    "published": "2026-12-01T09:00:11.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -4989,7 +5201,7 @@
    "url": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient",
    "source": "Good Good Good",
    "published": "2026-11-30T22:20:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5003,7 +5215,7 @@
    "url": "https://brasil.mongabay.com/2026/11/indigenas-pataxo-vivem-rotina-de-violencia-com-avanco-da-especulacao-imobiliaria-e-turismo-na-bahia/",
    "source": "Mongabay Brasil",
    "published": "2026-11-30T19:03:05.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5029,7 +5241,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6366/15-Year-Old-Neighbor-Springs-Into-Action-to-Save-Man-Trapped-Under-5-000-Pound-SUV",
    "source": "Sunny Skyz",
    "published": "2026-11-30T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5043,7 +5255,7 @@
    "url": "https://rewildingeurope.com/news/return-of-bison-to-the-southern-carpathians-offers-lessons-for-future-wildlife-reintroductions/",
    "source": "Rewilding Europe",
    "published": "2026-11-30T12:36:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5057,7 +5269,7 @@
    "url": "https://www.ukri.org/news/review-finds-alan-turing-institute-is-making-positive-progress/",
    "source": "UK Research and Innovation",
    "published": "2026-11-30T09:00:01.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5079,7 +5291,7 @@
    "url": "https://brasil.mongabay.com/2026/11/pocos-secos-rios-poluidos-no-para-indigenas-xikrin-lutam-por-agua-potavel/",
    "source": "Mongabay Brasil",
    "published": "2026-11-30T07:31:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5101,7 +5313,7 @@
    "url": "https://villagesquare.in/momopara-the-neighbourhood-obsessed-with-momo-its-named-after-them/",
    "source": "Village Square",
    "published": "2026-11-30T05:30:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5115,7 +5327,7 @@
    "url": "https://www.asianscientist.com/2026/11/health/a-seaweed-peptide-may-help-keep-blood-sugar-in-check/",
    "source": "Asian Scientist",
    "published": "2026-11-29T06:49:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5133,7 +5345,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026",
    "source": "Good Good Good",
    "published": "2026-11-28T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5159,7 +5371,7 @@
    "url": "https://brasil.mongabay.com/2026/11/como-o-jornalismo-ajuda-a-transformar-informacao-em-resultados/",
    "source": "Mongabay Brasil",
    "published": "2026-11-27T16:01:53.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5173,7 +5385,7 @@
    "url": "https://www.asianscientist.com/2026/11/health/children-aged-10-14-bear-the-highest-burden-of-adhd-related-disability/",
    "source": "Asian Scientist",
    "published": "2026-11-27T13:38:11.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5195,7 +5407,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6365/79-Year-Old-DoorDash-Driver-Reminds-Woman-of-Her-Grandpa-What-Happens-Next-Is-Incredible",
    "source": "Sunny Skyz",
    "published": "2026-11-27T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5217,7 +5429,7 @@
    "url": "https://villagesquare.in/when-childcare-unlocks-a-mothers-livelihood/",
    "source": "Village Square",
    "published": "2026-11-27T11:40:14.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5235,7 +5447,7 @@
    "url": "https://www.ukri.org/news/ukri-invests-14m-to-help-young-people-into-education-and-work/",
    "source": "UK Research and Innovation",
    "published": "2026-11-26T09:00:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5249,7 +5461,7 @@
    "url": "https://www.goodgoodgood.co/articles/tacoma-washington-animal-shelter-thanksgiving",
    "source": "Good Good Good",
    "published": "2026-11-25T19:38:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5267,7 +5479,7 @@
    "url": "https://www.goodgoodgood.co/articles/hopi-schools-native-foods",
    "source": "Good Good Good",
    "published": "2026-11-25T19:23:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5281,7 +5493,7 @@
    "url": "https://www.goodgoodgood.co/articles/bolivian-andes-indigenous-women",
    "source": "Good Good Good",
    "published": "2026-11-25T17:15:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5295,7 +5507,7 @@
    "url": "https://www.ukri.org/news/49-million-funding-announced-for-uk-creative-industries/",
    "source": "UK Research and Innovation",
    "published": "2026-11-25T14:00:42.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5313,7 +5525,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6364/82-Year-Old-Woman-Gets-the-Best-Holiday-Gift-After-Losing-Her-Beloved-Dog",
    "source": "Sunny Skyz",
    "published": "2026-11-25T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5331,7 +5543,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/in-africa-population-size-does-not",
    "source": "How we made it in Africa",
    "published": "2026-11-25T12:31:52.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5353,7 +5565,7 @@
    "url": "https://www.goodgoodgood.co/articles/be-seen-vending-machines-homeless-help",
    "source": "Good Good Good",
    "published": "2026-11-24T20:44:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5367,7 +5579,7 @@
    "url": "https://www.goodgoodgood.co/articles/avengers-doomsday-native-american-lakota-dub",
    "source": "Good Good Good",
    "published": "2026-11-24T20:43:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5381,7 +5593,7 @@
    "url": "https://www.goodgoodgood.co/articles/local-libraries-streaming-costs-free-movies",
    "source": "Good Good Good",
    "published": "2026-11-24T15:42:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5395,7 +5607,7 @@
    "url": "https://www.goodgoodgood.co/articles/cursive-dying-art-form-volunteers-letters",
    "source": "Good Good Good",
    "published": "2026-11-24T13:42:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5413,7 +5625,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6363/The-Alaska-Turkey-Bomb-Pilot-Drops-Thanksgiving-Turkeys-From-the-Sky-for-Remote-Families",
    "source": "Sunny Skyz",
    "published": "2026-11-24T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5435,7 +5647,7 @@
    "url": "https://www.goodgoodgood.co/articles/black-artists-mapmaking-cartography",
    "source": "Good Good Good",
    "published": "2026-11-24T03:34:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5449,7 +5661,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6362/He-Learned-A-Womanand-039-s-Husband-Was-Deployed-Overseas-So-He-Offered-To-Take-Care-Of-Her-Yard-For-Free-Until-He-Returns",
    "source": "Sunny Skyz",
    "published": "2026-11-23T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5463,7 +5675,7 @@
    "url": "https://www.asianscientist.com/2026/11/general/the-physics-of-hunger-how-gut-cells-know-when-food-is-scarce/",
    "source": "Asian Scientist",
    "published": "2026-11-23T09:48:15.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5485,7 +5697,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/this-entrepreneur-started-and-sold",
    "source": "How we made it in Africa",
    "published": "2026-11-22T10:53:22.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5503,7 +5715,7 @@
    "url": "https://www.goodgoodgood.co/articles/house-ethics-sexual-misconduct",
    "source": "Good Good Good",
    "published": "2026-11-21T20:59:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5521,7 +5733,7 @@
    "url": "https://www.goodgoodgood.co/articles/gta-be-a-good-partner",
    "source": "Good Good Good",
    "published": "2026-11-21T20:54:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5539,7 +5751,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-21-2026",
    "source": "Good Good Good",
    "published": "2026-11-21T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5565,7 +5777,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6361/Teenager-Learned-to-Cook-to-Help-His-Sick-Mom-Now-Millions-Are-Cheering-Him-On",
    "source": "Sunny Skyz",
    "published": "2026-11-21T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5579,7 +5791,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6360/Volunteer-Hailed-as-Hero-After-Finding-Missing-2-Year-Old-Girl-in-Arizona-Desert",
    "source": "Sunny Skyz",
    "published": "2026-11-20T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5593,7 +5805,7 @@
    "url": "https://rewildingeurope.com/news/helping-nature-positive-tourism-take-off-in-bulgarias-rhodope-mountains/",
    "source": "Rewilding Europe",
    "published": "2026-11-20T11:45:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5607,7 +5819,7 @@
    "url": "https://www.ukri.org/news/stfc-software-reveals-how-spinal-discs-respond-to-pressure/",
    "source": "UK Research and Innovation",
    "published": "2026-11-20T11:07:31.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5629,7 +5841,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/why-this-investor-is-betting-on-african",
    "source": "How we made it in Africa",
    "published": "2026-11-20T09:00:13.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5655,7 +5867,7 @@
    "url": "https://www.goodgoodgood.co/articles/allison-raskin-ocd-compulsively-yours-romcom",
    "source": "Good Good Good",
    "published": "2026-11-19T23:08:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5677,7 +5889,7 @@
    "url": "https://www.goodgoodgood.co/articles/toronto-chef-food-bank-maddy-goldberg",
    "source": "Good Good Good",
    "published": "2026-11-19T17:56:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5691,7 +5903,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-peacock-pheasant-chicks",
    "source": "Good Good Good",
    "published": "2026-11-19T14:33:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5705,7 +5917,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6359/Dad-Runs-Toward-Oncoming-Train-To-Rescue-Elderly-Man-Stuck-On-The-Tracks",
    "source": "Sunny Skyz",
    "published": "2026-11-19T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5719,7 +5931,7 @@
    "url": "https://africanconservation.org/project-news/caught-on-camera-gorillas-move-through-cameroons-deng-deng-dja-corridor/",
    "source": "African Conservation Foundation",
    "published": "2026-11-18T14:12:45.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5737,7 +5949,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6358/Seconds-Mattered-Florida-Deputies-Rescue-Missing-2-Year-Old-Girl-From-Pond",
    "source": "Sunny Skyz",
    "published": "2026-11-18T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5751,7 +5963,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/the-man-who-spent-a-decade-connecting",
    "source": "How we made it in Africa",
    "published": "2026-11-18T12:46:16.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5769,11 +5981,15 @@
    "url": "https://www.ukri.org/news/central-laser-facility-partners-with-first-light-fusion/",
    "source": "UK Research and Innovation",
    "published": "2026-11-18T11:29:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
      "reason": "Published 2026-11-18, more than 14 days before it was checked"
+    },
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a press release, announces a partnership: \"partners with\""
     }
    ]
   },
@@ -5783,7 +5999,7 @@
    "url": "https://www.ukri.org/news/15-million-boost-for-outstanding-new-concepts/",
    "source": "UK Research and Innovation",
    "published": "2026-11-18T10:39:29.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5805,7 +6021,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-actions-inspiration-new-study",
    "source": "Good Good Good",
    "published": "2026-11-17T15:36:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5823,7 +6039,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6357/Seller-Learns-the-Story-Behind-a-Tow-Truck-and-Makes-a-Decision-That-Brings-a-Family-to-Tears",
    "source": "Sunny Skyz",
    "published": "2026-11-17T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5837,7 +6053,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/a-traditional-abacus-a-modern-business",
    "source": "How we made it in Africa",
    "published": "2026-11-17T10:34:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5855,7 +6071,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6356/Banana-Man-Has-Become-an-Unlikely-Superhero-Bringing-Smiles-to-an-Indiana-Town",
    "source": "Sunny Skyz",
    "published": "2026-11-16T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5869,7 +6085,7 @@
    "url": "https://rewildingeurope.com/news/a-new-chapter-for-natural-grazing-in-the-dauphine-alps/",
    "source": "Rewilding Europe",
    "published": "2026-11-16T09:07:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5887,7 +6103,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-14-2026",
    "source": "Good Good Good",
    "published": "2026-11-14T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5909,7 +6125,7 @@
    "url": "https://www.asianscientist.com/2026/11/tech/new-computational-tool-identifies-molecular-circuits-that-make-cell-changes-permanent/",
    "source": "Asian Scientist",
    "published": "2026-11-14T00:39:46.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5927,7 +6143,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6355/Missing-Teen-Found-Alive-After-Six-Days-in-Australian-Wilderness",
    "source": "Sunny Skyz",
    "published": "2026-11-13T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5941,7 +6157,7 @@
    "url": "https://rewildingeurope.com/news/vultures-set-to-reforge-the-circle-of-life-in-the-southern-carpathians/",
    "source": "Rewilding Europe",
    "published": "2026-11-13T09:06:39.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5955,7 +6171,7 @@
    "url": "https://www.asianscientist.com/2026/11/environment/from-soybean-waste-to-tasty-food-with-a-little-help-from-mushrooms/",
    "source": "Asian Scientist",
    "published": "2026-11-12T14:23:31.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5973,7 +6189,7 @@
    "url": "https://www.goodgoodgood.co/articles/anti-trans-rhetoric-bills-government-advocacy",
    "source": "Good Good Good",
    "published": "2026-11-12T14:15:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -5991,7 +6207,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6354/A-71-Year-Old-Woman-Had-Been-Sleeping-in-Her-Car-for-Days-Then-Two-Deputies-Stepped-In",
    "source": "Sunny Skyz",
    "published": "2026-11-12T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6009,7 +6225,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/how-you-build-a-city-from-scratch",
    "source": "How we made it in Africa",
    "published": "2026-11-12T08:32:49.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6027,7 +6243,7 @@
    "url": "https://www.goodgoodgood.co/articles/poets-words-on-ne-street-homelessness",
    "source": "Good Good Good",
    "published": "2026-11-11T18:45:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6041,7 +6257,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6353/Chimp-Gets-Food-Delivered-by-Drone-After-Floodwaters-Leave-Him-Stranded",
    "source": "Sunny Skyz",
    "published": "2026-11-11T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6059,7 +6275,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/ai-is-unlikely-to-replace-plumbers",
    "source": "How we made it in Africa",
    "published": "2026-11-11T09:57:15.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6077,7 +6293,7 @@
    "url": "https://www.goodgoodgood.co/articles/internet-mom-lgtbq-teens-queer-community",
    "source": "Good Good Good",
    "published": "2026-11-10T17:56:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6091,7 +6307,7 @@
    "url": "https://www.goodgoodgood.co/articles/dogfighting-rings-italy-rescue-rehabilitation",
    "source": "Good Good Good",
    "published": "2026-11-10T17:32:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6105,7 +6321,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6352/A-Viral-Video-Changed-Everything-for-This-Struggling-Family-Restaurant",
    "source": "Sunny Skyz",
    "published": "2026-11-10T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6123,7 +6339,7 @@
    "url": "https://www.goodgoodgood.co/articles/biggest-little-farm-docuseries-farmers-chesters",
    "source": "Good Good Good",
    "published": "2026-11-09T21:38:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6137,7 +6353,7 @@
    "url": "https://www.goodgoodgood.co/articles/australia-intersex-surgeries-infants-ban",
    "source": "Good Good Good",
    "published": "2026-11-09T17:22:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6155,7 +6371,7 @@
    "url": "https://www.goodgoodgood.co/articles/new-study-queer-friendship-health",
    "source": "Good Good Good",
    "published": "2026-11-09T16:20:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6173,7 +6389,7 @@
    "url": "https://www.sanbi.org/news/southern-africas-biggest-nature-count-returns-nov-27-30/",
    "source": "SANBI",
    "published": "2026-11-09T13:06:36.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6187,7 +6403,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6351/Two-Fishermen-Rescue-Cruise-Ship-Pianist-Who-Spent-Nine-Hours-Treading-Water-at-Sea",
    "source": "Sunny Skyz",
    "published": "2026-11-09T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6205,7 +6421,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/be-part-of-africas-entrepreneurial",
    "source": "How we made it in Africa",
    "published": "2026-11-09T11:56:27.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6223,7 +6439,7 @@
    "url": "https://www.sanbi.org/speeches/executive-manager-theressa-frantz-gbif-africa-bid-data-mobilisation-workshop/",
    "source": "SANBI",
    "published": "2026-11-09T07:11:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6245,7 +6461,7 @@
    "url": "https://www.goodgoodgood.co/articles/trans-candidates-made-history",
    "source": "Good Good Good",
    "published": "2026-11-09T05:02:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6259,7 +6475,7 @@
    "url": "https://www.goodgoodgood.co/articles/minnesota-new-mexico-native-american",
    "source": "Good Good Good",
    "published": "2026-11-09T04:59:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6277,7 +6493,7 @@
    "url": "https://www.goodgoodgood.co/articles/keisha-lance-bottoms-black-governor-georgia",
    "source": "Good Good Good",
    "published": "2026-11-09T04:58:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6291,7 +6507,7 @@
    "url": "https://www.goodgoodgood.co/articles/gina-hinojosa-texas-first-latina-governor",
    "source": "Good Good Good",
    "published": "2026-11-09T04:57:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6305,7 +6521,7 @@
    "url": "https://www.goodgoodgood.co/articles/blue-midterm-climate-action",
    "source": "Good Good Good",
    "published": "2026-11-09T04:50:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6323,7 +6539,7 @@
    "url": "https://www.goodgoodgood.co/articles/virginia-ban-same-sex-marriage",
    "source": "Good Good Good",
    "published": "2026-11-09T04:33:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6341,7 +6557,7 @@
    "url": "https://www.goodgoodgood.co/articles/missouri-voters-abortion-state",
    "source": "Good Good Good",
    "published": "2026-11-09T04:22:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6355,7 +6571,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-7-2026",
    "source": "Good Good Good",
    "published": "2026-11-07T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6377,7 +6593,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6350/Mother-of-Three-Jumps-Into-Flooded-Lake-to-Save-Elderly-Man-From-Drowning",
    "source": "Sunny Skyz",
    "published": "2026-11-07T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6391,7 +6607,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6349/Deputy-Carries-Baby-Through-Floodwaters-But-Says-Viral-Photo-Tells-Only-Part-of-the-Story",
    "source": "Sunny Skyz",
    "published": "2026-11-06T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6409,7 +6625,7 @@
    "url": "https://rewildingeurope.com/news/beavers-return-to-loch-ness-area-after-500-years/",
    "source": "Rewilding Europe",
    "published": "2026-11-06T10:15:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6423,7 +6639,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6348/When-911-Couldnand-039-t-Reach-This-Family-Two-Teenagers-Stepped-Up-to-Save-Them",
    "source": "Sunny Skyz",
    "published": "2026-11-05T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6441,7 +6657,7 @@
    "url": "https://www.sanbi.org/news/operation-shonzha-rehabilitation-programme-at-tshenzhelani-village/",
    "source": "SANBI",
    "published": "2026-11-05T10:13:57.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6463,7 +6679,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6347/New-Jersey-Students-Fill-Football-Field-With-More-Than-250-000-Pounds-of-Food-for-Families-in-Need",
    "source": "Sunny Skyz",
    "published": "2026-11-04T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6481,7 +6697,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6346/She-Was-Laughed-at-for-Wanting-to-Be-an-Actress-Now-Sheand-039-s-Starring-in-a-Movie",
    "source": "Sunny Skyz",
    "published": "2026-11-03T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6499,7 +6715,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6345/Her-Wedding-Was-Canceled-So-She-Invited-11-Strangers-to-Ireland",
    "source": "Sunny Skyz",
    "published": "2026-11-02T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6517,7 +6733,7 @@
    "url": "https://rewildingeurope.com/blog/wilder-seascapes-turning-the-tide-for-europes-coasts/",
    "source": "Rewilding Europe",
    "published": "2026-11-02T07:43:32.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6531,7 +6747,7 @@
    "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-october-2026-instagram",
    "source": "Good Good Good",
    "published": "2026-10-31T21:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6553,7 +6769,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-october-31-2026",
    "source": "Good Good Good",
    "published": "2026-10-31T12:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6575,7 +6791,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-microbat-australia",
    "source": "Good Good Good",
    "published": "2026-10-30T15:24:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6593,7 +6809,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6344/5th-Grade-Girl-Saves-Bus-Driverand-039-s-Life-After-Recognizing-Something-Was-Wrong",
    "source": "Sunny Skyz",
    "published": "2026-10-30T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6607,7 +6823,7 @@
    "url": "https://www.sanbi.org/news/south-africa-and-france-explore-strategic-partnership-at-cop17/",
    "source": "SANBI",
    "published": "2026-10-30T11:46:49.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6629,7 +6845,7 @@
    "url": "https://www.sunnyskyz.com/good-news/6343/Bank-Employees-Refuse-to-Leave-Local-Vendor-Out-in-the-Storm-and-Video-Goes-Viral",
    "source": "Sunny Skyz",
    "published": "2026-10-29T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6651,7 +6867,7 @@
    "url": "https://www.goodgoodgood.co/articles/netherlands-pledges-tropical-forests",
    "source": "Good Good Good",
    "published": "2026-10-28T23:50:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6665,7 +6881,7 @@
    "url": "https://www.goodgoodgood.co/articles/dolores-huerta-farmworker-rights",
    "source": "Good Good Good",
    "published": "2026-10-28T22:25:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6687,7 +6903,7 @@
    "url": "https://www.goodgoodgood.co/articles/honey-bee-hives-immune-system",
    "source": "Good Good Good",
    "published": "2026-10-28T15:34:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6701,21 +6917,7 @@
    "url": "https://www.goodgoodgood.co/articles/mekong-river-irrawaddy-dolphins-cambodia",
    "source": "Good Good Good",
    "published": "2026-10-28T15:21:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
-   "reasons": [
-    {
-     "rule": "fresh",
-     "reason": "Published 2026-10-28, more than 14 days before it was checked"
-    }
-   ]
-  },
-  {
-   "id": "a5a60fd45f23",
-   "title": "Cashier Pays $150 for Homeless Mom and Toddler’s Groceries: “A Miracle,” She Said",
-   "url": "https://www.sunnyskyz.com/good-news/6342/Cashier-Pays-150-for-Homeless-Mom-and-Toddler-s-Groceries-A-Miracle-She-Said",
-   "source": "Sunny Skyz",
-   "published": "2026-10-28T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6729,7 +6931,7 @@
    "url": "https://www.asianscientist.com/2026/10/health/to-tackle-alzheimers-scientists-turn-to-the-brains-own-immune-system/",
    "source": "Asian Scientist",
    "published": "2026-10-28T10:22:24.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6747,7 +6949,7 @@
    "url": "https://www.goodgoodgood.co/articles/buoy-kite-seabirds-fishing-nets",
    "source": "Good Good Good",
    "published": "2026-10-27T17:13:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6761,7 +6963,7 @@
    "url": "https://www.goodgoodgood.co/articles/teen-invention-qr-code-aanya-mansani",
    "source": "Good Good Good",
    "published": "2026-10-27T17:02:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6775,7 +6977,7 @@
    "url": "https://www.sanbi.org/news/young-biodiversity-ambassadors-carry-south-africas-message-to-cop17/",
    "source": "SANBI",
    "published": "2026-10-27T14:33:34.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6793,7 +6995,7 @@
    "url": "https://www.goodgoodgood.co/articles/otters-playing-basketball-halloween-pumpkins",
    "source": "Good Good Good",
    "published": "2026-10-26T17:08:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6807,7 +7009,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/building-an-avocado-oil-export-business",
    "source": "How we made it in Africa",
    "published": "2026-10-26T16:46:18.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6825,7 +7027,7 @@
    "url": "https://www.asianscientist.com/2026/10/health/certain-fertility-treatments-linked-to-kawasaki-disease-risk-in-children/",
    "source": "Asian Scientist",
    "published": "2026-10-26T13:04:33.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6847,7 +7049,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-october-24-2026",
    "source": "Good Good Good",
    "published": "2026-10-24T12:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6869,7 +7071,7 @@
    "url": "https://www.goodgoodgood.co/articles/halloween-2026-skeletons-for-st-jude-cancer",
    "source": "Good Good Good",
    "published": "2026-10-23T21:53:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6887,7 +7089,7 @@
    "url": "https://www.sanbi.org/news/help-sanbi-tell-south-africas-biodiversity-story/",
    "source": "SANBI",
    "published": "2026-10-23T11:18:17.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6901,7 +7103,7 @@
    "url": "https://www.asianscientist.com/2026/10/environment/shrews-reshape-their-skulls-to-survive-winter/",
    "source": "Asian Scientist",
    "published": "2026-10-23T07:19:21.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6923,7 +7125,7 @@
    "url": "https://www.goodgoodgood.co/articles/pittsburgh-nurses-12-week-paid-parental-leave",
    "source": "Good Good Good",
    "published": "2026-10-22T15:36:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6937,7 +7139,7 @@
    "url": "https://www.goodgoodgood.co/articles/michigan-arctic-grayling-tribes",
    "source": "Good Good Good",
    "published": "2026-10-22T15:29:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6955,7 +7157,7 @@
    "url": "https://www.sanbi.org/speeches/ceos-speech-at-un-biodiversity-conference-cbd-cop17/",
    "source": "SANBI",
    "published": "2026-10-21T14:30:38.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6973,7 +7175,7 @@
    "url": "https://www.asianscientist.com/2026/10/health/overcooking-your-proteins-could-change-more-than-its-taste/",
    "source": "Asian Scientist",
    "published": "2026-10-21T09:13:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -6995,7 +7197,7 @@
    "url": "https://www.goodgoodgood.co/articles/new-species-frog-peruvian-amazon-venegas",
    "source": "Good Good Good",
    "published": "2026-10-20T17:11:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7009,7 +7211,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/brooks-washingtons-four-lessons-from",
    "source": "How we made it in Africa",
    "published": "2026-10-20T16:01:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7031,7 +7233,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-world-first-prosthetic-beak",
    "source": "Good Good Good",
    "published": "2026-10-19T19:27:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7049,7 +7251,7 @@
    "url": "https://www.asianscientist.com/2026/10/environment/extreme-heat-may-be-making-indias-air-pollution-problem-worse/",
    "source": "Asian Scientist",
    "published": "2026-10-19T15:08:55.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7067,7 +7269,7 @@
    "url": "https://www.sanbi.org/news/southern-africa-unites-to-boost-freshwater-data/",
    "source": "SANBI",
    "published": "2026-10-18T12:08:29.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7085,7 +7287,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-october-17-2026",
    "source": "Good Good Good",
    "published": "2026-10-17T12:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7107,7 +7309,7 @@
    "url": "https://www.goodgoodgood.co/articles/new-study-remote-work-better-colleagues",
    "source": "Good Good Good",
    "published": "2026-10-16T20:47:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7121,7 +7323,7 @@
    "url": "https://www.goodgoodgood.co/articles/new-species-mussels-seafood-shellfish-endangered",
    "source": "Good Good Good",
    "published": "2026-10-16T18:54:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7143,7 +7345,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/from-beer-bottles-in-ethiopia-to",
    "source": "How we made it in Africa",
    "published": "2026-10-16T14:19:02.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7165,7 +7367,7 @@
    "url": "https://www.goodgoodgood.co/articles/chesapeake-bay-ghost-traps-wildlife-rescue",
    "source": "Good Good Good",
    "published": "2026-10-15T19:41:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7179,7 +7381,7 @@
    "url": "https://www.goodgoodgood.co/articles/bristol-harbour-england-floating-wetlands",
    "source": "Good Good Good",
    "published": "2026-10-14T21:52:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7193,7 +7395,7 @@
    "url": "https://www.goodgoodgood.co/articles/national-homicide-rates-drop-explained",
    "source": "Good Good Good",
    "published": "2026-10-14T20:24:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7211,7 +7413,7 @@
    "url": "https://www.asianscientist.com/2026/10/health/older-adults-prefer-ai-companions-that-dont-pretend-to-be-human/",
    "source": "Asian Scientist",
    "published": "2026-10-14T10:52:14.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7233,7 +7435,7 @@
    "url": "https://www.goodgoodgood.co/articles/new-study-bury-underwear-soil-health",
    "source": "Good Good Good",
    "published": "2026-10-13T20:58:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7247,7 +7449,7 @@
    "url": "https://www.goodgoodgood.co/articles/cards-against-humanity-board-game-library",
    "source": "Good Good Good",
    "published": "2026-10-13T18:21:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7261,7 +7463,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-sloth-bear-prosthetic-limb",
    "source": "Good Good Good",
    "published": "2026-10-10T20:50:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7275,7 +7477,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-october-10-2026",
    "source": "Good Good Good",
    "published": "2026-10-10T12:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7297,7 +7499,7 @@
    "url": "https://www.goodgoodgood.co/articles/detroit-autism-expansion-program-teaching",
    "source": "Good Good Good",
    "published": "2026-10-09T18:07:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7311,7 +7513,7 @@
    "url": "https://www.goodgoodgood.co/articles/endangered-species-leopard-shark-zebra-nat-geo",
    "source": "Good Good Good",
    "published": "2026-10-09T17:49:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7329,7 +7531,7 @@
    "url": "https://www.asianscientist.com/2026/10/topnews/japanese-scientist-kenso-soai-wins-chemistry-nobel-prize-with-french-scientist-henri-b-kagan/",
    "source": "Asian Scientist",
    "published": "2026-10-09T08:24:40.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7343,7 +7545,7 @@
    "url": "https://www.goodgoodgood.co/articles/barn-cats-feral-animal-shelters-hunting-mice",
    "source": "Good Good Good",
    "published": "2026-10-08T20:47:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7357,7 +7559,7 @@
    "url": "https://www.goodgoodgood.co/articles/waterfowl-sanctuary-baby-swan-fishing-hook",
    "source": "Good Good Good",
    "published": "2026-10-08T15:49:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7371,7 +7573,7 @@
    "url": "https://www.sanbi.org/news/penguin-chicks-bring-hope-as-nzg-marks-african-penguin-awareness-day/",
    "source": "SANBI",
    "published": "2026-10-08T13:59:24.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7389,7 +7591,7 @@
    "url": "https://www.goodgoodgood.co/articles/jaguar-endangered-species-panthera-wildlife-crossing",
    "source": "Good Good Good",
    "published": "2026-10-07T19:41:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7403,7 +7605,7 @@
    "url": "https://www.goodgoodgood.co/articles/north-carolina-woman-reunited-pet-dog",
    "source": "Good Good Good",
    "published": "2026-10-07T14:12:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7417,7 +7619,7 @@
    "url": "https://www.goodgoodgood.co/articles/tumor-tactics-daniel-zhang-cancer-card-game",
    "source": "Good Good Good",
    "published": "2026-10-06T18:28:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7431,7 +7633,7 @@
    "url": "https://www.sanbi.org/news/pretoria-zoo-offers-r27-admission-on-the-27th-of-every-month-until-september-2027/",
    "source": "SANBI",
    "published": "2026-10-06T10:04:24.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7453,7 +7655,7 @@
    "url": "https://www.goodgoodgood.co/articles/new-species-argentina-schmidt-ocean",
    "source": "Good Good Good",
    "published": "2026-10-05T21:06:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7471,7 +7673,7 @@
    "url": "https://www.goodgoodgood.co/articles/wisconsin-incarceration-prison-rates-reform",
    "source": "Good Good Good",
    "published": "2026-10-05T19:03:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7493,7 +7695,7 @@
    "url": "https://www.goodgoodgood.co/articles/kansas-city-oddly-correct-negative-review-support",
    "source": "Good Good Good",
    "published": "2026-10-05T17:51:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7511,7 +7713,7 @@
    "url": "https://www.asianscientist.com/2026/10/environment/water-isotopes-offer-a-new-way-to-improve-weather-forecasts/",
    "source": "Asian Scientist",
    "published": "2026-10-05T13:25:52.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7529,7 +7731,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/its-a-very-hot-market-co-working",
    "source": "How we made it in Africa",
    "published": "2026-10-05T07:51:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7547,7 +7749,7 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-october-3-2026",
    "source": "Good Good Good",
    "published": "2026-10-03T12:00:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7569,7 +7771,7 @@
    "url": "https://www.goodgoodgood.co/articles/twiggy-baby-giraffe-rescue-wildlife-sanctuary",
    "source": "Good Good Good",
    "published": "2026-10-02T20:21:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7583,7 +7785,7 @@
    "url": "https://www.goodgoodgood.co/articles/trump-cuts-green-jobs-climate-reserve-network",
    "source": "Good Good Good",
    "published": "2026-10-02T17:14:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7597,7 +7799,7 @@
    "url": "https://www.goodgoodgood.co/articles/cornell-university-jane-doe-student-government",
    "source": "Good Good Good",
    "published": "2026-10-02T16:39:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7611,7 +7813,7 @@
    "url": "https://www.sanbi.org/news/iptc-celebrates-one-year-with-a-technical-talk-series/",
    "source": "SANBI",
    "published": "2026-10-02T08:40:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7625,7 +7827,7 @@
    "url": "https://www.goodgoodgood.co/articles/fbi-agent-retired-lost-apple-project",
    "source": "Good Good Good",
    "published": "2026-10-01T20:53:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7639,7 +7841,7 @@
    "url": "https://www.goodgoodgood.co/articles/benefits-of-paternal-leave-policies",
    "source": "Good Good Good",
    "published": "2026-10-01T19:45:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7657,7 +7859,7 @@
    "url": "https://www.goodgoodgood.co/articles/gulf-coast-primate-sanctuary-monkey-rescue-veterans",
    "source": "Good Good Good",
    "published": "2026-10-01T18:03:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7675,7 +7877,7 @@
    "url": "https://www.asianscientist.com/2026/09/environment/coral-reefs-at-risk-of-drowning-in-rising-seas/",
    "source": "Asian Scientist",
    "published": "2026-09-30T02:15:41.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7697,7 +7899,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/beyond-remittances-freelancers-and",
    "source": "How we made it in Africa",
    "published": "2026-09-29T18:48:52.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7715,7 +7917,7 @@
    "url": "https://www.asianscientist.com/2026/09/health/this-molecular-switch-helps-triple-negative-breast-cancers-resist-treatment/",
    "source": "Asian Scientist",
    "published": "2026-09-27T11:16:08.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7729,7 +7931,7 @@
    "url": "https://www.asianscientist.com/2026/09/health/the-first-24-hours-of-a-viral-infection-may-help-determine-its-outcome/",
    "source": "Asian Scientist",
    "published": "2026-09-25T07:44:59.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7747,7 +7949,7 @@
    "url": "https://www.howwemadeitinafrica.com/p/this-entrepreneur-went-from-goldman",
    "source": "How we made it in Africa",
    "published": "2026-09-24T17:18:20.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7765,7 +7967,7 @@
    "url": "https://www.sanbi.org/news/leon-bridges-live-at-kirstenbosch-national-botanical-garden/",
    "source": "SANBI",
    "published": "2026-09-23T09:39:48.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7787,7 +7989,7 @@
    "url": "https://www.sanbi.org/speeches/chief-executive-officer-shoni-munzhedzi-biodiversity-credits-2026/",
    "source": "SANBI",
    "published": "2026-09-22T08:12:19.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7809,7 +8011,7 @@
    "url": "https://www.asianscientist.com/2026/09/environment/how-these-parasitic-vines-dont-just-steal-nutrients-they-steal-genes-too/",
    "source": "Asian Scientist",
    "published": "2026-09-21T10:35:28.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7831,7 +8033,7 @@
    "url": "https://www.asianscientist.com/2026/09/health/for-some-disaster-survivors-the-trauma-can-last-over-a-decade/",
    "source": "Asian Scientist",
    "published": "2026-09-17T11:19:01.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7853,7 +8055,7 @@
    "url": "https://www.asianscientist.com/2026/09/topnews/japanese-researchers-win-prestigious-lasker-awards/",
    "source": "Asian Scientist",
    "published": "2026-09-16T08:59:41.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7867,7 +8069,7 @@
    "url": "https://africanconservation.org/research-knowledge/conserving-primates-by-working-with-people-lessons-from-yaounde/",
    "source": "African Conservation Foundation",
    "published": "2026-09-14T18:53:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7885,7 +8087,7 @@
    "url": "https://africanconservation.org/wildlife-news/connecting-cross-river-gorillas-from-kagwene-to-ebo-forest/",
    "source": "African Conservation Foundation",
    "published": "2026-09-11T18:48:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7903,7 +8105,7 @@
    "url": "https://www.asianscientist.com/2026/09/environment/this-new-tech-could-help-the-ocean-absorb-more-co%e2%82%82/",
    "source": "Asian Scientist",
    "published": "2026-09-09T13:33:09.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7921,7 +8123,7 @@
    "url": "https://africanconservation.org/wildlife-news/14-myths-about-trophy-hunting-and-what-the-evidence-tells-us/",
    "source": "African Conservation Foundation",
    "published": "2026-09-02T09:06:03.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7943,7 +8145,7 @@
    "url": "https://www.asianscientist.com/2026/08/environment/chinas-planted-forests-more-vulnerable-to-disasters-than-natural-forests/",
    "source": "Asian Scientist",
    "published": "2026-08-31T13:20:56.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7961,7 +8163,7 @@
    "url": "https://www.asianscientist.com/2026/08/health/singaporeans-are-living-longer-but-not-necessarily-healthier/",
    "source": "Asian Scientist",
    "published": "2026-08-27T14:08:57.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -7983,7 +8185,7 @@
    "url": "https://www.asianscientist.com/2026/08/environment/butterflies-reveal-what-a-healthy-forest-may-be-hiding/",
    "source": "Asian Scientist",
    "published": "2026-08-26T13:30:30.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8005,7 +8207,7 @@
    "url": "https://www.asianscientist.com/2026/08/environment/the-look-of-your-neighbourhood-could-affect-your-sleep/",
    "source": "Asian Scientist",
    "published": "2026-08-25T09:30:17.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8027,7 +8229,7 @@
    "url": "https://www.asianscientist.com/2026/08/environment/adding-fiber-to-silkworms-diet-makes-their-silk-stronger/",
    "source": "Asian Scientist",
    "published": "2026-08-24T13:51:26.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8049,7 +8251,7 @@
    "url": "https://www.asianscientist.com/2026/08/environment/the-2004-sumatra-earthquake-is-still-moving-the-ground-600-km-away/",
    "source": "Asian Scientist",
    "published": "2026-08-20T08:51:37.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8067,7 +8269,7 @@
    "url": "https://africanconservation.org/wildlife-news/counting-the-uncountable-aerial-survey-reveals-lake-chads-vast-waterbird-refuge/",
    "source": "African Conservation Foundation",
    "published": "2026-07-11T09:32:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8085,7 +8287,7 @@
    "url": "https://africanconservation.org/wildlife-news/angolas-ghost-elephants-are-like-no-other-herd-on-earth/",
    "source": "African Conservation Foundation",
    "published": "2026-07-10T16:40:14.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8107,7 +8309,7 @@
    "url": "https://africanconservation.org/project-news/restoring-nhamacoa-forest-one-tree-at-a-time/",
    "source": "African Conservation Foundation",
    "published": "2026-07-07T08:01:34.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8121,7 +8323,7 @@
    "url": "https://africanconservation.org/wildlife-news/new-signs-of-hope-for-primates-and-communities-in-cameroons-lebialem-highlands/",
    "source": "African Conservation Foundation",
    "published": "2026-05-27T18:33:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
@@ -8135,7 +8337,7 @@
    "url": "https://africanconservation.org/wildlife-news/conservation-groups-unite-to-save-the-worlds-rarest-gorilla/",
    "source": "African Conservation Foundation",
    "published": "2026-03-12T12:42:00.000Z",
-   "rejectedAt": "2026-12-22T13:16:53.407Z",
+   "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
     {
      "rule": "fresh",
