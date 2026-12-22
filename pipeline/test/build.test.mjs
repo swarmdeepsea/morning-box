@@ -1,0 +1,91 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { balance, captionsFor, mergeStories, refresh } from '../build.mjs';
+import { NOW, items, rss } from './helpers.mjs';
+
+const days = (n) => new Date(NOW.getTime() + n * 864e5);
+const ids = (list) => list.map((s) => s.id);
+const counts = (list, key) => list.reduce((m, s) => ({ ...m, [s[key]]: (m[s[key]] ?? 0) + 1 }), {});
+
+test('merge: no duplicates, old stories keep their slug, 60 days kept', () => {
+  const a = { ...items[0], slug: 'first-slug' };
+  const merged = mergeStories([a], [{ ...items[0], slug: 'changed' }, items[1]], NOW);
+  assert.equal(merged.length, 2);
+  assert.equal(merged.find((s) => s.id === a.id).slug, 'first-slug');
+  const at = (d) => mergeStories([a], [], new Date(Date.parse(a.published) + d * 864e5)).length;
+  assert.equal(at(59), 1);
+  assert.equal(at(61), 0);
+});
+
+test('balance: first 12 have at most 2 per source and at least 4 regions, nothing lost', () => {
+  const out = balance(items);
+  const lead = out.slice(0, 12);
+  assert.ok(Math.max(...Object.values(counts(lead, 'source'))) <= 2);
+  assert.ok(Object.keys(counts(lead, 'region')).filter((r) => r !== 'Global').length >= 4);
+  assert.deepEqual(ids(out).sort(), ids(items).sort());
+});
+
+test('balance: a rare region is lifted into the first 12 even when it is old news', () => {
+  const pick = (r, n) => items.filter((s) => s.region === r).slice(0, n);
+  const many = [...pick('North America', 25), ...pick('Latin America', 10), ...pick('Asia', 10)];
+  const oldest = { ...pick('Africa', 1)[0], published: '2026-12-08T00:00:00.000Z' };
+  assert.ok(ids(balance([...many, oldest]).slice(0, 12)).includes(oldest.id));
+});
+
+test('balance: works with few stories', () => {
+  assert.deepEqual(balance([]), []);
+  assert.equal(balance(items.slice(0, 3)).length, 3);
+});
+
+test('captionsFor: 3 captions built only from the story', () => {
+  for (const s of items) {
+    const c = captionsFor({ ...s, place: null });
+    assert.equal(c.length, 3);
+    assert.ok(c.every((x) => x && x.length <= 160));
+    assert.ok(s.title.startsWith(c[0].replace(/…$/, '')));
+    assert.ok(c[2].includes(s.source));
+  }
+});
+
+// End to end, with real items served by a stand-in for the network.
+const sources = [...new Set(items.map((i) => i.source))].map((name) =>
+  ({ name, url: `https://feeds.test/${encodeURIComponent(name)}`, region: items.find((i) => i.source === name).region, language: 'en', mixed: false }));
+const network = ({ serve = items, down = [], gone = [] } = {}) => async (url) => {
+  const feed = sources.find((s) => s.url === url);
+  if (!feed) return new Response('', { status: gone.includes(url) ? 404 : 200 });
+  if (down.includes(feed.name)) throw new Error('ECONNRESET');
+  return new Response(rss(serve.filter((i) => i.source === feed.name)));
+};
+const run = (net, prev = {}, now = NOW) => refresh({ sources, fetchImpl: network(net), now, pauseMs: 0, stories: prev.stories, rejected: prev.rejected });
+
+test('refresh twice: no duplicates, nothing lost, identical output', async () => {
+  const one = await run();
+  const two = await run({}, one);
+  assert.ok(one.stories.length > 30);
+  assert.equal(new Set(ids(two.stories)).size, two.stories.length);
+  assert.deepEqual(two.stories, one.stories);
+  assert.deepEqual(two.rejected, one.rejected);
+  assert.equal(two.added, 0);
+});
+
+test('refresh: stories stay after leaving the feed, and after turning 15 days old', async () => {
+  const one = await run();
+  const later = await run({ serve: items.slice(0, 5) }, one, days(20));
+  assert.deepEqual(ids(later.stories).sort(), ids(one.stories).sort());
+  assert.ok(!later.rejected.some((r) => ids(one.stories).includes(r.id)));
+});
+
+test('refresh: one feed down is reported and loses nothing', async () => {
+  const one = await run();
+  const two = await run({ down: ['Good News Network'] }, one);
+  assert.equal(two.feeds.find((f) => f.name === 'Good News Network').ok, false);
+  assert.deepEqual(ids(two.stories), ids(one.stories));
+});
+
+test('refresh: a dead source link is rejected with its reason', async () => {
+  const { stories } = await run();
+  const dead = stories[0];
+  const out = await run({ gone: [dead.url] });
+  assert.ok(!ids(out.stories).includes(dead.id));
+  assert.match(out.rejected.find((r) => r.id === dead.id).reasons[0].reason, /404/);
+});
