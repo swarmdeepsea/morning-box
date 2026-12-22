@@ -3,44 +3,45 @@
 A little clay TV that shows only good things happening in the world, each one a real story linked to its source.
 
 <!-- links:start -->
-- **Live site:** `SITE_URL` (not published yet)
-- **Code:** `REPO_URL` (not published yet)
+- **Live site:** <https://swarmdeepsea.github.io/morning-box/>
+- **Code:** <https://github.com/swarmdeepsea/morning-box>
 <!-- links:end -->
 
 Turn the knob to change channel. Press TXT to see where a story comes from and every check it passed.
-"Today's 7" is a short morning's worth. The TV Guide below the set lists everything. No account, no
-cookies, no trackers.
+"Today's 7" is a short morning's worth. "Surprise me" jumps anywhere, and "Save" keeps a story in your own browser.
+The TV Guide below the set lists everything. No account, no cookies, no trackers.
 
 ## How stories are found
 
 1. Every 3 hours a GitHub Action reads the public RSS feeds in `pipeline/sources.json`. Feeds whose `robots.txt` did not allow it were left out when the list was made.
-2. Nine plain rules decide what gets on the TV. A story must pass all of them, and its source page must open.
+2. Ten plain rules decide what gets on the TV. A story must pass all of them, and its source page must open.
 3. Reports of the same event become one story with "Also reported by". Votes in two houses of a parliament stay separate.
-4. Spanish and Portuguese stories are translated on the machine that runs the refresh (see [Translations](#translations)).
+4. Most Spanish and Portuguese stories are translated on the machine that runs the refresh (see [Translations](#translations)).
 5. "Today's 7" is picked by a score written out at the top of `pipeline/today.mjs`. `npm run openers` shows the next 7 mornings.
 6. The site is rebuilt as plain HTML and published on GitHub Pages.
 
-Only the headline, the short feed summary and the link are kept. Articles and photos stay with their publishers.
+Only the headline, the short feed summary (whole sentences, 200 characters at most), the author's name and the link are kept. Articles and photos stay with their publishers.
 No paid service, API key or large language model runs in this process.
 
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-22, 13:47 UTC there were **161 stories** from 27 of 27 feeds on the TV, and **485 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-22, 14:32 UTC there were **144 stories** from 24 of 27 feeds on the TV, and **498 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
-| Recent | Published in the last 14 days when it was picked. | 217 |
-| Original source | Links to the original article, and that page opened when we checked. | 0 |
+| Recent | Published in the last 14 days when it was picked. | 216 |
+| Source page opens | Links to the story at its publisher, and that page opened when we checked. | 0 |
 | Not a repeat | No other story has the same link or headline. The same event from several outlets becomes one story. | 0 |
 | No bait | No “you won’t believe” and no shouting. | 4 |
 | Not an advert or appeal | No sponsored posts, sales or appeals for money. | 9 |
-| One story, not a list | One story, not a list, podcast or newsletter. | 49 |
+| Not a promotion | Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done. | 22 |
+| One story, not a list | One story, not a list, podcast or newsletter. | 48 |
 | Not about harm | Not mainly about death, war, crime or abuse. | 24 |
 | Something went right | The headline says that something went right. | 230 |
-| A real event | It says who or where, and what happened. No opinion or plans in general. | 290 |
+| A real event | It says who or where, and what happened. No opinion or plans in general. | 288 |
 
-30 stories are in Spanish or Portuguese: 30 translations reviewed (28 of them corrected), 0 shown in the original.
+30 stories are in Spanish or Portuguese: 24 translations reviewed (23 of them corrected), 6 shown in the original.
 <!-- counts:end -->
 
 ## How often the rules are wrong
@@ -57,17 +58,32 @@ sample each time. Items rejected only for age were left out.
 The last two were fixed as well, but no fourth sample was read. The check was made with the first 20 feeds; more were
 added later. These are judgement calls, and nobody outside the project has repeated them.
 
+Region and topic were checked the same way on 50 random stories before and after the last change to those rules:
+regions went from 4 wrong to 0, topics from 8 wrong to 1. That one was then fixed too.
+
 ## Translations
 
 A small open model turns Spanish and Portuguese into English. It makes real mistakes: "570 teddy bears" became
 "570 bear", and comfort toys became "nannies". So:
 
+- **Mongabay's Brazilian and Latin American editions are not translated.** Their terms do not allow derivative works, so
+  those stories stay in Portuguese or Spanish. Só Notícia Boa and Conexão Planeta publish no reuse terms that we could find.
 - A new translation is **not** shown on the TV, in the guide, in Today's 7 or on a share image. Those keep the original
   headline, marked "In Portuguese" or "In Spanish". The English is on the story page only, marked "Rough machine translation".
 - After review the English is shown as "Machine translation from Portuguese", with ", corrected" if anything was changed.
 - **The review and the corrections were done by an AI assistant, not by a native speaker.** Corrections are welcome in
   `pipeline/translation-fixes.json`.
 - `npm run review` lists what is waiting, and `npm run review -- ok <id>` marks a translation as read.
+
+## Corrections and removals
+
+A reader or publisher can use the "Correction or removal" issue form. To take a story down, add it to `data/removed.json`:
+
+```json
+{ "removed": [{ "url": "https://publisher.example/story", "date": "2026-12-22", "reason": "Asked by the publisher" }] }
+```
+
+`id` or `slug` work as well as `url`. At the next refresh the story, its page and its image are gone, and it does not return.
 
 ## Known limits
 
@@ -77,7 +93,8 @@ A small open model turns Spanish and Portuguese into English. It makes real mist
 - Two reports of one event stay separate when their headlines share few words.
 - Most feeds are in English, and North America is over-represented.
 - New Spanish and Portuguese stories stay in the original language until someone reviews them.
-- Checked in Chromium only, not yet in Safari or on a real phone.
+- Many summaries are missing: a feed gives none, or its first sentence is too long to show whole. The TV then shows the headline and the publisher.
+- Checked in Chromium and in WebKit, the engine of Safari, but not yet on a real phone.
 
 ## Run it in 3 steps
 
@@ -90,11 +107,11 @@ npm run serve     # http://127.0.0.1:4173/morning-box/
 ```
 
 Other commands: `npm run refresh` reads the feeds (the first run downloads the translation models into `.cache/`),
-`npm test` runs the tests, and `npm run check` tries the site in a real browser (once: `npx playwright install chromium`).
+`npm test` runs the tests, and `npm run check` and `npm run check:webkit` try the site in real browsers (once: `npx playwright install chromium webkit`).
 
 **Putting it online:** set *Settings > Pages > Source* to *GitHub Actions*. `.github/workflows/refresh.yml` does the
-rest and finds the addresses itself. For your own domain, add a repository variable called `SITE_URL`. Locally, set
-`SITE_URL` and `REPO_URL` in the environment or in `site/config.json`.
+rest. The addresses are in `site/config.json`. If you run your own copy, change them there, or set `SITE_URL` and
+`REPO_URL` as repository variables or in the environment.
 
 ## Credits and licences
 

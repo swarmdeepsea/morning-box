@@ -51,7 +51,8 @@ Stories stay for 60 days so their URLs keep working.
 | Story field | Meaning |
 | --- | --- |
 | `id`, `slug` | Stable for the life of the story. Use `slug` in URLs. |
-| `title`, `excerpt`, `url`, `source` | From the publisher's feed. Excerpt is 200 characters at most. |
+| `title`, `excerpt`, `url`, `source` | From the publisher's feed. Excerpt is whole sentences, 200 characters at most, and may be empty. |
+| `author` | Only when the feed names a person |
 | `published`, `addedAt`, `language` | ISO dates, language code (`en`, `es`, `pt`) |
 | `place`, `country`, `lat`, `lon` | Only if named in the title or excerpt, otherwise `null`. It is the place mentioned. |
 | `region`, `regionFrom` | `regionFrom: "story"` means from the place; `"source"` means the publisher's home region. |
@@ -65,6 +66,7 @@ Stories stay for 60 days so their URLs keep working.
 `data/today.json`: `{ date, rules, ids[], history }`, the seven channels of the day.
 `data/translations.json`: cache, so each story is translated once. `reviewed: true` means the text was read.
 
+`data/removed.json`: `{ removed: [{ url or id or slug, date, reason }] }`, stories taken down on request.
 `data/rejected.json`: `{ generatedAt, rejected[] }`, every rejection with its reasons.
 All text is plain text from outside sources: escape it when rendering.
 
