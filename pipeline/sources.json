@@ -198,15 +198,5 @@
     "mixed": true,
     "trust": "Non-profit network of local writers and translators across the world.",
     "robotsChecked": "2026-12-22"
-  },
-  {
-    "name": "Australian Geographic",
-    "url": "https://www.australiangeographic.com.au/feed/",
-    "homepage": "https://www.australiangeographic.com.au",
-    "region": "Oceania",
-    "language": "en",
-    "mixed": true,
-    "trust": "Established Australian nature and science magazine.",
-    "robotsChecked": "2026-12-22"
   }
 ]
