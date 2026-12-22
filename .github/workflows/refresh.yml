@@ -41,9 +41,16 @@ jobs:
           path: .cache/models
           key: models-${{ hashFiles('pipeline/translate.mjs', 'pipeline/marian.mjs') }}
       - run: npm run refresh
+      - id: pages
+        uses: actions/configure-pages@v6
+      - name: Update the counts and links in the README
+        run: npm run readme
+        env:
+          SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
       - name: Commit data if it changed
         run: |
-          git add data
+          git add data README.md
           if git diff --cached --quiet; then
             echo "No new stories"
             exit 0
@@ -59,8 +66,6 @@ jobs:
           path: .cache/og
           key: og-${{ github.run_id }}
           restore-keys: og-
-      - id: pages
-        uses: actions/configure-pages@v6
       - run: npm run build
         env:
           SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}

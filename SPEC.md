@@ -57,13 +57,13 @@ Stories stay for 60 days so their URLs keep working.
 | `region`, `regionFrom` | `regionFrom: "story"` means from the place; `"source"` means the publisher's home region. |
 | `topic` | kindness, nature, science, health, community or culture |
 | `checks[]` | `{ rule, label, pass, reason }` for the teletext page |
-| `translation` | `{ title, excerpt, from }`, English made by machine. The original stays in `title` and `excerpt`. |
+| `translation` | `{ title, excerpt, from, reviewed, corrected? }`, English made by machine. Shown on the TV only when `reviewed`. The original stays in `title` and `excerpt`. |
 | `alsoReportedBy[]` | Other outlets with the same event: `{ source, title, url, language }` |
 | `captions[]` | 2 or 3 captions from `captionsFor(story)` in `pipeline/build.mjs` |
 
 `grouped[]`: stories merged into another one. `slug` still has a page; `groupedInto` is the lead story.
-`data/today.json`: `{ date, ids[], history }`, the seven channels of the day.
-`data/translations.json`: cache, so each story is translated once.
+`data/today.json`: `{ date, rules, ids[], history }`, the seven channels of the day.
+`data/translations.json`: cache, so each story is translated once. `reviewed: true` means the text was read.
 
 `data/rejected.json`: `{ generatedAt, rejected[] }`, every rejection with its reasons.
 All text is plain text from outside sources: escape it when rendering.

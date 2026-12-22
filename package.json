@@ -15,7 +15,10 @@
     "serve": "node site/serve.mjs",
     "check": "node site/check.mjs",
     "test:pipeline": "node --test pipeline/test/*.test.mjs",
-    "test:site": "node --test site/test/*.test.mjs"
+    "test:site": "node --test site/test/*.test.mjs",
+    "review": "node pipeline/review.mjs",
+    "openers": "node pipeline/openers.mjs",
+    "readme": "node site/readme.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",
