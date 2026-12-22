@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/feed/",
+    "homepage": "https://www.goodnewsnetwork.org",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Dedicated good-news newsroom, publishing since 1997; articles name and link their own sources.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "The Optimist Daily",
+    "url": "https://www.optimistdaily.com/feed/",
+    "homepage": "https://www.optimistdaily.com",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Long-running solutions-news outlet; articles cite the study or organisation behind each story.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/rss.xml",
+    "homepage": "https://www.goodgoodgood.co",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Independent good-news publisher with bylined reporting and linked sources.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Nice News",
+    "url": "https://nicenews.com/feed/",
+    "homepage": "https://nicenews.com",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Edited positive-news site that credits the original reporting it draws on.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Sunny Skyz",
+    "url": "https://www.sunnyskyz.com/rss_tebow.php",
+    "homepage": "https://www.sunnyskyz.com",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Long-running good-news site about named people and local events. Its feed has titles only.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Happy Eco News",
+    "url": "https://happyeconews.com/feed/",
+    "homepage": "https://happyeconews.com",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Canadian outlet covering environmental wins with sources linked.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Reasons to be Cheerful",
+    "url": "https://reasonstobecheerful.world/feed/",
+    "homepage": "https://reasonstobecheerful.world",
+    "region": "North America",
+    "language": "en",
+    "mixed": false,
+    "trust": "Non-profit solutions-journalism magazine founded by David Byrne; original, bylined reporting.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Rewilding Europe",
+    "url": "https://rewildingeurope.com/feed/",
+    "homepage": "https://rewildingeurope.com",
+    "region": "Europe",
+    "language": "en",
+    "mixed": false,
+    "trust": "First-hand updates from the foundation running the rewilding projects it reports on.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "The Better India",
+    "url": "https://thebetterindia.com/rss",
+    "homepage": "https://thebetterindia.com",
+    "region": "Asia",
+    "language": "en",
+    "mixed": false,
+    "trust": "India-based outlet reporting on named changemakers since 2009.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Village Square",
+    "url": "https://villagesquare.in/feed/",
+    "homepage": "https://villagesquare.in",
+    "region": "Asia",
+    "language": "en",
+    "mixed": false,
+    "trust": "India-based reporting from rural communities, bylined and place-specific.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Mongabay India",
+    "url": "https://india.mongabay.com/feed/",
+    "homepage": "https://india.mongabay.com",
+    "region": "Asia",
+    "language": "en",
+    "mixed": true,
+    "trust": "India bureau of the non-profit conservation newsroom Mongabay.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Asian Scientist",
+    "url": "https://www.asianscientist.com/feed/",
+    "homepage": "https://www.asianscientist.com",
+    "region": "Asia",
+    "language": "en",
+    "mixed": true,
+    "trust": "Singapore-based science magazine; articles cite the published paper.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "How we made it in Africa",
+    "url": "https://www.howwemadeitinafrica.com/feed",
+    "homepage": "https://www.howwemadeitinafrica.com",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "South Africa-based site interviewing entrepreneurs across the continent.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Nigeria Health Watch",
+    "url": "https://nigeriahealthwatch.com/feed/",
+    "homepage": "https://nigeriahealthwatch.com",
+    "region": "Africa",
+    "language": "en",
+    "mixed": true,
+    "trust": "Abuja-based health journalism group known for solutions reporting.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Só Notícia Boa",
+    "url": "https://www.sonoticiaboa.com.br/feed",
+    "homepage": "https://www.sonoticiaboa.com.br",
+    "region": "Latin America",
+    "language": "pt",
+    "mixed": true,
+    "trust": "Brazilian good-news site run by journalists since 2011. Also prints service notices and celebrity items, so it is treated as mixed.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Conexão Planeta",
+    "url": "https://conexaoplaneta.com.br/feed/",
+    "homepage": "https://conexaoplaneta.com.br",
+    "region": "Latin America",
+    "language": "pt",
+    "mixed": true,
+    "trust": "Brazilian environment and social-impact outlet run by journalists.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Mongabay Brasil",
+    "url": "https://brasil.mongabay.com/feed/",
+    "homepage": "https://brasil.mongabay.com",
+    "region": "Latin America",
+    "language": "pt",
+    "mixed": true,
+    "trust": "Brazil bureau of the non-profit conservation newsroom Mongabay.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Mongabay Latam",
+    "url": "https://es.mongabay.com/feed/",
+    "homepage": "https://es.mongabay.com",
+    "region": "Latin America",
+    "language": "es",
+    "mixed": true,
+    "trust": "Spanish-language Latin America bureau of Mongabay.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Mongabay",
+    "url": "https://news.mongabay.com/feed/",
+    "homepage": "https://news.mongabay.com",
+    "region": "Global",
+    "language": "en",
+    "mixed": true,
+    "trust": "Non-profit conservation newsroom with reporters in many countries and a public corrections policy.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Global Voices",
+    "url": "https://globalvoices.org/feed/",
+    "homepage": "https://globalvoices.org",
+    "region": "Global",
+    "language": "en",
+    "mixed": true,
+    "trust": "Non-profit network of local writers and translators across the world.",
+    "robotsChecked": "2026-12-22"
+  },
+  {
+    "name": "Australian Geographic",
+    "url": "https://www.australiangeographic.com.au/feed/",
+    "homepage": "https://www.australiangeographic.com.au",
+    "region": "Oceania",
+    "language": "en",
+    "mixed": true,
+    "trust": "Established Australian nature and science magazine.",
+    "robotsChecked": "2026-12-22"
+  }
+]
