@@ -1,0 +1,105 @@
+import { after, before, test } from 'node:test';
+import assert from 'node:assert/strict';
+import { access, mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { build, channels, settings } from '../build.mjs';
+import { fitText, widthOf, wrap } from '../og.mjs';
+import { esc, languageNote, pictureHtml } from '../src/screen.js';
+
+const read = async (f) => JSON.parse(await readFile(new URL(`../../data/${f}`, import.meta.url), 'utf8'));
+const site = { url: 'https://example.org/morning-box/', repo: 'https://github.com/example/morning-box' };
+const data = await read('stories.json');
+let dir;
+before(async () => { dir = await mkdtemp(path.join(os.tmpdir(), 'morning-box-')); await build({ outDir: dir, site, og: false }); });
+after(() => rm(dir, { recursive: true, force: true }));
+const page = (f) => readFile(path.join(dir, f), 'utf8');
+const exists = (f) => access(path.join(dir, f)).then(() => true, () => false);
+
+test('slugs: every story has its own safe address and page', async () => {
+  const slugs = [...data.stories, ...data.grouped].map((s) => s.slug);
+  assert.equal(new Set(slugs).size, slugs.length);
+  for (const slug of slugs) {
+    assert.match(slug, /^[a-z0-9]+(-[a-z0-9]+)*$/);
+    assert.ok(await exists(`s/${slug}/index.html`), slug);
+  }
+});
+
+test('slugs: a merged story keeps its old address and shows the lead story', async () => {
+  for (const g of data.grouped) {
+    const lead = data.stories.find((s) => s.id === g.groupedInto), html = await page(`s/${g.slug}/index.html`);
+    assert.ok(html.includes(`<link rel="canonical" href="${site.url}s/${lead.slug}/">`));
+    assert.ok(html.includes(esc(g.url)), 'links to the merged outlet');
+  }
+});
+
+test('story pages read without JavaScript and link to the source', async () => {
+  for (const s of data.stories) {
+    const html = (await page(`s/${s.slug}/index.html`)).replace(/<script[\s\S]*?<\/script>/g, '');
+    const main = html.slice(html.indexOf('<main'));
+    assert.ok(main.includes(esc(s.title)), `original title: ${s.title}`);
+    assert.ok(main.includes(`href="${esc(s.url)}"`));
+    if (s.translation) assert.ok(main.includes(`${languageNote(s)}</p>`) && main.includes(esc(s.translation.title)));
+    assert.ok(html.includes(`<meta property="og:image" content="${site.url}og/${s.slug}.jpg">`));
+  }
+});
+
+test('all links inside the site are relative and lead to a real file', async () => {
+  const files = (await readdir(dir, { recursive: true })).filter((f) => f.endsWith('.html'));
+  assert.ok(files.length > 150);
+  const missing = new Set();
+  for (const f of files) {
+    const html = await page(f);
+    for (const [, url] of html.matchAll(/(?:href|src|srcset)="([^"]*)"/g)) {
+      if (/^(https?:|#)/.test(url)) continue;
+      assert.ok(!url.startsWith('/'), `${f}: ${url} would break under a subpath`);
+      const to = path.join(path.dirname(f), url.split('#')[0]);
+      if (!(await exists(url.split('#')[0].endsWith('/') || url.startsWith('#') ? path.join(to, 'index.html') : to))) missing.add(`${f}: ${url}`);
+    }
+  }
+  assert.deepEqual([...missing], []);
+});
+
+test('nothing is loaded from another site', async () => {
+  for (const f of ['index.html', 'how/index.html', 'cutting-room/index.html', `s/${data.stories[0].slug}/index.html`]) {
+    const html = await page(f);
+    assert.doesNotMatch(html, /<(script|img|source|iframe|video)[^>]+(src|srcset)="https?:/);
+    assert.doesNotMatch(html, /<link[^>]+rel="(stylesheet|preload|icon)"[^>]+href="https?:/);
+  }
+  assert.doesNotMatch(await page('styles.css'), /url\(["']?https?:/);
+  assert.doesNotMatch((await page('app.js')) + (await page('screen.js')), /https?:\/\/|document\.cookie/);
+});
+
+test('channel order: today first, then every other story once', async () => {
+  const today = await read('today.json'), { today: seven, all } = channels(data.stories, today.ids);
+  assert.equal(seven.length, 7);
+  assert.deepEqual(all.slice(0, 7).map((s) => s.id), today.ids);
+  assert.equal(new Set(all.map((s) => s.id)).size, data.stories.length);
+});
+
+test('cutting-room floor leaves out items that were only too old', async () => {
+  const { rejected } = await read('rejected.json'), html = await page('cutting-room/index.html');
+  const old = rejected.filter((r) => r.reasons.every((x) => x.rule === 'fresh'));
+  assert.equal((html.match(/class="cut"/g) ?? []).length, rejected.length - old.length);
+});
+
+test('settings: environment first, then what GitHub knows, and nothing invented', async () => {
+  assert.deepEqual(await settings({ SITE_URL: 'https://a.b/c', REPO_URL: 'https://github.com/x/y/' }), { url: 'https://a.b/c/', repo: 'https://github.com/x/y' });
+  assert.equal((await settings({ GITHUB_REPOSITORY: 'x/y' })).repo, 'https://github.com/x/y');
+  await assert.rejects(settings({ SITE_URL: 'javascript:alert(1)' }));
+});
+
+test('text from feeds is escaped', () => {
+  const s = { ...data.stories[0], captions: ['<img src=x onerror=alert(1)>', 'b'], source: '"><script>' };
+  assert.doesNotMatch(pictureHtml(s, 1, ''), /<img src=x|<script>/);
+});
+
+test('share images: every headline fits its screen', () => {
+  const box = { width: 540, height: 279, max: 54, notch: { width: 124, height: 96 } };
+  for (const s of data.stories) {
+    const { size, lines, lead } = fitText(s.translation?.title ?? s.title, box);
+    assert.ok(size > 20 && lines.length * size * lead <= box.height, s.title);
+    assert.ok(lines.every((l) => widthOf(l, size) <= box.width), s.title);
+  }
+  assert.deepEqual(wrap('São Paulo amanhece', 10, () => 60), ['São Paulo', 'amanhece']);
+});

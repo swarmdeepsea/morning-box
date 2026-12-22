@@ -1,0 +1,6 @@
+/* Every caption at once: used for prefers-reduced-motion and when there is no JavaScript. */
+.captions { display: flex; flex-direction: column; gap: 2cqw; overflow-y: auto; }
+.caption, .caption.headline { position: static; opacity: 1; visibility: visible; transform: none; overflow: visible; flex: none; display: block; font-size: max(14px, 4.4cqw); }
+.caption.headline { font-size: max(16px, min(calc(var(--fs) * 0.72cqw), 6cqw)); }
+.caption .prop { width: 17cqw; }
+.ticks { visibility: hidden; }

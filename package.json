@@ -9,8 +9,10 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test pipeline/test/*.test.mjs",
-    "refresh": "node pipeline/build.mjs"
+    "test": "node --test pipeline/test/*.test.mjs site/test/*.test.mjs",
+    "refresh": "node pipeline/build.mjs",
+    "build": "node site/build.mjs",
+    "serve": "node site/serve.mjs"
   },
   "dependencies": {
     "@huggingface/transformers": "^4.3.2",

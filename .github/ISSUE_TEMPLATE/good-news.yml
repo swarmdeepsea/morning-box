@@ -1,0 +1,32 @@
+name: Send in good news
+description: Tell us about something good that really happened.
+title: "Good news: "
+labels: ["good news"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please send a story that has already been reported somewhere we can link to.
+        A good story says who did what, and where. We check every suggestion against the same rules as the feeds.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the story
+      description: The original article or announcement, not a social media repost.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where did it happen?
+      description: Town, region or country.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it good?
+      description: One or two sentences in your own words.
+    validations:
+      required: true
