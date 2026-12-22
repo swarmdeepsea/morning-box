@@ -26,7 +26,7 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-22, 14:32 UTC there were **144 stories** from 24 of 27 feeds on the TV, and **498 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-22, 14:42 UTC there were **143 stories** from 24 of 27 feeds on the TV, and **499 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
@@ -38,8 +38,8 @@ At the refresh of 2026-12-22, 14:32 UTC there were **144 stories** from 24 of 27
 | Not a promotion | Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done. | 22 |
 | One story, not a list | One story, not a list, podcast or newsletter. | 48 |
 | Not about harm | Not mainly about death, war, crime or abuse. | 24 |
-| Something went right | The headline says that something went right. | 230 |
-| A real event | It says who or where, and what happened. No opinion or plans in general. | 288 |
+| Something went right | The headline says that something went right. | 231 |
+| A real event | It says who or where, and what happened. No opinion or plans in general. | 289 |
 
 30 stories are in Spanish or Portuguese: 24 translations reviewed (23 of them corrected), 6 shown in the original.
 <!-- counts:end -->
