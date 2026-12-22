@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:42:32.416Z",
+ "generatedAt": "2026-12-22T15:05:34.630Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -647,7 +647,15 @@
     "from": "pt",
     "reviewed": true,
     "corrected": true
-   }
+   },
+   "alsoReportedBy": [
+    {
+     "source": "Conexão Planeta",
+     "title": "Brigadista florestal: Senado aprova projeto que regulamenta profissão; só falta a sanção presidencial",
+     "url": "https://conexaoplaneta.com.br/blog/brigadista-florestal-senado-aprova-projeto-que-regulamenta-profissao-so-falta-a-sancao-presidencial/",
+     "language": "pt"
+    }
+   ]
   },
   {
    "id": "27c4da0cc707",
@@ -12554,6 +12562,94 @@
   }
  ],
  "grouped": [
+  {
+   "id": "5f5d08aee600",
+   "slug": "brigadista-florestal-senado-aprova-projeto-que-regulamenta-profissao-5f5d08",
+   "title": "Brigadista florestal: Senado aprova projeto que regulamenta profissão; só falta a sanção presidencial",
+   "excerpt": "O reconhecimento definitivo dos profissionais que atuam na prevenção e no combate a incêndios florestais está por um triz.",
+   "url": "https://conexaoplaneta.com.br/blog/brigadista-florestal-senado-aprova-projeto-que-regulamenta-profissao-so-falta-a-sancao-presidencial/",
+   "source": "Conexão Planeta",
+   "author": "Mônica Nunes",
+   "published": "2026-12-22T14:53:30.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"aprova\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Senado\") and what happened (\"aprova\")"
+    }
+   ],
+   "addedAt": "2026-12-22T15:05:23.816Z",
+   "translation": {
+    "title": "Forest Brigade: Senate approves project regulating profession; only presidential sanction missing",
+    "excerpt": "The definitive recognition of professionals who work in forest fire prevention and control is by a slash.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "groupedInto": "7d34d917b945"
+  },
   {
    "id": "6000cd49d38e",
    "slug": "bilionaria-mackenzie-scott-faz-doacao-de-r-6-1-bilhoes-para-combater-6000cd",
