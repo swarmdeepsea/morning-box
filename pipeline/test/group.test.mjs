@@ -34,3 +34,13 @@ test('different events stay apart, and so do reports more than 5 days apart', ()
   const elephants = [at('Elephants Using Medicinal Plants on Kenya’s Mount Elgon May Treat Illness and Dose Their Calves, Local Experts Say', 'Happy Eco News', 8), at('In the Peruvian Andes, women farmers protect medicinal plants from mining', 'Mongabay', 9)];
   assert.equal(groupStories([...others.filter((o) => !/medicinal/i.test(o.title)), ...elephants]).stories.filter((s) => /medicinal/i.test(s.title)).length, 2);
 });
+
+test('a bill’s votes in the Chamber and in the Senate stay two stories, even if they were grouped before', () => {
+  const chamber = at('Brigadista florestal: projeto que regulamenta profissão é aprovado na Câmara dos Deputados', 'Conexão Planeta', 11, { language: 'pt', published: '2026-12-18T15:54:24.000Z', translation: { title: 'Forest firefighters: bill regulating the profession is approved in the Chamber of Deputies', excerpt: '', from: 'pt' } });
+  const senate = at('Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula', 'Só Notícia Boa', 12, { language: 'pt', published: '2026-12-22T10:00:00.000Z', translation: { title: 'Senate approves regulation of the forest firefighter profession; bill goes to Lula for signature', excerpt: '', from: 'pt' } });
+  for (const pair of [[chamber, senate], [{ ...chamber, alsoReportedBy: [{ source: senate.source, title: senate.title, url: senate.url, language: 'pt' }] }, { ...senate, groupedInto: chamber.id }]]) {
+    const { stories, grouped } = groupStories([...others, ...pair]);
+    assert.equal(grouped.length, 0);
+    assert.deepEqual(stories.filter((s) => ['id11', 'id12'].includes(s.id)).map((s) => s.alsoReportedBy), [undefined, undefined]);
+  }
+});

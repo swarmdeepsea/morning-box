@@ -29,6 +29,14 @@ export function sameEvent(a, b, weight) {
   return shared.filter((w) => weight(w) > 2.8).length >= 2 && (inTitles >= 0.42 || (inTitles >= 0.24 && all.length >= 5));
 }
 
+// A bill's votes in two houses are two events, however alike the reports are.
+const HOUSES = [/\b(?:C[âa]mara|Chamber of Deputies|House of (?:Representatives|Commons)|lower house)\b/iu, /\b(?:Senado|Senate|upper house|House of Lords)(?![\p{L}])/iu];
+const housesOf = (s) => HOUSES.map((re) => re.test(s.title) || re.test(s.translation?.title ?? ''));
+export function differentVotes(a, b) {
+  const [x, y] = [housesOf(a), housesOf(b)];
+  return (x[0] && !x[1] && y[1] && !y[0]) || (x[1] && !x[0] && y[0] && !y[1]);
+}
+
 /**
  * Returns { stories, grouped }. `grouped` holds the stories folded into another one, so their old
  * addresses keep working: each has `groupedInto`, the id of the story shown instead.
@@ -38,9 +46,11 @@ export function groupStories(all) {
   const weight = weigher(index);
   const parent = new Map(all.map((s) => [s.id, s.id]));
   const root = (id) => { while (parent.get(id) !== id) id = parent.get(id); return id; };
-  for (const s of all) if (s.groupedInto && parent.has(s.groupedInto)) parent.set(root(s.id), root(s.groupedInto)); // once grouped, always grouped
+  const members = (id) => all.filter((s) => root(s.id) === root(id));
+  const unite = (a, b) => { if (!members(a).some((x) => members(b).some((y) => differentVotes(x, y)))) parent.set(root(a), root(b)); };
+  for (const s of all) if (s.groupedInto && parent.has(s.groupedInto)) unite(s.id, s.groupedInto); // once grouped, always grouped
   for (let i = 0; i < index.length; i++) for (let j = i + 1; j < index.length; j++) {
-    if (root(index[i].story.id) !== root(index[j].story.id) && sameEvent(index[i], index[j], weight)) parent.set(root(index[i].story.id), root(index[j].story.id));
+    if (root(index[i].story.id) !== root(index[j].story.id) && sameEvent(index[i], index[j], weight)) unite(index[i].story.id, index[j].story.id);
   }
   const groups = new Map();
   for (const s of all) groups.set(root(s.id), [...(groups.get(root(s.id)) ?? []), s]);
