@@ -178,7 +178,7 @@ export function howPage({ site, data, rules, ruleText }) {
   const base = '../';
   const when = `${longDate(data.generatedAt)}, ${data.generatedAt.slice(11, 16)} UTC`;
   const good = data.feeds.filter((f) => f.ok).length;
-  const body = `${head(base, 'How it works', 'A script reads news feeds, a set of plain rules picks the stories, and this page is rebuilt from the result. Nobody is paid to be here.')}
+  const body = `${head(base, 'How it works', 'A script reads news feeds, a set of plain rules picks the stories, and this page is rebuilt from the result. No outlet pays to be here.')}
 <main class="wrap"><div class="prose">
 <h2>Every three hours</h2><p>The script reads ${data.feeds.length} public feeds. We keep only the title, the short summary from the feed and the link. The article stays with its publisher, and so do its photos.</p>
 <p>Last refresh: <b>${when}</b>. ${good} of ${data.feeds.length} feeds answered.</p>

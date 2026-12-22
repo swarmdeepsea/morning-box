@@ -4,6 +4,11 @@ Read SPEC.md first: concept, hard rules, data fields, task queue.
 
 - `npm test`, `npm run refresh` (live; about 30 s when the box is empty, faster after)
 - `pipeline/fetch.mjs` feeds to stories; `gazetteer.mjs` places; `filter.mjs` rules; `build.mjs` merge, balance, write
+- `pipeline/translate.mjs` Spanish and Portuguese to English on this machine; `translation-fixes.json` holds corrected translations by story id (`null` = show the original); `group.mjs` one event, one story; `today.mjs` Today's 7
+- `npm run build` writes `dist/`; `npm run serve` shows it under a subpath; `npm run check` tries everything in a real browser
+- `site/src/screen.js` draws the TV screen for both the build and the browser; `templates.mjs` pages; `og.mjs` share images (raise `VERSION` when the design changes)
+- `site/config.json` or the environment: `SITE_URL` (needed for share images) and `REPO_URL` (needed for the "Send in good news" form)
+- `site/art/` are copies. Never edit the originals. Sizes come from `layout.json`.
 - `sources.json`: `mixed: true` means the feed also carries ordinary news, so a headline must show a good outcome
 - Accepted stories are never re-filtered. To apply changed rules to everything, delete `data/*.json` and refresh.
 - Changing a rule: add the real headline that prompted it to `pipeline/test/filter.test.mjs`

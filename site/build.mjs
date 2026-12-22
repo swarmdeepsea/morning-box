@@ -67,7 +67,7 @@ function layoutCss(sc) {
     return `--ratio: ${ratio}; ${pc({ sx: s.x, sy: s.y, sw: s.width, sh: s.height, kx: k.x, ky: k.y, kw: k.width, kh: k.height, tx: t.x, ty: t.y, tw: t.width, th: t.height })}`;
   };
   // Between phone and desktop shapes the wide scene is enlarged and centred on the set.
-  return `:root { ${vars(sc.desktop)}; --stage: 178vw; --stage-w: 178vw; --label: 0.0135; --shift: -38.4vw; --tt: 4.4cqw; }
+  return `:root { ${vars(sc.desktop)}; --stage: 178vw; --stage-w: 178vw; --label: 0.0145; --shift: -38.4vw; --tt: 4.4cqw; }
 @media (max-aspect-ratio: 17/25) { :root { ${vars(sc['mobile-tall'])}; --stage: 100%; --stage-w: 100vw; --label: 0.05; --shift: 0; --tt: 5.6cqw; } }
 @media (min-aspect-ratio: 4/3) { :root { --stage-w: max(100vw, 177.8svh); } }`;
 }

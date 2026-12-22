@@ -38,12 +38,13 @@ A box is ticked only when the live site does it. T01 supplies the data for sever
 ## Hard rules
 - Real stories only. No sample, mock or invented stories anywhere, including in data files.
 - Never copy article bodies or publisher images. Title, short feed summary and link only.
-- Dependencies: `fast-xml-parser` only for the pipeline. Tests use `node:test`.
+- Dependencies: `fast-xml-parser` and `@huggingface/transformers` (translation) for the pipeline; `@resvg/resvg-js` and `sharp` for
+  share images; `playwright` for browser checks only. Nothing is loaded from other sites at runtime.
 - No GitHub repo creation, push, deploy or posting without the owner's say-so.
 - If a step fails twice, stop that step and report it. No invented workarounds.
 
 ## Data
-`data/stories.json`: `{ generatedAt, feeds[], stories[] }`. The first 12 stories are the balanced
+`data/stories.json`: `{ generatedAt, feeds[], stories[], grouped[] }`. The first 12 stories are the balanced
 opening line-up (at most 2 per source, 4+ regions when available); the rest are newest first.
 Stories stay for 60 days so their URLs keep working.
 
@@ -56,7 +57,13 @@ Stories stay for 60 days so their URLs keep working.
 | `region`, `regionFrom` | `regionFrom: "story"` means from the place; `"source"` means the publisher's home region. |
 | `topic` | kindness, nature, science, health, community or culture |
 | `checks[]` | `{ rule, label, pass, reason }` for the teletext page |
-| `captions[]` | 3 captions from `captionsFor(story)` in `pipeline/build.mjs` |
+| `translation` | `{ title, excerpt, from }`, English made by machine. The original stays in `title` and `excerpt`. |
+| `alsoReportedBy[]` | Other outlets with the same event: `{ source, title, url, language }` |
+| `captions[]` | 2 or 3 captions from `captionsFor(story)` in `pipeline/build.mjs` |
+
+`grouped[]`: stories merged into another one. `slug` still has a page; `groupedInto` is the lead story.
+`data/today.json`: `{ date, ids[], history }`, the seven channels of the day.
+`data/translations.json`: cache, so each story is translated once.
 
 `data/rejected.json`: `{ generatedAt, rejected[] }`, every rejection with its reasons.
 All text is plain text from outside sources: escape it when rendering.

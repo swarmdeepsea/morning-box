@@ -24,7 +24,7 @@ export function pictureHtml(s, channel, base) {
   const note = languageNote(s);
   return `<div class="osd"><span class="osd-ch">CH ${String(channel).padStart(2, '0')}</span><span class="osd-place">${esc(placeOf(s) || TOPICS[s.topic])}</span><span class="ticks" aria-hidden="true">${s.captions.map((_, i) => `<i${i ? '' : ' class="now"'}></i>`).join('')}</span></div>
 <ol class="captions"${lang(s)}>${s.captions.map((c, i) =>
-    `<li class="caption${i ? '' : ' on'}${i ? ' said' : ' headline'}" style="--fs:${typeSize(c.length, i ? 4600 : 3900, i ? 8 : 9.6)}">${i ? '' : `<img class="prop" src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512">`}<span>${esc(c)}</span></li>`).join('')}</ol>
+    `<li class="caption${i ? '' : ' on'}${i ? ' said' : ' headline'}" style="--fs:${typeSize(c.length, i ? 4600 : c.length > 80 ? 3900 : 3400, i ? 8 : 9.6)}">${i ? '' : `<img class="prop" draggable="false" src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512">`}<span>${esc(c)}</span></li>`).join('')}</ol>
 <div class="foot"><span class="foot-note">${esc(note || s.source)}</span></div>`;
 }
 
