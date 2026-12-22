@@ -15,12 +15,13 @@
 // Only stories with a summary of 40 characters or more take part. At most 2 of the seven are shown in another language.
 // Seven are then taken from the top, spread over regions, sources and topics. A story under 4 points gets in only
 // if the day is too thin without it, and nothing repeats within 14 days while there are others.
+// The best African and the best Asian story of the last 14 days get a place first, but only with 4 points or more.
 // The opener is the best one in which a person or an animal does something.
 import { createHash } from 'node:crypto';
 import { words } from './fetch.mjs';
 
 export const SEVEN = 7;
-const RULES = 5, MIN_SUMMARY = 40, MAX_ORIGINALS = 2; // raise when the scoring changes, so that today is chosen again
+const RULES = 6, MIN_SUMMARY = 40, MAX_ORIGINALS = 2; // raise when the scoring changes, so that today is chosen again
 const KEEP_DAYS = 14;
 const luck = (date, id) => createHash('sha256').update(`${date}:${id}`).digest('hex');
 
@@ -65,6 +66,11 @@ export function chooseToday(stories, date, avoid = new Set()) {
     .sort((a, b) => b.score - a.score || luck(date, a.s.id).localeCompare(luck(date, b.s.id)));
   const picked = [];
   const count = (key, value) => picked.filter(({ s }) => s[key] === value).length;
+  for (const region of ['Africa', 'Asia']) {
+    const best = pool.find(({ s, score }) => s.region === region && score >= GOOD && (Date.parse(`${date}T23:59:59Z`) - Date.parse(s.published)) / 864e5 <= 14
+      && !count('source', s.source) && !(isOriginal(s) && picked.some((p) => isOriginal(p.s))));
+    if (best) picked.push(best);
+  }
   // Strict first, then looser, so a thin day still gets seven. Never more than 2 from one source.
   for (const [perRegion, perSource, perTopic, least] of [[1, 1, 2, GOOD], [1, 1, 7, GOOD], [2, 1, 3, GOOD], [2, 2, 7, GOOD], [3, 2, 7, -50], [7, 2, 7, -Infinity]]) {
     for (const p of pool) {

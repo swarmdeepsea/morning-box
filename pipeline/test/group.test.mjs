@@ -44,3 +44,12 @@ test('a bill’s votes in the Chamber and in the Senate stay two stories, even i
     assert.deepEqual(stories.filter((s) => ['id11', 'id12'].includes(s.id)).map((s) => s.alsoReportedBy), [undefined, undefined]);
   }
 });
+
+test('one snowplow driver, one story: the same figure in both headlines', () => {
+  const at = (title, source, id) => ({ id, title, source, url: `https://x.test/${id}`, excerpt: '', language: 'en', published: '2026-12-15T13:00:00.000Z' });
+  const a = at('Snowplow Driver Clears 50 Miles Through Blizzard to Get Newborn Baby to Hospital', 'Sunny Skyz', 'a');
+  const b = at('Off-Duty Plow Driver Leads Ambulance Carrying Newborn 50 Miles Through Idaho Snowstorm (WATCH)', 'Good News Network', 'b');
+  const rest = items.filter((s) => !/plow/i.test(s.title));
+  const out = groupStories([...rest, a, b]);
+  assert.equal(out.grouped.filter((s) => s.id === 'a' || s.id === 'b').length, 1);
+});

@@ -18,6 +18,9 @@ function weigher(stories) {
   return (w) => Math.log((stories.length + 20) / (seen.get(w) ?? 1));
 }
 
+// "50 miles" in both headlines: a figure two outlets share says a lot. Years and single digits do not.
+const figures = (title) => (title.match(/\d[\d.,]*/g) ?? []).map((n) => n.replace(/\D/g, '')).filter((n) => n.length > 1 && !/^(?:19|20)\d\d$/.test(n));
+
 export function sameEvent(a, b, weight) {
   if (a.story.source === b.story.source || Math.abs(Date.parse(a.story.published) - Date.parse(b.story.published)) > WINDOW) return false;
   const shared = [...a.title].filter((w) => b.title.has(w));
@@ -26,7 +29,9 @@ export function sameEvent(a, b, weight) {
   const inTitles = sum(shared) / Math.min(sum(a.title), sum(b.title));
   const all = [...a.words].filter((w) => b.words.has(w));
   // Two rare title words in common, and a good share of the shorter headline.
-  return shared.filter((w) => weight(w) > 2.8).length >= 2 && (inTitles >= 0.42 || (inTitles >= 0.24 && all.length >= 5));
+  const rare = shared.filter((w) => weight(w) > 2.8).length, theirs = figures(english(b.story).title);
+  if (rare >= 3 && figures(english(a.story).title).some((n) => theirs.includes(n))) return true;
+  return rare >= 2 && (inTitles >= 0.42 || (inTitles >= 0.24 && all.length >= 5));
 }
 
 // A bill's votes in two houses are two events, however alike the reports are.

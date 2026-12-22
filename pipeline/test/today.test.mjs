@@ -68,3 +68,15 @@ test('at most two of the seven are shown in another language', () => {
   const read = four.map((s) => ({ ...s, translation: { title: 'Residents rescue a dog', excerpt: 'Love for animals led residents to improvise a moving rescue.', from: 'pt', reviewed: true } }));
   assert.ok(chooseToday([...stories, ...read], D).filter((id) => id.startsWith('pt')).length > 2, 'reviewed translations are shown in English');
 });
+
+test('Africa and Asia get a place when a good recent story exists, and never by lowering the bar', () => {
+  const others = stories.filter((s) => s.region !== 'Africa' && s.region !== 'Asia');
+  const from = (region, extra) => say('Village opens a new library', { id: region, region, source: region, place: region, excerpt: 'The whole village came to see the doors open.', ...extra }); // 6 points or more
+  const both = [from('Africa'), from('Asia')];
+  assert.ok(both.every((s) => scoreOf(s, D).score >= 4));
+  const seven = chooseToday([...others, ...both], D);
+  assert.ok(seven.includes('Africa') && seven.includes('Asia'));
+  const weak = from('Africa', { title: 'The Return: a village library opens' });
+  assert.ok(scoreOf(weak, D).score < 4 && !chooseToday([...others, weak], D).includes('Africa'), 'too few points');
+  assert.ok(!chooseToday([...others, from('Africa', { published: '2026-12-01T08:00:00.000Z', topic: 'science' })], D).includes('Africa'), 'too old');
+});
