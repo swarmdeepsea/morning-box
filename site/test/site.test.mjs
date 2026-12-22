@@ -48,7 +48,7 @@ test('story pages read without JavaScript and link to the source', async () => {
 
 test('all links inside the site are relative and lead to a real file', async () => {
   const files = (await readdir(dir, { recursive: true })).filter((f) => f.endsWith('.html'));
-  assert.ok(files.length > 150);
+  assert.equal(files.length, data.stories.length + data.grouped.length + 3);
   const missing = new Set();
   for (const f of files) {
     const html = await page(f);
@@ -87,8 +87,38 @@ test('cutting-room floor leaves out items that were only too old', async () => {
 
 test('settings: environment first, then what GitHub knows, and nothing invented', async () => {
   assert.deepEqual(await settings({ SITE_URL: 'https://a.b/c', REPO_URL: 'https://github.com/x/y/' }), { url: 'https://a.b/c/', repo: 'https://github.com/x/y' });
-  assert.equal((await settings({ GITHUB_REPOSITORY: 'x/y' })).repo, 'https://github.com/x/y');
+  assert.deepEqual(await settings({ GITHUB_REPOSITORY: 'x/y' }), { url: 'https://swarmdeepsea.github.io/morning-box/', repo: 'https://github.com/swarmdeepsea/morning-box' });
   await assert.rejects(settings({ SITE_URL: 'javascript:alert(1)' }));
+});
+
+test('publishing: every page has absolute share tags, a canonical link and the source code link', async () => {
+  const pub = await mkdtemp(path.join(os.tmpdir(), 'morning-box-pub-')), live = await settings({});
+  try {
+    await build({ outDir: pub, site: live, og: false });
+    const files = (await readdir(pub, { recursive: true })).filter((f) => f.endsWith('.html'));
+    for (const f of files) {
+      const html = await readFile(path.join(pub, f), 'utf8');
+      assert.match(html, /<meta property="og:image" content="https:\/\/swarmdeepsea\.github\.io\/morning-box\/og\/[^"]+\.jpg">/, f);
+      assert.match(html, /<meta name="twitter:card" content="summary_large_image">/, f);
+      assert.match(html, /<link rel="canonical" href="https:\/\/swarmdeepsea\.github\.io\/morning-box\/[^"]*">/, f);
+      assert.ok(html.includes('<a href="https://github.com/swarmdeepsea/morning-box">Source code</a>'), f);
+    }
+  } finally { await rm(pub, { recursive: true, force: true }); }
+});
+
+test('the publisher is always named on the TV, and nobody is called the original source', async () => {
+  for (const s of data.stories) {
+    assert.ok(pictureHtml(s, 1, '').includes(`<span class="foot-source">${esc(s.source)}</span>`));
+    assert.ok(textHtml(s, 1).includes(`Read it at ${esc(s.source)}`));
+    if (s.author) assert.ok(textHtml(s, 1).includes(esc(s.author)));
+  }
+  for (const f of ['index.html', 'how/index.html', `s/${data.stories[0].slug}/index.html`]) assert.doesNotMatch(await page(f), /original (source|article)/i);
+  const how = await page('how/index.html');
+  assert.ok(how.includes('About and corrections') && how.includes('template=corrections.yml'));
+});
+
+test('no email address from a feed is published', async () => {
+  for (const f of ['index.html', 'stories.json', 'cutting-room/index.html', 'how/index.html']) assert.doesNotMatch(await page(f), /[\w.+-]+@[\w-]+\.\w+/, f);
 });
 
 test('text from feeds is escaped', () => {

@@ -8,7 +8,7 @@ import sharp from 'sharp';
 import { esc, titleOf, placeOf, languageNote, TOPICS } from './src/screen.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-const VERSION = 4; // raise when the design changes, so every image is drawn again
+const VERSION = 5; // raise when the design changes, so every image is drawn again
 const W = 1200, H = 630;
 const INK = '#1E1B18', CREAM = '#FFF3DC';
 const LIT = { kindness: '#FFD166', nature: '#A9D6E5', science: '#FFE3A0', health: '#FFF3DC', community: '#9CC48F', culture: '#E8B78D' };
@@ -56,12 +56,15 @@ async function closeUp(layout) {
   const base = await sharp(full).extract(crop).resize(W, H).png().toBuffer();
   const s = L.screen;
   const px = { x: ((s.x / 100) * width - crop.left) * k, y: ((s.y / 100) * height - crop.top) * k, w: (s.width / 100) * width * k, h: (s.height / 100) * height * k };
-  return { base, px };
+  const label = txtLabel(((L.txt.x / 100) * width - crop.left) * k, ((L.txt.y / 100) * height - crop.top) * k, (L.txt.width / 100) * width * k);
+  return { base, px, label };
 }
+// The word on the green button, at the same share of the button as on the site.
+const txtLabel = (x, y, buttonWidth) => { const size = buttonWidth * 0.206; return `<text x="${x}" y="${y + size * 0.36}" text-anchor="middle" letter-spacing="${size * 0.05}" ${HEAD} font-size="${size}" fill="#FFFAF0">TXT</text>`; };
 const glass = (box, fill, r) => { const [x, y, w, h] = [box.x - 4, box.y - 4, box.w + 8, box.h + 8]; return `<defs><radialGradient id="g" cx=".4" cy=".3" r="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="${INK}" stop-opacity=".17"/></radialGradient></defs>
 <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="url(#g)"/>`; };
 
-async function storyImage(s, { base, px }) {
+async function storyImage(s, { base, px, label }) {
   const { x, y, w, h } = px, pad = 34, left = x + pad, width = w - pad * 2, prop = 118;
   const top = y + 82, room = h - 82 - 96;
   const { size, lines, lead } = fitText(titleOf(s), { width, height: room, max: 54, notch: { width: prop + 6, height: prop - 22 } });
@@ -73,18 +76,18 @@ async function storyImage(s, { base, px }) {
 <text x="${left}" y="${y + 52}" ${HEAD} font-size="27">Morning Box</text><text x="${x + w - pad}" y="${y + 51}" text-anchor="end" ${TEXT} font-size="20">poidh #1627</text>
 ${text}
 <text x="${left}" y="${y + h - 55}" ${TEXT} font-size="25">${esc(cut(upper, 25, width))}</text>
-<text x="${left}" y="${y + h - 26}" ${TEXT} font-size="21">${esc(cut(lower, 21, width))}</text></g>`;
+<text x="${left}" y="${y + h - 26}" ${TEXT} font-size="21">${esc(cut(lower, 21, width))}</text></g>${label}`;
   const art = await sharp(path.join(here, `art/${s.topic}.webp`)).resize(prop, prop).toBuffer();
   return jpeg(base, [{ input: draw(svg), left: 0, top: 0 }, { input: art, left: Math.round(x + w - pad - prop + 10), top: Math.round(top - 16) }]);
 }
 
 async function homeImage(layout) {
-  const s = layout["og-base"].screen;
+  const { screen: s, txt: b } = layout['og-base'];
   const px = { x: (s.x / 100) * W, y: (s.y / 100) * H, w: (s.width / 100) * W, h: (s.height / 100) * H };
   const cx = px.x + px.w / 2, cy = px.y + 62, tx = 740;
   const line = (t, y, size, font) => `<text x="${tx}" y="${y}" ${font} font-size="${size}">${t}</text>`;
   const svg = `${glass(px, '#FFD166', 24)}<circle cx="${cx}" cy="${cy}" r="38" fill="#E4572E" opacity=".2"/><circle cx="${cx}" cy="${cy}" r="25" fill="#E4572E"/>
-<g fill="${INK}"><g text-anchor="middle" ${HEAD} font-size="56"><text x="${cx}" y="${px.y + 158}">Good news</text><text x="${cx}" y="${px.y + 218}">is on.</text></g>${line('Morning', 142, 108, HEAD)}${line('Box', 242, 108, HEAD)}${line('Only good things.', 302, 35, TEXT)}${line('Real stories, linked', 345, 35, TEXT)}${line('to the source.', 388, 35, TEXT)}${line('poidh bounty #1627', 440, 26, TEXT)}</g>`;
+<g fill="${INK}"><g text-anchor="middle" ${HEAD} font-size="56"><text x="${cx}" y="${px.y + 158}">Good news</text><text x="${cx}" y="${px.y + 218}">is on.</text></g>${line('Morning', 142, 108, HEAD)}${line('Box', 242, 108, HEAD)}${line('Only good things.', 302, 35, TEXT)}${line('Real stories, linked', 345, 35, TEXT)}${line('to the source.', 388, 35, TEXT)}${line('poidh bounty #1627', 440, 26, TEXT)}</g>${txtLabel((b.x / 100) * W, (b.y / 100) * H, (b.width / 100) * W)}`;
   return jpeg(path.join(here, 'art/og-base.png'), [{ input: draw(svg), left: 0, top: 0 }]);
 }
 

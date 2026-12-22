@@ -14,6 +14,7 @@
     "build": "node site/build.mjs",
     "serve": "node site/serve.mjs",
     "check": "node site/check.mjs",
+    "check:webkit": "node site/check.mjs webkit",
     "test:pipeline": "node --test pipeline/test/*.test.mjs",
     "test:site": "node --test site/test/*.test.mjs",
     "review": "node pipeline/review.mjs",

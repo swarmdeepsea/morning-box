@@ -12,10 +12,11 @@ const read = async (file) => JSON.parse(await readFile(path.join(root, file), 'u
 
 export const RULE_TEXT = {
   fresh: 'Published in the last 14 days when it was picked.',
-  'source-link': 'Links to the original article, and that page opened when we checked.',
+  'source-link': 'Links to the story at its publisher, and that page opened when we checked.',
   'not-duplicate': 'No other story has the same link or headline. The same event from several outlets becomes one story.',
   'no-bait': 'No “you won’t believe” and no shouting.',
   'no-advert': 'No sponsored posts, sales or appeals for money.',
+  'no-promo': 'Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done.',
   'no-roundup': 'One story, not a list, podcast or newsletter.',
   'no-harm': 'Not mainly about death, war, crime or abuse.',
   'good-outcome': 'The headline says that something went right.',

@@ -4,3 +4,4 @@
 .caption.headline { font-size: max(16px, min(calc(var(--fs) * 0.72cqw), 6cqw)); }
 .caption .prop { width: 17cqw; }
 .ticks { visibility: hidden; }
+.pause { display: none; }

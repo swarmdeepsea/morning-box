@@ -11,12 +11,21 @@ const store = {
   set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* not remembered, that is all */ } },
 };
 
+// Stories kept for later, by id. Only in this browser.
+const SAVED = 'morning-box:saved';
+const saved = new Set([store.get(SAVED) ?? []].flat());
+function toggleSaved(id) {
+  if (!saved.delete(id)) saved.add(id);
+  store.set(SAVED, [...saved]);
+  dispatchEvent(new Event('saved'));
+}
+
 function startTv(tv) {
   const boot = JSON.parse($('#tv-data').textContent);
   const base = boot.base;
   const screen = $('.screen', tv), picture = $('.picture', tv), text = $('.text', tv), end = $('.ending', tv);
   const knob = $('.knob', tv), knobArt = $('.knob img', tv), txt = $('.txt', tv), live = $('#tv-live');
-  const state = { list: boot.stories, at: 0, mode: boot.mode, caption: 0, timer: 0, turn: 0, textOn: false, ended: false };
+  const state = { list: boot.stories, at: 0, mode: boot.mode, caption: 0, timer: 0, turn: 0, textOn: false, ended: false, paused: false };
   const dayKey = `morning-box:${boot.date}`;
   const watched = new Set((store.get(dayKey) ?? []).filter((id) => boot.stories.some((s) => s.id === id)));
   const story = () => state.list[state.at];
@@ -42,16 +51,27 @@ function startTv(tv) {
     const last = n >= story().captions.length - 1;
     if (last) markWatched();
     screen.classList.toggle('resting', last);
-    if (!last && !still.matches) state.timer = setTimeout(tick, CAPTION_MS);
+    if (!last && !still.matches && !state.paused) state.timer = setTimeout(tick, CAPTION_MS);
   }
   function tick() {
     if (state.textOn || document.hidden) { state.timer = setTimeout(tick, 600); return; }
     showCaption(state.caption + 1);
   }
 
+  const pause = $('.pause', tv);
+  pause.addEventListener('click', () => {
+    state.paused = !state.paused;
+    screen.classList.toggle('paused', state.paused);
+    pause.classList.toggle('on', state.paused);
+    $('span', pause).textContent = state.paused ? 'Play' : 'Pause';
+    clearTimeout(state.timer);
+    if (state.paused || state.ended) return;
+    showCaption(state.caption >= story().captions.length - 1 ? 0 : state.caption); // at the end, play starts again
+  });
+
   // --- the morning count
   function markWatched() {
-    if (state.mode !== 'today' || state.ended) return;
+    if (state.mode === 'story' || state.ended || !boot.stories.some((s) => s.id === story().id)) return;
     watched.add(story().id);
     store.set(dayKey, [...watched]);
     drawCount();
@@ -87,12 +107,15 @@ function startTv(tv) {
     text.innerHTML = textHtml(s, ch);
     const read = $('.read', tv);
     if (read) { read.href = state.mode === 'story' ? '#story' : `${base}s/${s.slug}/`; read.textContent = 'Read this story'; }
+    drawSave();
     live.textContent = `Channel ${ch}. ${s.captions.join(' ')}`;
     fit();
     showCaption(0);
     drawCount();
   }
   function showEnding() {
+    const { topic } = story();
+    for (const a of $$('.do', end)) a.hidden = a.dataset.topic !== topic;
     state.ended = true;
     clearTimeout(state.timer);
     setText(false);
@@ -102,6 +125,7 @@ function startTv(tv) {
     const read = $('.read', tv);
     read.href = '#guide';
     read.textContent = 'See TV Guide';
+    drawSave();
     live.textContent = $('.ending p', tv).textContent;
     drawCount();
   }
@@ -117,6 +141,29 @@ function startTv(tv) {
       picture.focus?.();
     } catch { location.hash = 'guide'; }
   }
+  async function surprise() {
+    try {
+      const here = state.mode === 'story' ? boot.stories[0].id : story().id;
+      const list = state.mode === 'all' ? state.list : await allStories();
+      const others = list.map((_, i) => i).filter((i) => list[i].id !== here);
+      const at = others[Math.floor(Math.random() * others.length)];
+      turnKnob(1); flash();
+      if (state.mode === 'story') { setTimeout(() => { location.href = `${base}s/${list[at].slug}/`; }, still.matches ? 0 : 240); return; }
+      if (state.textOn) setText(false);
+      Object.assign(state, { list, mode: 'all', at });
+      draw();
+    } catch { location.hash = 'guide'; }
+  }
+  $('.surprise', tv).addEventListener('click', surprise);
+
+  // --- saving
+  const saves = $$('.save');
+  function drawSave() {
+    const on = saved.has(story().id);
+    for (const b of saves) { b.disabled = state.ended; b.setAttribute('aria-pressed', String(on)); $('span', b).textContent = on ? 'Saved' : 'Save'; }
+  }
+  for (const b of saves) b.addEventListener('click', () => { toggleSaved(story().id); drawSave(); });
+
   function go(step) {
     if (state.mode === 'story') { // each story has its own page, so the text below always matches the TV
       turnKnob(step); flash();
@@ -152,7 +199,15 @@ function startTv(tv) {
     shown.scrollTop = 0;
     if (state.textOn) shown.focus({ preventScroll: true });
   }
-  const toggleText = () => { if (!state.ended) { click(); setText(!state.textOn); if (!state.textOn) txt.focus({ preventScroll: true }); } };
+  let cameFrom = null; // where the keyboard was before the text page opened
+  const toggleText = () => {
+    if (state.ended) return;
+    click();
+    if (!state.textOn) cameFrom = document.activeElement;
+    setText(!state.textOn);
+    if (state.textOn) return;
+    if (cameFrom && cameFrom !== document.body) cameFrom.focus({ preventScroll: true }); else document.activeElement?.blur();
+  };
   txt.addEventListener('click', toggleText);
   text.addEventListener('click', (e) => {
     const key = e.target.closest('[data-tt]')?.dataset.tt;
@@ -186,12 +241,14 @@ function startTv(tv) {
     if (Math.abs(dx) < 8 && Math.abs(dy) < 8 && !state.textOn && !state.ended && !e.target.closest('a,button')) showCaption((state.caption + 1) % story().captions.length);
   });
   addEventListener('keydown', (e) => {
-    if (e.altKey || e.ctrlKey || e.metaKey || e.target.closest?.('input,select,textarea')) return;
-    const onKnob = document.activeElement === knob;
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === 'Escape' && state.textOn) { toggleText(); e.preventDefault(); return; }
+    // Shortcuts belong to the page itself and the knob. On any other control the keys keep their usual meaning.
+    const onKnob = e.target === knob;
+    if (!onKnob && e.target.closest?.('a,button,input,select,textarea,summary,[contenteditable]')) return;
     if (e.key === 'ArrowRight' || (onKnob && e.key === 'ArrowUp')) go(1);
     else if (e.key === 'ArrowLeft' || (onKnob && e.key === 'ArrowDown')) go(-1);
     else if (e.key === 't' || e.key === 'T') toggleText();
-    else if (e.key === 'Escape' && state.textOn) toggleText();
     else return;
     e.preventDefault();
   });
@@ -231,6 +288,7 @@ function startTv(tv) {
   fit();
   showCaption(0);
   drawCount();
+  drawSave();
   tv.classList.add('ready');
 }
 
@@ -247,7 +305,8 @@ function snow(canvas) {
 function startGuide(guide) {
   const FIRST = 24;
   const rows = $$('.row', guide), more = $('.more', guide), count = $('.guide-count', guide), none = $('.guide-none', guide);
-  const pick = { topic: '', region: '' };
+  const pick = { topic: '', region: '' }, only = $('.saved-only', guide);
+  let mine = false;
   let open = false;
   const ages = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
   for (const t of $$('time[data-age]', guide)) {
@@ -255,7 +314,11 @@ function startGuide(guide) {
     t.textContent = hours < 1 ? 'just now' : hours < 24 ? ages.format(-Math.floor(hours), 'hour') : ages.format(-Math.floor(hours / 24), 'day');
   }
   function draw() {
-    const hits = rows.filter((r) => (!pick.topic || r.dataset.topic === pick.topic) && (!pick.region || r.dataset.region === pick.region));
+    const kept = rows.filter((r) => saved.has(r.dataset.id)).length;
+    only.textContent = `Saved (${kept})`;
+    only.setAttribute('aria-pressed', String(mine));
+    $('p', none).textContent = mine && !kept ? 'Nothing saved yet. Press Save under the TV and the story stays here, in this browser.' : 'Nothing here today. Try another topic or region.';
+    const hits = rows.filter((r) => (!mine || saved.has(r.dataset.id)) && (!pick.topic || r.dataset.topic === pick.topic) && (!pick.region || r.dataset.region === pick.region));
     const shown = new Set(open ? hits : hits.slice(0, FIRST));
     for (const r of rows) r.hidden = !shown.has(r);
     count.textContent = hits.length === rows.length ? `${rows.length} stories, newest first` : `${hits.length} of ${rows.length} stories`;
@@ -272,13 +335,22 @@ function startGuide(guide) {
       draw();
     });
   }
-  $('.guide-reset', guide).addEventListener('click', () => { for (const b of $$('[data-value=""]', guide)) b.click(); });
+  only.addEventListener('click', () => { mine = !mine; open = false; draw(); });
+  addEventListener('saved', draw);
+  // Fade the side of a filter row that has more to show.
+  for (const row of $$('.filters div', guide)) {
+    const edges = () => { row.classList.toggle('more-left', row.scrollLeft > 4); row.classList.toggle('more-right', row.scrollLeft + row.clientWidth < row.scrollWidth - 4); };
+    row.addEventListener('scroll', edges, { passive: true });
+    new ResizeObserver(edges).observe(row);
+  }
+  $('.guide-reset', guide).addEventListener('click', () => { mine = false; for (const b of $$('[data-value=""]', guide)) b.click(); });
   more.addEventListener('click', () => {
     open = true;
     draw();
     rows.filter((r) => !r.hidden)[FIRST]?.querySelector('a').focus({ preventScroll: true });
   });
   $('.filters', guide).hidden = false;
+  only.hidden = false;
   draw();
 }
 

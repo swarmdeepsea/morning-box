@@ -1,22 +1,24 @@
-// Opens the built site in a real browser under a subpath and tries everything a visitor can do. Run: npm run check
+// Opens the built site in a real browser under a subpath and tries everything a visitor can do.
+// Run: npm run check (Chromium), npm run check:webkit (the engine of Safari)
 import { readFile } from 'node:fs/promises';
-import { chromium } from 'playwright';
+import { chromium, webkit } from 'playwright';
 import { serve } from './serve.mjs';
 
 const { server, url } = await serve();
 const stories = JSON.parse(await readFile(new URL('../dist/stories.json', import.meta.url), 'utf8'));
-const browser = await chromium.launch();
+const isWebkit = process.argv.includes('webkit');
+const browser = await (isWebkit ? webkit : chromium).launch();
 const results = [];
 const ok = (name, pass, detail = '') => results.push({ name, pass: !!pass, detail });
 const longest = [...stories].sort((a, b) => (b.translation?.title ?? b.title).length - (a.translation?.title ?? a.title).length).slice(0, 5);
 const SIZES = [[1440, 900], [390, 844], [360, 740]];
 
 async function open([width, height], options = {}) {
-  const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: width < 800, permissions: ['clipboard-read', 'clipboard-write'], ...options });
+  const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: width < 800, ...(!isWebkit && { permissions: ['clipboard-read', 'clipboard-write'] }), ...options });
   const page = await ctx.newPage(), bad = [];
   page.on('console', (m) => m.type() === 'error' && bad.push(m.text()));
   page.on('pageerror', (e) => bad.push(e.message));
-  page.on('requestfailed', (r) => r.failure()?.errorText !== 'net::ERR_ABORTED' && bad.push(`failed ${r.url()}`));
+  page.on('requestfailed', (r) => !/ERR_ABORTED|cancell?ed/i.test(r.failure()?.errorText ?? '') && bad.push(`failed ${r.url()} ${r.failure()?.errorText}`));
   page.on('response', (r) => r.status() >= 400 && bad.push(`${r.status()} ${r.url()}`));
   page.on('request', (r) => !r.url().startsWith(url) && !r.url().startsWith('data:') && bad.push(`outside request ${r.url()}`));
   return { ctx, page, bad };
@@ -25,12 +27,12 @@ async function open([width, height], options = {}) {
 const spills = (page) => page.evaluate(() => {
   const box = document.querySelector('.screen').getBoundingClientRect(), out = [];
   const face = document.querySelector('.text-on') ? '.text' : '.tube';
-  for (const el of document.querySelectorAll(`${face} :is(.osd, .osd-place, .caption span, .foot-note, .ending p, .keep, .tt-head, .tt-body, .tt-keys button)`)) {
+  for (const el of document.querySelectorAll(`${face} :is(.osd, .osd-place, .caption span, .foot-note, .foot-source, .ending p, .ending .do, .keep, .tt-head, .tt-body, .tt-keys button)`)) {
     if (!el.checkVisibility({ visibilityProperty: true })) continue;
     const r = document.createRange(); r.selectNodeContents(el);
-    const t = el.matches('.tt-body, .osd-place, .foot-note') ? el.getBoundingClientRect() : r.getBoundingClientRect();
+    const t = el.matches('.tt-body, .osd-place, .foot-note, .foot-source') ? el.getBoundingClientRect() : r.getBoundingClientRect();
     const cap = el.closest('.captions')?.getBoundingClientRect() ?? box;
-    if (el.matches('.foot-note') && el.scrollWidth > el.clientWidth + 1) out.push(`cut off: ${el.textContent}`);
+    if (el.matches('.foot-note, .foot-source') && el.scrollWidth > el.clientWidth + 1) out.push(`cut off: ${el.textContent}`);
     if (t.width && (t.left < box.left + 2 || t.right > box.right - 2 || t.top < cap.top - 3 || t.bottom > cap.bottom + 3)) out.push(`${el.className || el.tagName} ${el.textContent.slice(0, 40)}`);
   }
   return out;
@@ -61,7 +63,7 @@ async function home(size) {
   await page.keyboard.press('ArrowLeft');
   ok(`${at} arrow keys`, (await channel(page)) === 'CH 02');
   const s = await page.locator('.screen').boundingBox(), y = s.y + s.height / 2;
-  if (size[0] < 800) { // a real touch swipe, through the browser's own touch handling
+  if (size[0] < 800 && !isWebkit) { // a real touch swipe, through the browser's own touch handling
     const cdp = await ctx.newCDPSession(page), point = (x) => [{ x, y }];
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: point(s.x + s.width * 0.8) });
     for (const k of [0.6, 0.4, 0.2]) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: point(s.x + s.width * k) });
@@ -80,12 +82,50 @@ async function home(size) {
   ok(`${at} TXT page fits the window`, keys.x >= 0 && keys.x + keys.width <= size[0] && keys.y + keys.height <= size[1]);
   await page.keyboard.press('t');
   ok(`${at} T key closes it`, (await page.locator('.txt').getAttribute('aria-pressed')) === 'false');
+  await page.locator('.pause').click();
+  const held = await caption(page);
+  await page.waitForTimeout(3900);
+  ok(`${at} pause holds the caption`, (await caption(page)) === held && (await page.locator('.pause').innerText()) === 'Play');
+  await page.locator('.pause').click();
+  await page.waitForTimeout(3900);
+  ok(`${at} play carries on`, (await caption(page)) === held + 1);
+
+  // Shortcuts keep out of the way of other controls.
+  const before = await channel(page);
+  for (const sel of ['.next', '.pill', '.row a']) { await page.locator(sel).first().focus(); await page.keyboard.press('ArrowRight'); await page.keyboard.press('t'); }
+  await page.evaluate(() => { const i = document.createElement('input'); i.id = 'probe'; document.body.append(i); i.focus(); });
+  await page.keyboard.type('t t');
+  await page.keyboard.press('ArrowLeft');
+  ok(`${at} shortcuts are quiet on other controls and while typing`, (await channel(page)) === before && (await page.locator('.txt').getAttribute('aria-pressed')) === 'false' && (await page.locator('#probe').inputValue()) === 't t');
+  await page.evaluate(() => { document.querySelector('#probe').remove(); document.activeElement.blur(); scrollTo(0, 0); });
+
+  await page.locator('.tv .save').click();
+  const keptTitle = await page.locator('.headline span').textContent();
+  await page.locator('.saved-only').click();
+  ok(`${at} save and the Saved filter`, (await page.locator('.row:visible').count()) === 1 && (await page.locator('.row:visible .row-title').innerText()) === keptTitle);
+  await page.reload({ waitUntil: 'networkidle' });
+  ok(`${at} saved stories are remembered`, (await page.locator('.saved-only').innerText()) === 'Saved (1)');
+  await page.locator('.saved-only').click();
+  await page.evaluate(() => { document.querySelector('.guide-reset').click(); localStorage.removeItem('morning-box:saved'); });
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.locator('.saved-only').click();
+  ok(`${at} Saved explains itself when empty`, /Nothing saved yet/.test(await page.locator('.guide-none p').innerText()));
+  await page.evaluate(() => { document.querySelector('.guide-reset').click(); scrollTo(0, 0); });
+  if (size[0] < 700) {
+    const edge = () => page.locator('.filters div').first().getAttribute('class');
+    const start = await edge();
+    await page.evaluate(() => { const r = document.querySelector('.filters div'); r.scrollLeft = r.scrollWidth; });
+    await page.waitForTimeout(150);
+    ok(`${at} filter row fades where there is more`, /more-right/.test(start) && !/more-right/.test(await edge()) && /more-left/.test(await edge()));
+  }
   await page.locator('.sound').click();
   ok(`${at} sound switches on`, (await page.locator('.sound').getAttribute('aria-pressed')) === 'true');
 
   for (let i = 0; i < 12 && !(await page.locator('.ending').isVisible()); i++) { await page.locator('.next').click(); await page.waitForTimeout(40); }
   await page.waitForTimeout(500);
   ok(`${at} ending after seven`, (await page.locator('.ending').isVisible()) && (await page.locator('.count-text').innerText()) === '7 of 7 watched', await page.locator('.count-text').innerText());
+  const lastTopic = stories.slice(0, 7).map((s) => s.topic);
+  ok(`${at} ending offers something to do`, (await page.locator('.do:visible').count()) === 1 && lastTopic.includes(await page.locator('.do:visible').getAttribute('data-topic')));
   ok(`${at} ending inside the screen`, !(await spills(page)).length);
   await page.reload({ waitUntil: 'networkidle' });
   ok(`${at} count is remembered`, (await page.locator('.count-text').innerText()) === '7 of 7 watched');
@@ -107,6 +147,11 @@ async function home(size) {
   }
   ok(`${at} text stays inside on all ${stories.length - 7} later channels`, !out.length, out.slice(0, 4).join(' | '));
 
+  const at0 = await channel(page);
+  await page.locator('.surprise').click();
+  await page.waitForTimeout(500);
+  ok(`${at} surprise me goes to another channel`, (await channel(page)) !== at0 && !(await spills(page)).length);
+
   await page.locator('[data-filter=topic][data-value=science]').click();
   await page.locator('[data-filter=region][data-value=Africa]').click();
   const shown = await page.evaluate(() => [...document.querySelectorAll('.row:not([hidden])')].map((r) => `${r.dataset.topic}/${r.dataset.region}`));
@@ -125,19 +170,30 @@ async function storyPages(size) {
     await page.goto(`${url}s/${s.slug}/`, { waitUntil: 'networkidle' });
     out.push(...(await spills(page)));
     if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)) out.push(`sideways ${s.slug}`);
+    await page.keyboard.press('t');
+    await page.waitForTimeout(700);
+    const [link, body] = await page.evaluate(() => ['.tt-link a', '.tt-body'].map((q) => { const r = document.querySelector(q).getBoundingClientRect(); return [r.top, r.bottom]; }));
+    if (link[0] < body[0] - 1 || link[1] > body[1] + 1 || link[1] > size[1]) out.push(`source link needs scrolling ${s.slug}`);
+    await page.keyboard.press('Escape');
   }
-  ok(`${at} five longest titles stay inside`, !out.length, out.join('; '));
+  ok(`${at} five longest titles stay inside, source link in view on TXT`, !out.length, out.join('; '));
   await page.evaluate(() => { Object.defineProperty(navigator, 'share', { value: undefined, configurable: true }); });
   await page.locator('.share').click();
+  if (isWebkit) await page.waitForTimeout(300);
   await page.waitForFunction(() => document.querySelector('.share-said').textContent, null, { timeout: 3000 }).catch(() => {});
-  ok(`${at} share copies the link`, (await page.locator('.share-said').innerText()) === 'Link copied' && (await page.evaluate(() => navigator.clipboard.readText())).includes('/s/'), await page.locator('.share-said').innerText());
+  ok(`${at} share copies the link`, (await page.locator('.share-said').innerText()) === 'Link copied' && (isWebkit || (await page.evaluate(() => navigator.clipboard.readText())).includes('/s/')), await page.locator('.share-said').innerText());
   await page.evaluate(() => { Object.defineProperty(navigator, 'share', { value: async (d) => { window.shared = d; }, configurable: true }); });
   await page.locator('.share').click();
   ok(`${at} share uses the phone's share sheet`, await page.evaluate(() => !!window.shared?.url && !!window.shared.title));
+  ok(`${at} story page offers something to do`, await page.locator('.do-good a').isVisible());
   const before = page.url();
   await page.locator('.knob').click();
   await page.waitForURL((u) => String(u) !== before);
   ok(`${at} story knob opens the next story`, page.url().includes('/s/'));
+  const here = page.url();
+  await page.locator('.surprise').click();
+  await page.waitForURL((u) => String(u) !== here);
+  ok(`${at} surprise me opens another story page`, page.url().includes('/s/'));
   for (const p of ['cutting-room/', 'how/']) {
     await page.goto(url + p, { waitUntil: 'networkidle' });
     ok(`${at} ${p} no sideways scroll`, await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
@@ -184,10 +240,10 @@ async function weight(size) {
 
 const run = (fn, size) => fn(size).catch((e) => ok(`${size.join('x')} ${fn.name} stopped early`, false, e.message.split('\n')[0]));
 await Promise.all(SIZES.flatMap((s) => [run(home, s), run(storyPages, s), run(quiet, s)]));
-for (const s of SIZES.slice(0, 2)) await weight(s);
+if (!isWebkit) for (const s of SIZES.slice(0, 2)) await weight(s);
 await browser.close();
 server.close();
 const failed = results.filter((r) => !r.pass);
 for (const f of failed) console.log(`FAIL ${f.name}${f.detail ? `: ${f.detail}` : ''}`);
-console.log(`${results.length - failed.length} of ${results.length} browser checks pass`);
+console.log(`${results.length - failed.length} of ${results.length} ${isWebkit ? 'WebKit' : 'Chromium'} checks pass`);
 process.exitCode = failed.length ? 1 : 0;

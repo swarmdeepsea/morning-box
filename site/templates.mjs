@@ -1,10 +1,10 @@
 // HTML for every page. No framework: plain functions that return strings. `base` is the relative path to the site root.
 import { DISCLAIMER, LANGUAGES, TOPICS, esc, languageNote, longDate, pictureHtml, placeOf, reviewed, textHtml, titleOf } from './src/screen.js';
 
-const FIELDS = ['id', 'slug', 'title', 'url', 'source', 'published', 'language', 'place', 'country', 'topic', 'captions'];
+const FIELDS = ['id', 'slug', 'title', 'url', 'source', 'author', 'published', 'language', 'place', 'country', 'topic', 'captions'];
 /** Only what the TV needs, so the page stays light. */
 export const slim = (s) => ({
-  ...Object.fromEntries(FIELDS.map((k) => [k, s[k]])),
+  ...Object.fromEntries(FIELDS.filter((k) => s[k] !== undefined).map((k) => [k, s[k]])),
   checks: s.checks.map(({ label, pass, reason }) => ({ label, pass, reason })),
   ...(s.translation?.reviewed && { translation: { title: s.translation.title, reviewed: true, ...(s.translation.corrected && { corrected: true }) } }),
   ...(s.alsoReportedBy && { alsoReportedBy: s.alsoReportedBy.map(({ source, url }) => ({ source, url })) }),
@@ -29,11 +29,14 @@ const icon = {
   prev: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 8 12l7.5 7.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   next: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4.5 16 12l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   down: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 8.5 12 16l7.5-7.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  save: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500h12v17l-6-4.500-6 4.500z" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linejoin="round"/></svg>',
+  pause: '<svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="4.500" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12-7.500z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>',
   sound: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5v5h4l5.500 4.500v-14L7 9.500z" fill="currentColor"/><path d="M16 8.500c2 2 2 5 0 7M18.800 5.800c3.500 3.500 3.500 9 0 12.400" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/></svg>',
 };
 const TALL = '(max-aspect-ratio: 17/25)';
 const out = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const json = (data) => JSON.stringify(data).replace(/</g, '\\u003c');
+export const correctionUrl = (repo) => `${repo}/issues/new?template=corrections.yml`;
 export const issueUrl = (repo) => `${repo}/issues/new?template=good-news.yml&title=${encodeURIComponent('Good news: ')}`;
 
 function page({ site, base, path, title, description, image, body, type = 'website', tv = false, canonical = path }) {
@@ -83,6 +86,8 @@ ${site.repo ? `<a href="${esc(site.repo)}">Source code</a>` : ''}
 <p>${DISCLAIMER}</p>
 </div></footer>`;
 
+const saveHtml = () => `<button type="button" class="btn save" aria-pressed="false">${icon.save}<span>Save</span></button>`;
+
 /** The clay set. `mode` is "today" on the home page and "story" on a story page. */
 function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
   const s = story ?? stories[0];
@@ -95,7 +100,7 @@ function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
 <div class="screen" data-topic="${esc(s.topic)}"><div class="touch">
 <div class="face tube">
 <div class="picture">${pictureHtml(s, channel, base)}</div>
-<div class="ending" hidden><i class="sun" aria-hidden="true"></i><p>${ENDING}</p>${home ? `<button type="button" class="btn dark keep">Keep watching</button>` : ''}</div>
+<div class="ending" hidden><i class="sun" aria-hidden="true"></i><p>${ENDING}</p>${home ? `${ACTIONS.map((a) => `<a class="btn plain do" data-topic="${a.topic}" href="${esc(a.url)}" target="_blank" rel="noopener" hidden>${a.title}</a>`).join('')}<button type="button" class="btn dark keep">Keep watching</button>` : ''}</div>
 <canvas class="snow" width="96" height="72" aria-hidden="true"></canvas><i class="flare" aria-hidden="true"></i>
 </div>
 <div class="face text">${textHtml(s, channel)}</div>
@@ -105,9 +110,10 @@ function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
 </div>
 <div class="panel low">
 <p class="tagline">${TAGLINE}</p>
-<div class="steps"><button type="button" class="btn prev" aria-label="Previous channel">${icon.prev}</button><a class="btn plain read" href="${home ? `${base}s/${s.slug}/` : '#story'}">Read this story</a><button type="button" class="btn next" aria-label="Next channel">${icon.next}</button></div>
+<div class="steps"><button type="button" class="btn prev" aria-label="Previous channel">${icon.prev}</button><button type="button" class="btn surprise">Surprise me</button><button type="button" class="btn next" aria-label="Next channel">${icon.next}</button></div>
+<div class="steps"><a class="btn plain read" href="${home ? `${base}s/${s.slug}/` : '#story'}">Read this story</a>${saveHtml()}</div>
 <div class="meta">${home ? `<div class="count"><span class="dots" aria-hidden="true">${stories.map(() => '<i></i>').join('')}</span><span class="count-text">Today’s ${stories.length}</span></div>` : ''}
-<button type="button" class="sound" aria-pressed="false">${icon.sound}<span>Sound off</span></button></div>
+<div class="switches"><button type="button" class="switch pause">${icon.pause}<span>Pause</span></button><button type="button" class="switch sound" aria-pressed="false">${icon.sound}<span>Sound off</span></button></div></div>
 </div>
 <a class="btn plain cue" href="${home ? '#guide' : '#story'}">${home ? 'See TV Guide' : 'Read the story'}${icon.down}</a>
 <p class="sr" id="tv-live" aria-live="polite"></p>
@@ -115,7 +121,7 @@ function tvHtml({ base, mode, stories, story, channel, date, prev, next }) {
 </section>`;
 }
 
-const rowHtml = (s, base) => `<li class="row" data-topic="${esc(s.topic)}" data-region="${esc(s.region)}"><a href="${base}s/${s.slug}/"><img src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512" loading="lazy"><span class="row-title"${!reviewed(s) && s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(titleOf(s))}</span><span class="row-meta"><b>${esc(placeOf(s) || s.region)}</b><span class="dot"> · </span><span>${esc(s.source)}${languageNote(s) ? `. ${languageNote(s)}` : ''}</span><span class="dot"> · </span><time class="age" data-age datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></span></a></li>`;
+const rowHtml = (s, base) => `<li class="row" data-id="${esc(s.id)}" data-topic="${esc(s.topic)}" data-region="${esc(s.region)}"><a href="${base}s/${s.slug}/"><img src="${base}art/${esc(s.topic)}.webp" alt="" width="512" height="512" loading="lazy"><span class="row-title"${!reviewed(s) && s.language !== 'en' ? ` lang="${esc(s.language)}"` : ''}>${esc(titleOf(s))}</span><span class="row-meta"><b>${esc(placeOf(s) || s.region)}</b><span class="dot"> · </span><span>${esc(s.source)}${languageNote(s) ? `. ${languageNote(s)}` : ''}</span><span class="dot"> · </span><time class="age" data-age datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></span></a></li>`;
 
 const pills = (filter, options) => options.map(([value, label], i) => `<button type="button" class="pill" data-filter="${filter}" data-value="${esc(value)}" aria-pressed="${i === 0}">${esc(label)}</button>`).join('');
 
@@ -128,16 +134,18 @@ function guideHtml(all, base) {
 <div class="filters" hidden>
 <div role="group" aria-label="Topic"><span class="label" aria-hidden="true">Topic</span>${pills('topic', [['', 'All'], ...topics])}</div>
 <div role="group" aria-label="Region"><span class="label" aria-hidden="true">Region</span>${pills('region', [['', 'All'], ...regions.map((r) => [r, r])])}</div></div>
-<p class="guide-count" aria-live="polite">${all.length} stories, newest first</p>
+<div class="guide-bar"><p class="guide-count" aria-live="polite">${all.length} stories, newest first</p><button type="button" class="pill saved-only" aria-pressed="false" hidden>Saved</button></div>
 <ul>${newest.map((s) => rowHtml(s, base)).join('\n')}</ul>
 <div class="guide-none" hidden><p>Nothing here today. Try another topic or region.</p><button type="button" class="btn guide-reset">Show everything</button></div>
 <button type="button" class="btn more" hidden>Show all</button>
 </section>`;
 }
 
+const actionHtml = (a, base, tag) => `<${tag} class="action"><img src="${base}art/${a.topic}.webp" alt="" width="512" height="512" loading="lazy"><div><h3>${a.title}</h3><p>${a.text}</p>${out(a.url, a.org)}</div></${tag}>`;
+
 const partHtml = (site, base) => `<section class="part"><div class="wrap">
 <h2>Do some good</h2><p class="lede">One thing you can really do for each kind of story. Each link goes to the organisation that runs it.</p>
-<ul class="good">${ACTIONS.map((a) => `<li><img src="${base}art/${a.topic}.webp" alt="" width="512" height="512" loading="lazy"><div><h3>${a.title}</h3><p>${a.text}</p>${out(a.url, a.org)}</div></li>`).join('')}</ul>
+<ul class="good">${ACTIONS.map((a) => actionHtml(a, base, 'li')).join('')}</ul>
 ${site.repo ? `<div class="send"><h2>Send in good news</h2><p class="lede">Know a story we missed? Send the link, the place and why it is good. The form is on GitHub and needs a free account.</p><a class="btn dark" href="${esc(issueUrl(site.repo))}">Send in good news</a></div>` : ''}
 </div></section></main>`;
 
@@ -159,10 +167,11 @@ export function storyPage({ site, story: s, channel, prev, next, path }) {
 <h1${own}>${esc(title)}</h1>
 ${note ? `<p class="lang-note">${esc(note)}</p>` : ''}
 ${text ? `<p class="excerpt"${own}>${esc(text)}</p>` : ''}
-<div class="actions"><a class="btn dark" href="${esc(s.url)}" target="_blank" rel="noopener">Read it at ${esc(s.source)}</a><button type="button" class="btn share" data-title="${esc(title)}" hidden>Share this story</button><span class="share-said" role="status"></span></div>
+<div class="actions"><a class="btn dark" href="${esc(s.url)}" target="_blank" rel="noopener">Read it at ${esc(s.source)}</a><button type="button" class="btn share" data-title="${esc(title)}" hidden>Share this story</button>${saveHtml()}<span class="share-said" role="status"></span></div>
 ${s.translation && !reviewed(s) ? `<section class="original rough"><h2>Rough machine translation</h2><p><b>${esc(s.translation.title)}</b></p>${s.translation.excerpt ? `<p>${esc(s.translation.excerpt)}</p>` : ''}<p>Nobody has checked this translation yet.</p></section>` : ''}
 ${reviewed(s) ? `<section class="original"><h2>The original, in ${lang}</h2><p lang="${esc(s.language)}"><b>${esc(s.title)}</b></p>${s.excerpt ? `<p lang="${esc(s.language)}">${esc(s.excerpt)}</p>` : ''}</section>` : ''}
-<section class="about"><h2>Where it comes from</h2><dl><dt>Source</dt><dd>${esc(s.source)}</dd><dt>Published</dt><dd><time datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></dd><dt>Link</dt><dd>${out(s.url, s.url.replace(/^https:\/\/(www\.)?/, ''))}</dd></dl>
+<section class="do-good"><h2>Do some good</h2>${actionHtml(ACTIONS.find((a) => a.topic === s.topic), base, 'div')}</section>
+<section class="about"><h2>Where it comes from</h2><dl><dt>Publisher</dt><dd>${esc(s.source)}</dd>${s.author ? `<dt>Author</dt><dd>${esc(s.author)}</dd>` : ''}<dt>Published</dt><dd><time datetime="${esc(s.published)}">${esc(longDate(s.published))}</time></dd><dt>Link</dt><dd>${out(s.url, s.url.replace(/^https:\/\/(www\.)?/, ''))}</dd></dl>
 ${others.length ? `<h3 style="margin-top:22px">Also reported by</h3><ul class="also">${others.map((o) => `<li>${out(o.url, o.source)}</li>`).join('')}</ul>` : ''}</section>
 <section class="about"><h2>What we checked</h2><ul class="checks">${s.checks.map((c) => `<li><b>${esc(c.label)}: ${c.pass ? 'pass' : 'fail'}</b>${esc(c.reason)}</li>`).join('')}</ul><p>${DISCLAIMER}</p></section>
 <div class="actions"><a class="btn" href="${base}s/${next}/">Next channel${icon.next}</a><a class="btn plain" href="${base}#guide">Back to the TV Guide</a></div>
@@ -190,12 +199,14 @@ export function howPage({ site, data, rules, ruleText }) {
   const good = data.feeds.filter((f) => f.ok).length;
   const body = `${head(base, 'How it works', 'A script reads news feeds, a set of plain rules picks the stories, and this page is rebuilt from the result. No outlet pays to be here.')}
 <main class="wrap"><div class="prose">
-<h2>Every three hours</h2><p>The script reads ${data.feeds.length} public feeds. We keep only the title, the short summary from the feed and the link. The article stays with its publisher, and so do its photos.</p>
+<h2>Every three hours</h2><p>The script reads ${data.feeds.length} public feeds. We keep only the title, the short summary from the feed, the author’s name and the link. The article stays with its publisher, and so do its photos.</p>
 <p>Last refresh: <b>${when}</b>. ${good} of ${data.feeds.length} feeds answered.</p>
 <h2>The rules</h2><p>A story gets a channel only if it passes all ${rules.length}.</p><ul>${rules.map((r) => `<li><b>${esc(r.label)}.</b> ${esc(ruleText[r.id])}</li>`).join('')}</ul>
 <p>The rules read headlines and summaries, not whole articles. They can be wrong both ways. ${DISCLAIMER}</p><p class="plain-links"><a href="${base}cutting-room/">See what the rules turned away</a></p>
-<h2>Today’s seven</h2><p>Each day seven stories are chosen by a simple score. It favours kindness, community and nature, a person or animal doing something, a named place and a short headline. It marks down policy, business and series titles. There are at least four regions, and no more than two stories from one source. How many you have watched is kept in your own browser and goes nowhere.</p>
-<h2>Translations</h2><p>Stories in Portuguese and Spanish are translated into English by a small open model that runs inside the refresh. The TV and the guide show the English only after it has been reviewed, and say so when it was corrected. The review was done by an AI assistant, not by a native speaker. Until then you see the original headline, and a rough translation on the story page. The story page always has the original text.</p>
+<h2>Today’s seven</h2><p>Each day seven stories are chosen by a simple score. It favours kindness, community and nature, a person or animal doing something, a named place, a short headline and a summary to go with it. It marks down policy, business, series titles and sad summaries. There are at least four regions, no more than two stories from one source, and no more than two in another language. How many you have watched is kept in your own browser and goes nowhere.</p>
+<h2>Translations</h2><p>Most stories in Portuguese and Spanish are translated into English by a small open model that runs inside the refresh. Mongabay’s Brazilian and Latin American editions do not allow changed versions of their work, so those stories stay in the original language. The TV and the guide show the English only after it has been reviewed, and say so when it was corrected. The review was done by an AI assistant, not by a native speaker. Until then you see the original headline, and a rough translation on the story page. The story page always has the original text.</p>
+<h2 id="about">About and corrections</h2><p>For each story we show a headline, a short summary from the publisher’s own feed and a link to read it there. The words belong to the publisher, and so does the credit. Some of the outlets collect news from others, so the page we link to is not always where a story was first reported.</p>
+<p>Publishers can ask us to correct or remove a story, and so can anyone in it. A removed story loses its page and its picture at the next refresh, and does not come back.</p>${site.repo ? `<p><a class="btn" href="${esc(correctionUrl(site.repo))}">Ask for a correction or removal</a></p><p>The form is on GitHub, is public and needs a free account.</p>` : ''}
 <h2>Made with</h2><ul class="plain-links"><li>Clay scenes made for this project</li><li>Type: DynaPuff, Atkinson Hyperlegible Next and VT323, under the SIL Open Font License</li><li>Translation: OPUS-MT models by Helsinki-NLP</li></ul></div>
 <h2 style="margin-top:56px">The feeds</h2><table class="feeds"><thead><tr><th scope="col">Source</th><th scope="col">Last refresh</th><th scope="col" class="n">On the TV</th></tr></thead><tbody>${data.feeds.map((f) => `<tr><td>${f.homepage ? out(f.homepage, f.name) : esc(f.name)}</td><td>${f.ok ? `Read ${f.items} items` : 'Did not answer'}</td><td class="n">${f.inBox ?? 0}</td></tr>`).join('')}</tbody></table></main>`;
   return page({ site, base, path: 'how/', title: 'How it works | Morning Box', description: 'The feeds, the rules and the last refresh behind Morning Box.', image: 'og/home.jpg', body });
