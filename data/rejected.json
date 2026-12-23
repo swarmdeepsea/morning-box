@@ -1,6 +1,208 @@
 {
- "generatedAt": "2026-12-22T15:05:34.630Z",
+ "generatedAt": "2026-12-23T01:27:34.932Z",
  "rejected": [
+  {
+   "id": "b4a39924d26f",
+   "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",
+   "url": "https://nicenews.com/humanity/kindergarten-gingerbread-man-travels-world/",
+   "source": "Nice News",
+   "published": "2026-12-22T23:30:00.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7028dc1900db",
+   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+   "source": "Mongabay",
+   "published": "2026-12-22T22:56:18.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"kills\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "aacca327055e",
+   "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
+   "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+   "source": "Mongabay",
+   "published": "2026-12-22T21:15:13.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "0c8228a90c5d",
+   "title": "What’s in a name? For little-known kelp forests, the chance at protection",
+   "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+   "source": "Mongabay",
+   "published": "2026-12-22T21:08:05.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"What\""
+    }
+   ]
+  },
+  {
+   "id": "fb1b32fff611",
+   "title": "Las ratas gigantes africanas demuestran que su olfato sirve para detectar el tráfico de fauna",
+   "url": "https://es.mongabay.com/short-article/2026/12/ratas-gigantes-africanas-olfato-sirve-para-detectar-trafico-fauna/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T21:04:34.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"tráfico\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "4547d10cb4ac",
+   "title": "Mongabay gana el premio ARI/Banrisul con su serie sobre el mercurio en la Amazonía",
+   "url": "https://es.mongabay.com/short-article/2026/12/mongabay-premio-ari-banrisul-serie-mercurio-amazonia/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T19:28:48.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    }
+   ]
+  },
+  {
+   "id": "d6bd4d360790",
+   "title": "Mata Atlântica completa 20 anos de proteção legal com sinais de recuperação",
+   "url": "https://conexaoplaneta.com.br/blog/mata-atlantica-completa-20-anos-de-protecao-legal-com-sinais-de-recuperacao/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-22T19:01:19.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"completa 20 anos\""
+    }
+   ]
+  },
+  {
+   "id": "9c3af249e843",
+   "title": "WHO Director-General visits Uganda to strengthen cooperation on health security and resilient health systems",
+   "url": "https://www.afro.who.int/countries/uganda/news/who-director-general-visits-uganda-strengthen-cooperation-health-security-and-resilient-health",
+   "source": "WHO Africa",
+   "published": "2026-12-22T18:52:33.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"WHO\""
+    }
+   ]
+  },
+  {
+   "id": "17c146a07497",
+   "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+   "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "source": "Mongabay",
+   "published": "2026-12-22T18:34:59.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"killing\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "f178789e3b9a",
+   "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+   "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+   "source": "Good News Network",
+   "published": "2026-12-22T16:30:48.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7be3e84ebdd3",
+   "title": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
+   "url": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
+   "source": "Mongabay",
+   "published": "2026-12-22T16:01:53.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"fear\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2feabef1a915",
+   "title": "Fantoche é usado para alimentar filhote da maior espécie de gaivota do mundo",
+   "url": "https://conexaoplaneta.com.br/blog/fantoche-e-usado-para-alimentar-filhote-da-maior-especie-de-gaivota-do-mundo/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-22T15:48:55.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "643d4f6c60fa",
+   "title": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
+   "url": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+   "source": "Mongabay",
+   "published": "2026-12-22T15:08:59.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"extinction\""
+    }
+   ]
+  },
   {
    "id": "52b39c136674",
    "title": "Mpumalanga report and roadmap – Global collaboration supporting museums and natural history collections",
@@ -26,6 +228,42 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "82d437f3642e",
+   "title": "La estrategia secreta de Dominga: millonario financiamiento para organizaciones que marchan a favor del proyecto minero",
+   "url": "https://es.mongabay.com/2026/12/estrategia-secreta-dominga-millonario-financiamiento-organizaciones-marchan-favor-proyecto-minero/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T13:45:24.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "adf1e9b364f7",
+   "title": "Sequía y avance del mar: la doble amenaza del cambio climático para el pueblo wayúu en Venezuela",
+   "url": "https://es.mongabay.com/2026/12/sequia-mar-doble-amenaza-cambio-climatico-pueblo-wayuu-venezuela/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T13:33:34.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"Sequía\""
     },
     {
      "rule": "concrete",
@@ -112,6 +350,28 @@
    ]
   },
   {
+   "id": "29058adb4172",
+   "title": "Perú: con la muerte masiva de conchas de abanico por El Niño, toca fondo la crisis de sus cultivadores en Sechura",
+   "url": "https://es.mongabay.com/2026/12/peru-muerte-masiva-conchas-abanico-el-nino-toca-fondo-crisis-cultivadores-sechura/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T12:14:01.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"muerte\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"crisis\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
    "id": "06779ce33817",
    "title": "A New Shark Species Has Been Identified Off Kerala. What Do We Know About Its Survival?",
    "url": "https://thebetterindia.com/wildlife/indian-bramble-shark-new-species-kerala-deep-sea-12936721",
@@ -122,6 +382,24 @@
     {
      "rule": "concrete",
      "reason": "Question, not a specific event: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "829c2ad5510f",
+   "title": "Las mejores investigaciones periodísticas de 2026 sobre el ambiente en Latinoamérica",
+   "url": "https://es.mongabay.com/2026/12/mejores-investigaciones-periodisticas-2026-ambiente-latinoamerica/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T10:34:50.000Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -4595,8 +4873,12 @@
    "url": "https://rewildingeurope.com/news/new-members-bring-fresh-perspectives-to-the-european-rewilding-network/",
    "source": "Rewilding Europe",
    "published": "2026-12-08T16:03:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T01:27:28.457Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-08, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a press release, organisation news: \"New members\""

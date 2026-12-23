@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:05:34.630Z",
+ "generatedAt": "2026-12-23T01:27:34.932Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 33
+   "inBox": 34
   },
   {
    "name": "The Optimist Daily",
@@ -23,7 +23,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "inBox": 9
+   "inBox": 11
   },
   {
    "name": "Nice News",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 4
+   "inBox": 5
   },
   {
    "name": "Mongabay Brasil",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 30,
    "error": null,
-   "inBox": 5
+   "inBox": 6
   },
   {
    "name": "Mongabay",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 11
+   "inBox": 12
   },
   {
    "name": "Global Voices",
@@ -219,6 +219,436 @@
   }
  ],
  "stories": [
+  {
+   "id": "4b709024c755",
+   "slug": "reforco-da-populacao-de-jacutinga-em-reserva-do-parana-ganha-apoio-do-4b7090",
+   "title": "Reforço da população de jacutinga em reserva do Paraná ganha apoio do Instituto Alok",
+   "excerpt": "Vítima da caça e do desmatamento, a jacutinga (Aburria jacutinga) foi levada à beira da extinção em muitas regiões da Mata Atlântica brasileira.",
+   "url": "https://conexaoplaneta.com.br/blog/reforco-da-populacao-de-jacutinga-em-reserva-do-parana-ganha-apoio-do-instituto-alok/",
+   "source": "Conexão Planeta",
+   "author": "Suzana Camargo",
+   "published": "2026-12-22T22:24:04.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Paraná",
+   "country": "Brazil",
+   "lat": -25.25,
+   "lon": -52.02,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-23 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"ganha\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Paraná\") and what happened (\"ganha\")"
+    }
+   ],
+   "addedAt": "2026-12-23T01:27:28.457Z",
+   "translation": {
+    "title": "Strengthening of the jacutinga population in Paraná reserve wins support from the Alok Institute",
+    "excerpt": "",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Reforço da população de jacutinga em reserva do Paraná ganha apoio do Instituto Alok",
+    "Vítima da caça e do desmatamento, a jacutinga (Aburria jacutinga) foi levada à beira da extinção em muitas regiões da Mata Atlântica brasileira."
+   ]
+  },
+  {
+   "id": "7ef85e35635c",
+   "slug": "a-seattle-artist-is-removing-deadnames-from-christmas-stockings-for-7ef85e",
+   "title": "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
+   "excerpt": "Molly Hottle uses a century-old machine to create personalized, hand-embroidered apparel. This Christmas, she’s doing something a little different.",
+   "url": "https://www.goodgoodgood.co/articles/deadnames-christmas-stocking-embroidery",
+   "source": "Good Good Good",
+   "published": "2026-12-22T21:59:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Seattle",
+   "country": "United States",
+   "lat": 47.61,
+   "lon": -122.33,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Seattle\") and what happened (\"removing\")"
+    }
+   ],
+   "addedAt": "2026-12-23T01:27:28.457Z",
+   "captions": [
+    "A Seattle artist is removing deadnames from Christmas stockings for free: ‘Something I could do for trans folks’",
+    "Molly Hottle uses a century-old machine to create personalized, hand-embroidered apparel.",
+    "This Christmas, she’s doing something a little different."
+   ]
+  },
+  {
+   "id": "567a57ecde8c",
+   "slug": "tatas-for-toys-strippers-break-own-record-raising-70k-for-567a57",
+   "title": "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
+   "excerpt": "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon.",
+   "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-portland-record-breaking-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-22T19:46:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "United States",
+   "country": "United States",
+   "lat": 38,
+   "lon": -97,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United States\") and what happened (\"break\")"
+    }
+   ],
+   "addedAt": "2026-12-23T01:27:28.457Z",
+   "captions": [
+    "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
+    "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon."
+   ]
+  },
+  {
+   "id": "1abeb51f0b17",
+   "slug": "ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-1abeb5",
+   "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+   "excerpt": "",
+   "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-22T19:30:06.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Mozambique",
+   "country": "Mozambique",
+   "lat": -18.25,
+   "lon": 35,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mozambique\") and what happened (\"Become\")"
+    }
+   ],
+   "addedAt": "2026-12-23T01:27:28.457Z",
+   "captions": [
+    "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+    "Reported by Good News Network"
+   ]
+  },
+  {
+   "id": "2457c97cbf7f",
+   "slug": "from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-2457c9",
+   "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+   "excerpt": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing.",
+   "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+   "source": "Mongabay",
+   "author": "Stephin Thomas",
+   "published": "2026-12-22T15:47:44.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Pune",
+   "country": "India",
+   "lat": 18.52,
+   "lon": 73.86,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"cleaning\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Pune\") and what happened (\"cleaning\")"
+    }
+   ],
+   "addedAt": "2026-12-23T01:27:28.457Z",
+   "captions": [
+    "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+    "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing."
+   ]
+  },
   {
    "id": "a24e14f44652",
    "slug": "how-namibias-communities-helped-eliminate-trachoma-as-a-public-health-a24e14",
@@ -389,91 +819,6 @@
    ]
   },
   {
-   "id": "ed9668457196",
-   "slug": "three-fifth-graders-raise-more-than-4-500-for-their-teacher-after-her-ed9668",
-   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-   "excerpt": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand.",
-   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-22T13:30:33.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Utah",
-   "country": "United States",
-   "lat": 39.3,
-   "lon": -111.7,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Utah\") and what happened (\"Raise\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-    "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand."
-   ]
-  },
-  {
    "id": "a69cead5bef2",
    "slug": "get-in-woman-and-her-dog-surrounded-by-coyotes-rescued-by-stranger-a69cea",
    "title": "'Get In!': Woman and Her Dog Surrounded by Coyotes Rescued by Stranger Who Followed Her Screams",
@@ -555,6 +900,90 @@
    "captions": [
     "'Get In!': Woman and Her Dog Surrounded by Coyotes Rescued by Stranger Who Followed Her Screams",
     "Reported by Sunny Skyz"
+   ]
+  },
+  {
+   "id": "437fa02ce9a4",
+   "slug": "protegen-especies-restauran-ecosistemas-y-defienden-territorios-las-437fa0",
+   "title": "Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026",
+   "excerpt": "",
+   "url": "https://es.mongabay.com/2026/12/mujeres-protegen-biodiversidad-defienden-territorios-latinoamerica-2026/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-22T12:58:34.000Z",
+   "language": "es",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Protegen\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"mujeres\") and what happened (\"Protegen\")"
+    }
+   ],
+   "addedAt": "2026-12-23T01:27:28.457Z",
+   "captions": [
+    "Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026",
+    "Reported by Mongabay Latam"
    ]
   },
   {
@@ -835,22 +1264,22 @@
    }
   },
   {
-   "id": "64d7622ffa64",
-   "slug": "new-marine-species-discovered-in-argentina-57-deep-sea-finds-in-just-64d762",
-   "title": "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
-   "excerpt": "",
-   "url": "https://happyeconews.com/new-marine-species-discovered-in-argentina/",
-   "source": "Happy Eco News",
-   "author": "Cyrene Oraya Reyes",
-   "published": "2026-12-22T09:00:00.000Z",
+   "id": "ed9668457196",
+   "slug": "three-fifth-graders-raise-more-than-4-500-for-their-teacher-after-her-ed9668",
+   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+   "excerpt": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand.",
+   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-22T13:30:33.000Z",
    "language": "en",
-   "region": "Latin America",
+   "region": "North America",
    "regionFrom": "story",
-   "place": "Argentina",
-   "country": "Argentina",
-   "lat": -34,
-   "lon": -64,
-   "topic": "nature",
+   "place": "Utah",
+   "country": "United States",
+   "lat": 39.3,
+   "lon": -111.7,
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
@@ -910,360 +1339,13 @@
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Argentina\") and what happened (\"Discovered\")"
+     "reason": "Names who or where (\"Utah\") and what happened (\"Raise\")"
     }
    ],
    "addedAt": "2026-12-22T14:31:45.898Z",
    "captions": [
-    "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
-    "Reported by Happy Eco News"
-   ]
-  },
-  {
-   "id": "64370e631da7",
-   "slug": "denmark-ending-mink-fur-farming-marks-a-turning-point-for-animal-64370e",
-   "title": "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
-   "excerpt": "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust.",
-   "url": "https://happyeconews.com/denmark-ending-mink-fur-farming/",
-   "source": "Happy Eco News",
-   "author": "Elena Kryvoshei",
-   "published": "2026-12-22T07:00:00.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "Denmark",
-   "country": "Denmark",
-   "lat": 56,
-   "lon": 10,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Denmark\") and what happened (\"Ending\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
-    "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust."
-   ]
-  },
-  {
-   "id": "8979479fae37",
-   "slug": "instead-of-burning-dry-leaves-this-scientist-turns-them-into-fuel-for-897947",
-   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-   "excerpt": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape.",
-   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-   "source": "The Better India",
-   "author": "Nishtha Kawrani",
-   "published": "2026-12-22T06:26:33.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Pune",
-   "country": "India",
-   "lat": 18.52,
-   "lon": 73.86,
-   "topic": "science",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-    "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape."
-   ]
-  },
-  {
-   "id": "18dacca868e0",
-   "slug": "ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-o-rancho-dos-18dacc",
-   "title": "Ursos Penélope e Pepito ganham novos nomes e seguem para o Rancho dos Gnomos",
-   "excerpt": "O sofrimento dos ursos-de-óculos Penélope e Pepito, no Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), finalmente acabou!",
-   "url": "https://conexaoplaneta.com.br/blog/ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-novo-lar-no-rancho-dos-gnomos/",
-   "source": "Conexão Planeta",
-   "author": "Mônica Nunes",
-   "published": "2026-12-22T01:07:04.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "story",
-   "place": "Rio Grande do Sul",
-   "country": "Brazil",
-   "lat": -30.03,
-   "lon": -51.22,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"ganham\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Rio Grande do Sul\") and what happened (\"ganham\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
-    "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!"
-   ],
-   "translation": {
-    "title": "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
-    "excerpt": "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!",
-    "from": "pt",
-    "reviewed": true,
-    "corrected": true
-   }
-  },
-  {
-   "id": "574ef6383b75",
-   "slug": "new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-574ef6",
-   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-   "excerpt": "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs.",
-   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-   "source": "Mongabay",
-   "author": "Basten Gokkon",
-   "published": "2026-12-22T00:11:12.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Sulawesi",
-   "country": "Indonesia",
-   "lat": -1.85,
-   "lon": 120.53,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"New flying frog species\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-    "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs."
+    "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+    "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand."
    ]
   },
   {
@@ -1349,6 +1431,91 @@
    "captions": [
     "New York Becomes Second US City to Ban Surveillance Pricing",
     "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December."
+   ]
+  },
+  {
+   "id": "64d7622ffa64",
+   "slug": "new-marine-species-discovered-in-argentina-57-deep-sea-finds-in-just-64d762",
+   "title": "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
+   "excerpt": "",
+   "url": "https://happyeconews.com/new-marine-species-discovered-in-argentina/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2026-12-22T09:00:00.000Z",
+   "language": "en",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Argentina",
+   "country": "Argentina",
+   "lat": -34,
+   "lon": -64,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Argentina\") and what happened (\"Discovered\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "New Marine Species Discovered in Argentina: 57 Deep-Sea Finds in Just Two Weeks",
+    "Reported by Happy Eco News"
    ]
   },
   {
@@ -1718,6 +1885,353 @@
     "reviewed": true,
     "corrected": true
    }
+  },
+  {
+   "id": "64370e631da7",
+   "slug": "denmark-ending-mink-fur-farming-marks-a-turning-point-for-animal-64370e",
+   "title": "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
+   "excerpt": "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust.",
+   "url": "https://happyeconews.com/denmark-ending-mink-fur-farming/",
+   "source": "Happy Eco News",
+   "author": "Elena Kryvoshei",
+   "published": "2026-12-22T07:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Denmark",
+   "country": "Denmark",
+   "lat": 56,
+   "lon": 10,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Denmark\") and what happened (\"Ending\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "Denmark Ending Mink Fur Farming Marks a Turning Point for Animal Welfare",
+    "Denmark ending mink fur farming shows how planned phase-outs can protect animals and give workers time to adjust."
+   ]
+  },
+  {
+   "id": "8979479fae37",
+   "slug": "instead-of-burning-dry-leaves-this-scientist-turns-them-into-fuel-for-897947",
+   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+   "excerpt": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape.",
+   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
+   "source": "The Better India",
+   "author": "Nishtha Kawrani",
+   "published": "2026-12-22T06:26:33.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Pune",
+   "country": "India",
+   "lat": 18.52,
+   "lon": 73.86,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Pune\") and what happened (\"Turns\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
+    "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape."
+   ]
+  },
+  {
+   "id": "18dacca868e0",
+   "slug": "ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-o-rancho-dos-18dacc",
+   "title": "Ursos Penélope e Pepito ganham novos nomes e seguem para o Rancho dos Gnomos",
+   "excerpt": "O sofrimento dos ursos-de-óculos Penélope e Pepito, no Zoológico Municipal Quinzinho de Barros, em Sorocaba (SP), finalmente acabou!",
+   "url": "https://conexaoplaneta.com.br/blog/ursos-penelope-e-pepito-ganham-novos-nomes-e-seguem-para-novo-lar-no-rancho-dos-gnomos/",
+   "source": "Conexão Planeta",
+   "author": "Mônica Nunes",
+   "published": "2026-12-22T01:07:04.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Rio Grande do Sul",
+   "country": "Brazil",
+   "lat": -30.03,
+   "lon": -51.22,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"ganham\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Rio Grande do Sul\") and what happened (\"ganham\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
+    "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!"
+   ],
+   "translation": {
+    "title": "Bears Penélope and Pepito get new names and head to the Rancho dos Gnomos sanctuary",
+    "excerpt": "The suffering of the spectacled bears Penélope and Pepito, at the Quinzinho de Barros Municipal Zoo in Sorocaba (SP), is finally over!",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
+   }
+  },
+  {
+   "id": "574ef6383b75",
+   "slug": "new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-574ef6",
+   "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+   "excerpt": "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs.",
+   "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+   "source": "Mongabay",
+   "author": "Basten Gokkon",
+   "published": "2026-12-22T00:11:12.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Sulawesi",
+   "country": "Indonesia",
+   "lat": -1.85,
+   "lon": 120.53,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"New flying frog species\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Sulawesi\") and what happened (\"discovered\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+    "A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs."
+   ]
   },
   {
    "id": "8e7201c9a42e",
@@ -12642,13 +13156,13 @@
     }
    ],
    "addedAt": "2026-12-22T15:05:23.816Z",
+   "groupedInto": "7d34d917b945",
    "translation": {
     "title": "Forest Brigade: Senate approves project regulating profession; only presidential sanction missing",
     "excerpt": "The definitive recognition of professionals who work in forest fire prevention and control is by a slash.",
     "from": "pt",
     "reviewed": false
-   },
-   "groupedInto": "7d34d917b945"
+   }
   },
   {
    "id": "6000cd49d38e",

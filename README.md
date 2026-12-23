@@ -26,22 +26,22 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-22, 15:05 UTC there were **143 stories** from 24 of 27 feeds on the TV, and **501 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-23, 01:27 UTC there were **149 stories** from 24 of 27 feeds on the TV, and **518 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
-| Recent | Published in the last 14 days when it was picked. | 216 |
+| Recent | Published in the last 14 days when it was picked. | 217 |
 | Source page opens | Links to the story at its publisher, and that page opened when we checked. | 0 |
 | Not a repeat | No other story has the same link or headline. The same event from several outlets becomes one story. | 0 |
 | No bait | No “you won’t believe” and no shouting. | 4 |
-| Not an advert or appeal | No sponsored posts, sales or appeals for money. | 9 |
+| Not an advert or appeal | No sponsored posts, sales or appeals for money. | 10 |
 | Not a promotion | Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done. | 22 |
 | One story, not a list | One story, not a list, podcast or newsletter. | 48 |
-| Not about harm | Not mainly about death, war, crime or abuse. | 24 |
-| Something went right | The headline says that something went right. | 233 |
-| A real event | It says who or where, and what happened. No opinion or plans in general. | 289 |
+| Not about harm | Not mainly about death, war, crime or abuse. | 28 |
+| Something went right | The headline says that something went right. | 244 |
+| A real event | It says who or where, and what happened. No opinion or plans in general. | 300 |
 
-30 stories are in Spanish or Portuguese: 24 translations reviewed (23 of them corrected), 6 shown in the original.
+32 stories are in Spanish or Portuguese: 24 translations reviewed (23 of them corrected), 8 shown in the original.
 <!-- counts:end -->
 
 ## How often the rules are wrong
