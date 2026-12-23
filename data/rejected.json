@@ -1,6 +1,228 @@
 {
- "generatedAt": "2026-12-23T04:57:11.661Z",
+ "generatedAt": "2026-12-23T12:18:29.287Z",
  "rejected": [
+  {
+   "id": "98ac5da6c1c9",
+   "title": "From Protecting Sacred Hills to Earning ₹26 Lakh, Gram Sabhas Are Exercising Their Legal Rights. Here’s How",
+   "url": "https://thebetterindia.com/governance/gram-sabha-powers-odisha-telangana-mining-forest-rights-12939781",
+   "source": "The Better India",
+   "published": "2026-12-23T11:30:37.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Here’s How\""
+    }
+   ]
+  },
+  {
+   "id": "4dfab5eef00d",
+   "title": "The amphibians hiding under our feet",
+   "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
+   "source": "Mongabay India",
+   "published": "2026-12-23T10:49:58.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "e05a6202b037",
+   "title": "80% of the world’s insects are tropical, yet rarely studied",
+   "url": "https://india.mongabay.com/2026/12/80-of-the-worlds-insects-are-tropical-yet-rarely-studied/",
+   "source": "Mongabay India",
+   "published": "2026-12-23T10:34:56.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8e21f770ba26",
+   "title": "WHO refocuses polio support as Nigeria faces funding constraints",
+   "url": "https://www.afro.who.int/countries/nigeria/news/who-refocuses-polio-support-nigeria-faces-funding-constraints",
+   "source": "WHO Africa",
+   "published": "2026-12-23T09:17:53.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"WHO\""
+    }
+   ]
+  },
+  {
+   "id": "37706192baca",
+   "title": "Mega da Virada: veja quantas apostas já ganharam milhões e os estados que mais venceram",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/23/mega-da-virada-historico-vencedores-estados-premiados",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-23T09:13:32.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"Mega da Virada\""
+    }
+   ]
+  },
+  {
+   "id": "65ea7e27c1ff",
+   "title": "How a Wombat Researcher is Opening Doors for Women in Wildlife Conservation",
+   "url": "https://happyeconews.com/women-in-wildlife-conservation/",
+   "source": "Happy Eco News",
+   "published": "2026-12-23T09:00:00.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"How a Wombat Researcher is\""
+    }
+   ]
+  },
+  {
+   "id": "ba767b0ed6ad",
+   "title": "MEI: perdão das dívidas de 4 milhões de brasileiros começa em janeiro; veja as regras",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/23/perdao-dividas-mei-janeiro-2027-regras",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-23T08:39:00.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "1a56076db3d8",
+   "title": "Receitas de Natal disparam nas buscas no Google: veja o que fazer em casa e economizar",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/23/receitas-natal-mais-buscadas-google-economizar",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-23T08:14:59.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7763b40e1f6a",
+   "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+   "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/",
+   "source": "Global Voices",
+   "published": "2026-12-23T08:06:07.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "91ff1385ccb8",
+   "title": "Megaporto ameaça manguezais e golfinhos no litoral de Santa Catarina",
+   "url": "https://brasil.mongabay.com/2026/12/megaporto-ameaca-manguezais-e-golfinhos-no-litoral-de-santa-catarina/",
+   "source": "Mongabay Brasil",
+   "published": "2026-12-23T08:00:36.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"ameaça\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8611a36f792a",
+   "title": "Reasons to be Cheerful’s 2026 Annual Report",
+   "url": "https://reasonstobecheerful.world/2026-annual-report/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-23T08:00:25.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    },
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, asks people to join or buy: \"membership\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "971d8ff7cb56",
+   "title": "Good News in History, December 23",
+   "url": "https://www.goodnewsnetwork.org/events061223/",
+   "source": "Good News Network",
+   "published": "2026-12-23T08:00:00.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "93c2082088c0",
+   "title": "É hoje: superlua de Natal será a maior em 8 anos; veja a que horas começa",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/23/superlua-de-dezembro-maior-lua-cheia-2026",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-23T07:46:56.000Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"superlua\""
+    }
+   ]
+  },
   {
    "id": "834df482d200",
    "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
@@ -4865,8 +5087,12 @@
    "url": "https://www.cam.ac.uk/news/update-from-nazir-afzal-obe-on-part-one-of-independent-review-following-the-death-of-professor-jason",
    "source": "University of Cambridge",
    "published": "2026-12-09T12:00:59.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "no-harm",
      "reason": "Looks to be mainly about death, war, crime or abuse: \"death\""
@@ -4887,8 +5113,12 @@
    "url": "https://villagesquare.in/maharashtra-drought-when-the-rain-failed-beeds-women-had-no-old-crops-to-fall-back-on/",
    "source": "Village Square",
    "published": "2026-12-09T10:51:51.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"poor monsoon\""
@@ -4905,8 +5135,12 @@
    "url": "https://www.cam.ac.uk/news/ai-in-2027-expert-analysis-from-professor-neil-lawrence",
    "source": "University of Cambridge",
    "published": "2026-12-09T09:05:27.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -4923,8 +5157,12 @@
    "url": "https://www.howwemadeitinafrica.com/p/africas-business-heroes-crowns-2026",
    "source": "How we made it in Africa",
    "published": "2026-12-09T08:25:37.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a press release, organisation news: \"Grand Prize Winner\""
@@ -4937,8 +5175,12 @@
    "url": "https://brasil.mongabay.com/2026/12/bombas-movidas-a-energia-solar-levam-agua-limpa-ao-interior-de-mocambique/",
    "source": "Mongabay Brasil",
    "published": "2026-12-09T08:18:57.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T12:18:23.103Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
