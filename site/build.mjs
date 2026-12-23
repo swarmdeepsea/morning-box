@@ -5,6 +5,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { RULES } from '../pipeline/filter.mjs';
 import { buildOg } from './og.mjs';
+import { versionOf } from './version.mjs';
 import { cuttingPage, homePage, howPage, slim, storyPage } from './templates.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), root = path.join(here, '..');
@@ -101,6 +102,7 @@ export async function build({ outDir = path.join(root, 'dist'), site, og = true 
   await put('cutting-room/index.html', cuttingPage({ site, rejected: rejected.rejected, rules: RULES, checkedAt: rejected.generatedAt }));
   await put('how/index.html', howPage({ site, data, rules: RULES, ruleText: RULE_TEXT }));
   await put('.nojekyll', '');
+  await put('version.json', JSON.stringify({ version: await versionOf(), date: today.date }));
   const images = og ? await buildOg({ stories: all, layout, outDir: path.join(outDir, 'og'), cacheDir: path.join(root, '.cache/og') }) : null;
   return { stories: all.length, pages: seen.size + 3, images, site };
 }

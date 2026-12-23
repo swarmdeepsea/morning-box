@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { balance, captionsFor, mergeStories, refresh } from '../build.mjs';
+import { balance, captionsFor, mergeStories, refresh, storyData } from '../build.mjs';
 import { dropRemoved } from '../removed.mjs';
 import { NOW, items, rss } from './helpers.mjs';
 
@@ -110,4 +110,13 @@ test('refresh: a dead source link is rejected with its reason', async () => {
   const out = await run({ gone: [dead.url] });
   assert.ok(!ids(out.stories).includes(dead.id));
   assert.match(out.rejected.find((r) => r.id === dead.id).reasons[0].reason, /404/);
+});
+
+test('what counts as a change: stories and the day, not times, feed counts or rejected items', async () => {
+  const one = await run(), later = await run({}, one, new Date(NOW.getTime() + 36e5));
+  const today = { date: '2026-12-22', ids: ['a'] };
+  const feeds = later.feeds.map((f) => ({ ...f, items: f.items + 1 }));
+  assert.equal(storyData({ ...later, feeds, generatedAt: 'later', rejected: [] }, today), storyData({ ...one, generatedAt: 'before' }, today));
+  assert.notEqual(storyData({ ...one, stories: one.stories.slice(1) }, today), storyData(one, today));
+  assert.notEqual(storyData(one, { ...today, date: '2026-12-23' }), storyData(one, today));
 });

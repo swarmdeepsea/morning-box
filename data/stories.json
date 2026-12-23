@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:27:34.932Z",
+ "generatedAt": "2026-12-23T04:57:11.661Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 1
+   "inBox": 2
   },
   {
    "name": "Good Good Good",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 22
+   "inBox": 23
   },
   {
    "name": "Village Square",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 12
+   "inBox": 13
   },
   {
    "name": "Global Voices",
@@ -219,6 +219,261 @@
   }
  ],
  "stories": [
+  {
+   "id": "b6eb5816c52b",
+   "slug": "dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-b6eb58",
+   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+   "excerpt": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation.",
+   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "source": "Mongabay",
+   "author": "Kamran Reza Chowdhury",
+   "published": "2026-12-23T02:41:29.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Bangladesh",
+   "country": "Bangladesh",
+   "lat": 24,
+   "lon": 90,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"ban\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Bangladesh\") and what happened (\"grows\")"
+    }
+   ],
+   "addedAt": "2026-12-23T04:57:06.218Z",
+   "captions": [
+    "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+    "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation."
+   ]
+  },
+  {
+   "id": "c9b462fa4edb",
+   "slug": "this-duos-1-hour-soil-test-is-helping-20000-farmers-know-which-c9b462",
+   "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
+   "excerpt": "For years, Santosh Kumar had followed the same farming practices as his father and grandfather. He knew when to prepare his fields and how much fertiliser to apply.",
+   "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
+   "source": "The Better India",
+   "author": "Raajwrita Dutta",
+   "published": "2026-12-23T02:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Uttar Pradesh",
+   "country": "India",
+   "lat": 26.85,
+   "lon": 80.95,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Uttar Pradesh\") and what happened (\"Test\")"
+    }
+   ],
+   "addedAt": "2026-12-23T04:57:06.218Z",
+   "captions": [
+    "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
+    "For years, Santosh Kumar had followed the same farming practices as his father and grandfather.",
+    "He knew when to prepare his fields and how much fertiliser to apply."
+   ]
+  },
+  {
+   "id": "88c6fa05a777",
+   "slug": "old-mice-regained-youthful-bone-building-cells-after-three-months-of-88c6fa",
+   "title": "Old mice regained youthful bone-building cells after three months of this treatment",
+   "excerpt": "",
+   "url": "https://www.optimistdaily.com/2026/12/old-mice-regained-youthful-bone-building-cells-after-three-months-of-this-treatment/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-23T00:00:49.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"treatment\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"After\") and what happened (\"building\")"
+    }
+   ],
+   "addedAt": "2026-12-23T04:57:06.218Z",
+   "captions": [
+    "Old mice regained youthful bone-building cells after three months of this treatment",
+    "Reported by The Optimist Daily"
+   ]
+  },
   {
    "id": "4b709024c755",
    "slug": "reforco-da-populacao-de-jacutinga-em-reserva-do-parana-ganha-apoio-do-4b7090",
@@ -299,16 +554,16 @@
     }
    ],
    "addedAt": "2026-12-23T01:27:28.457Z",
+   "captions": [
+    "Reforço da população de jacutinga em reserva do Paraná ganha apoio do Instituto Alok",
+    "Vítima da caça e do desmatamento, a jacutinga (Aburria jacutinga) foi levada à beira da extinção em muitas regiões da Mata Atlântica brasileira."
+   ],
    "translation": {
     "title": "Strengthening of the jacutinga population in Paraná reserve wins support from the Alok Institute",
     "excerpt": "",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Reforço da população de jacutinga em reserva do Paraná ganha apoio do Instituto Alok",
-    "Vítima da caça e do desmatamento, a jacutinga (Aburria jacutinga) foi levada à beira da extinção em muitas regiões da Mata Atlântica brasileira."
-   ]
+   }
   },
   {
    "id": "7ef85e35635c",
@@ -987,6 +1242,176 @@
    ]
   },
   {
+   "id": "ed9668457196",
+   "slug": "three-fifth-graders-raise-more-than-4-500-for-their-teacher-after-her-ed9668",
+   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+   "excerpt": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand.",
+   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-22T13:30:33.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Utah",
+   "country": "United States",
+   "lat": 39.3,
+   "lon": -111.7,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Utah\") and what happened (\"Raise\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+    "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand."
+   ]
+  },
+  {
+   "id": "bd7b0012013f",
+   "slug": "new-york-becomes-second-us-city-to-ban-surveillance-pricing-bd7b00",
+   "title": "New York Becomes Second US City to Ban Surveillance Pricing",
+   "excerpt": "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December.",
+   "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-22T12:00:45.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "New York",
+   "country": "United States",
+   "lat": 42.9,
+   "lon": -75.5,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-22, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-22"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Ban\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"New York\") and what happened (\"Becomes\")"
+    }
+   ],
+   "addedAt": "2026-12-22T14:31:45.898Z",
+   "captions": [
+    "New York Becomes Second US City to Ban Surveillance Pricing",
+    "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December."
+   ]
+  },
+  {
    "id": "7d34d917b945",
    "slug": "senado-aprova-regulamentacao-da-profissao-de-brigadistas-florestais-7d34d9",
    "title": "Senado aprova regulamentação da profissão de brigadistas florestais; vai para sanção de Lula",
@@ -1262,176 +1687,6 @@
     "reviewed": true,
     "corrected": true
    }
-  },
-  {
-   "id": "ed9668457196",
-   "slug": "three-fifth-graders-raise-more-than-4-500-for-their-teacher-after-her-ed9668",
-   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-   "excerpt": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand.",
-   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-22T13:30:33.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Utah",
-   "country": "United States",
-   "lat": 39.3,
-   "lon": -111.7,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Utah\") and what happened (\"Raise\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-    "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand."
-   ]
-  },
-  {
-   "id": "bd7b0012013f",
-   "slug": "new-york-becomes-second-us-city-to-ban-surveillance-pricing-bd7b00",
-   "title": "New York Becomes Second US City to Ban Surveillance Pricing",
-   "excerpt": "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December.",
-   "url": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-22T12:00:45.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "New York",
-   "country": "United States",
-   "lat": 42.9,
-   "lon": -75.5,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Ban\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"New York\") and what happened (\"Becomes\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "New York Becomes Second US City to Ban Surveillance Pricing",
-    "New York City became the second city in the nation to ban ‘personalized’ pricing practices by online retailers after legislation passed in mid-December."
-   ]
   },
   {
    "id": "64d7622ffa64",

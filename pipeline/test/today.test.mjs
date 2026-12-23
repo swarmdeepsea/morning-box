@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { captionsFor } from '../build.mjs';
-import { chooseToday, scoreOf, updateToday } from '../today.mjs';
+import { adultTheme, chooseToday, eligible, scoreOf, updateToday } from '../today.mjs';
 import { items } from './helpers.mjs';
 
 const stories = items.map((s) => ({ ...s, excerpt: s.excerpt.length < 40 ? `${s.title}. ${s.excerpt}` : s.excerpt, language: 'en', topic: 'community', captions: captionsFor(s) }));
@@ -79,4 +79,37 @@ test('Africa and Asia get a place when a good recent story exists, and never by 
   const weak = from('Africa', { title: 'The Return: a village library opens' });
   assert.ok(scoreOf(weak, D).score < 4 && !chooseToday([...others, weak], D).includes('Africa'), 'too few points');
   assert.ok(!chooseToday([...others, from('Africa', { published: '2026-12-01T08:00:00.000Z', topic: 'science' })], D).includes('Africa'), 'too old');
+});
+
+test('family-friendly: adult themes stay out of the seven', () => {
+  const real = [
+    ['‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children', 'On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon.'],
+    ['Strippers are the No. 1 donor of toys for this children’s hospital in Portland, with over $250,000 raised', 'The annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.'],
+  ];
+  for (const [title, excerpt] of real) {
+    const s = say(title, { excerpt, topic: 'kindness', place: 'Portland' });
+    assert.ok(!eligible(s) && !chooseToday([...stories, s], D).includes(s.id), title);
+  }
+  for (const words of ['sex workers', 'a nude calendar', 'naked bike ride', 'porn', 'drug dealers', 'cocaine', 'a beer festival', 'wine tasting', 'pub crawl', 'trabalhadoras do sexo', 'festival da cerveja', 'maconha']) {
+    assert.ok(adultTheme(say('Town raises money', { excerpt: `It was a day of ${words} and more.` })), words);
+    assert.ok(adultTheme(say('Cidade em festa', { excerpt: '', translation: { title: 'Town in party mood', excerpt: `A day of ${words}.` } })), `in the English: ${words}`);
+  }
+});
+
+test('family-friendly: no false alarms', () => {
+  const real = ['Scientists Help Tobacco Turn Over New Leaf as a Producer of Critical Chemo Drug', "These Christmas Decorations Are Made From Dal Lake's Weeds. Meet the Kashmiri Woman Behind Them", 'Making a clean living, one soap bar at a time'];
+  const words = ['sex education in schools', 'same-sex couples', 'both sexes', 'Essex, Sussex and Middlesex', 'the Gaza Strip', 'a comic strip', 'a naked mole-rat', 'visible to the naked eye', 'a new malaria drug', 'drug-resistant tuberculosis', 'the heroine of the day', 'a street in Beer, Devon', 'lamps made of wine bottles', 'an alcohol-free bar', 'Tata Trusts', 'uma madrugada de trabalho', 'a cotton gin', 'methane', 'uma pelada na praia', 'mais vendido na drogaria', 'a heroína do bairro'];
+  for (const t of real) assert.equal(adultTheme(say(t, { excerpt: '' })), null, t);
+  for (const w of words) assert.equal(adultTheme(say('Good day', { excerpt: `This is about ${w}.` })), null, w);
+});
+
+test('when one of the seven drops out, only its channel changes', () => {
+  const day = updateToday(null, stories, new Date(`${D}T05:00:00Z`));
+  for (const at of [0, 3, 6]) {
+    const gone = day.ids[at], next = updateToday(day, stories.map((s) => (s.id === gone ? { ...s, title: `Strippers: ${s.title}` } : s)), new Date(`${D}T08:00:00Z`));
+    assert.equal(new Set(next.ids).size, 7);
+    assert.ok(!next.ids.includes(gone));
+    assert.deepEqual(next.ids.filter((_, i) => i !== at), day.ids.filter((_, i) => i !== at));
+    assert.ok(most(pick(next.ids), 'source') <= 2);
+  }
 });

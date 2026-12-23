@@ -13,12 +13,13 @@ The TV Guide below the set lists everything. No account, no cookies, no trackers
 
 ## How stories are found
 
-1. Every 3 hours a GitHub Action reads the public RSS feeds in `pipeline/sources.json`. Feeds whose `robots.txt` did not allow it were left out when the list was made.
+1. About every hour a GitHub Action reads the public RSS feeds in `pipeline/sources.json`; GitHub sometimes runs it late. Feeds whose `robots.txt` did not allow it were left out when the list was made.
 2. Ten plain rules decide what gets on the TV. A story must pass all of them, and its source page must open.
 3. Reports of the same event become one story with "Also reported by". Votes in two houses of a parliament stay separate.
 4. Most Spanish and Portuguese stories are translated on the machine that runs the refresh (see [Translations](#translations)).
 5. "Today's 7" is picked by a score written out at the top of `pipeline/today.mjs`. `npm run openers` shows the next 7 mornings.
-6. The site is rebuilt as plain HTML and published on GitHub Pages.
+   Stories with adult themes (strippers, sex work, nudity, drugs, events built around alcohol) stay in the TV Guide but are never one of the seven.
+6. The site is rebuilt as plain HTML and published on GitHub Pages when a story or Today's 7 has changed, so at least once a day.
 
 Only the headline, the short feed summary (whole sentences, 200 characters at most), the author's name and the link are kept. Articles and photos stay with their publishers.
 No paid service, API key or large language model runs in this process.
@@ -26,7 +27,7 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-23, 01:27 UTC there were **149 stories** from 24 of 27 feeds on the TV, and **518 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-23, 04:57 UTC there were **152 stories** from 24 of 27 feeds on the TV, and **523 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
@@ -38,8 +39,8 @@ At the refresh of 2026-12-23, 01:27 UTC there were **149 stories** from 24 of 27
 | Not a promotion | Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done. | 22 |
 | One story, not a list | One story, not a list, podcast or newsletter. | 48 |
 | Not about harm | Not mainly about death, war, crime or abuse. | 28 |
-| Something went right | The headline says that something went right. | 244 |
-| A real event | It says who or where, and what happened. No opinion or plans in general. | 300 |
+| Something went right | The headline says that something went right. | 247 |
+| A real event | It says who or where, and what happened. No opinion or plans in general. | 304 |
 
 32 stories are in Spanish or Portuguese: 24 translations reviewed (23 of them corrected), 8 shown in the original.
 <!-- counts:end -->

@@ -12,6 +12,9 @@
 //   -3  alarming words ("fireball", "deadly"), even when it ends well
 //   -3  a summary about loss or illness, which the TV would show next
 //   -2  more than 7 days old
+// Family-friendly: a story whose headline or summary has an adult theme (strippers, sex work, nudity, porn, drugs, events built
+// around alcohol) is never one of the seven. It stays in the TV Guide. Whole words only, and words with an everyday meaning
+// count only in company: "wine festival" but not "wine bottles", "drug dealer" but not "cancer drug", never "sex education".
 // Only stories with a summary of 40 characters or more take part. At most 2 of the seven are shown in another language.
 // Seven are then taken from the top, spread over regions, sources and topics. A story under 4 points gets in only
 // if the day is too thin without it, and nothing repeats within 14 days while there are others.
@@ -31,6 +34,17 @@ const POLICY = words(`policy|policies|law|bill|ban|bans|minister|ministry|govern
 const BUSINESS = words(`business|businesses|startup|start-up|company|companies|crore|market|sales|selling|outselling|app|AI|platform|launch|launches|launched|product|device|boss|brand|commerciali[sz]e|award-winning|economy|livelihood|livelihoods`, 'iu');
 const ALARM = words(`fireball|explosion|trafficking|burning|deadly|deadliest|screams|killed|psychosis`, 'iu');
 const SAD = words(`lost|losing|died|dies|dead|death|killed|crisis|COVID-19|coronavirus|risk of dying|suffered|suffers`, 'iu');
+const ADULT = words([
+  'strippers?', 'striptease', 'strip (?:clubs?|joints?|shows?)', 'pole danc(?:ers?|ing)', 'lap danc(?:es?|ers?|ing)', 'exotic dancers?', 'burlesque', 'tatas for toys',
+  'sex (?:work|workers?|trade|industry|shops?|toys?|clubs?|part(?:y|ies)|tapes?|scenes?)', 'sexy', 'erotic\\p{L}*', 'orgasms?', 'brothels?', 'prostitut\\p{L}*', 'escort (?:service|agency)', 'onlyfans', 'playboy',
+  'porn', 'porno\\p{L}*', 'pornô', 'nude', 'nudes', 'nudity', 'nudists?', 'nudism', 'nudez', 'naked (?:man|men|woman|women|people|body|bodies|cyclists?|swim\\p{L}*|run\\p{L}*|bike|calendar|photo\\p{L}*)', 'topless', 'lingerie',
+  '(?:illegal|illicit|recreational|party|hard) drugs?', 'drug (?:dealers?|dealing|addict\\p{L}*|abuse|use|users?|traffick\\p{L}*|smuggl\\p{L}*|cartels?|lords?|busts?|overdoses?)', 'overdoses?', 'cocaine', 'heroin', 'meth', 'methamphetamines?', 'crack cocaine', 'fentanyl', 'opioids?', 'cannabis', 'marijuana', 'mdma', 'lsd', 'ketamine', 'magic mushrooms?', 'psilocybin', 'psychedelics?',
+  '(?:beer|wine|whiske?y|vodka|gin|rum|tequila|cocktails?|alcohol) (?:festivals?|fests?|tastings?|part(?:y|ies)|crawls?|nights?|bars?|pong|run|mile|competitions?|contests?)', '(?:pub|bar) crawls?', 'happy hour', 'oktoberfest', 'binge[- ]drinking', 'drunk', 'drunken', 'booze', 'boozy', 'hangovers?', 'breweries', 'brewery', 'distillery',
+  // Portuguese and Spanish
+  '(?:profissionais|profissional|trabalhador(?:a|as|es)?) do sexo', 'trabajador(?:a|as|es)? sexual(?:es)?', 'prostíbulos?', 'desnud[oa]s?', 'desnudez', 'maconha', 'marihuana', 'cocaína', 'heroína (?:injetável|inyectable)', 'tráfico de drogas', 'narcotráfico', 'usuári[oa]s de drogas', '(?:festival|festa|fiesta|feria) (?:da|de|de la|do|del) (?:cerveja|cerveza|vinho|vino|cachaça|tequila)', 'bêbad[oa]s?', 'borrach[oa]s?',
+].join('|'), 'iu');
+/** The words that keep a story out of the seven, or null. Reads the original and the English. */
+export const adultTheme = (s) => [s.title, s.excerpt, s.translation?.title, s.translation?.excerpt].filter(Boolean).join('. ').match(ADULT)?.[0] ?? null;
 const ACTS = 'someone does something', GOOD = 4;
 
 /** Shown in its own language: its publisher does not allow translations, or nobody has read the translation yet. */
@@ -38,7 +52,7 @@ export const isOriginal = (s) => s.language !== 'en' && !s.translation?.reviewed
 /** The headline that is scored. An unread translation is good enough to score by, though it is not shown. */
 const headline = (s) => s.translation?.title ?? s.title;
 const summary = (s) => (s.translation?.reviewed ? s.translation.excerpt : s.excerpt) ?? '';
-export const eligible = (s) => summary(s).length >= MIN_SUMMARY;
+export const eligible = (s) => summary(s).length >= MIN_SUMMARY && !adultTheme(s);
 
 /** Returns { score, why }, so a choice can always be explained. */
 export function scoreOf(s, date) {
@@ -60,13 +74,14 @@ export function scoreOf(s, date) {
   return { score: why.reduce((n, [p]) => n + p, 0), why };
 }
 
-/** Same date and same stories always give the same seven, best first. */
-export function chooseToday(stories, date, avoid = new Set()) {
+/** Same date and same stories always give the same seven, best first. `keep` lists ids that have their place already. */
+export function chooseToday(stories, date, avoid = new Set(), keep = []) {
   const pool = stories.filter(eligible).map((s) => { const { score, why } = scoreOf(s, date); return { s, score: score - (avoid.has(s.id) ? 100 : 0), acts: why.some(([, r]) => r === ACTS) }; })
     .sort((a, b) => b.score - a.score || luck(date, a.s.id).localeCompare(luck(date, b.s.id)));
-  const picked = [];
+  const picked = keep.map((id) => pool.find((p) => p.s.id === id)).filter(Boolean);
   const count = (key, value) => picked.filter(({ s }) => s[key] === value).length;
   for (const region of ['Africa', 'Asia']) {
+    if (picked.length === SEVEN || count('region', region)) continue;
     const best = pool.find(({ s, score }) => s.region === region && score >= GOOD && (Date.parse(`${date}T23:59:59Z`) - Date.parse(s.published)) / 864e5 <= 14
       && !count('source', s.source) && !(isOriginal(s) && picked.some((p) => isOriginal(p.s))));
     if (best) picked.push(best);
@@ -90,7 +105,14 @@ export function updateToday(state, stories, now = new Date()) {
   const date = now.toISOString().slice(0, 10);
   const able = stories.filter(eligible), live = new Set(able.map((s) => s.id));
   if (state?.date === date && state.rules === RULES && state.ids.length === Math.min(SEVEN, able.length) && state.ids.every((id) => live.has(id))) return state;
+  const sameDay = state?.date === date && state.rules === RULES;
   const history = Object.fromEntries(Object.entries({ ...state?.history, ...(state?.date && state.date !== date && { [state.date]: state.ids }) })
     .filter(([d]) => now - Date.parse(d) < KEEP_DAYS * 864e5));
-  return { date, rules: RULES, ids: chooseToday(stories, date, new Set(Object.values(history).flat())), history };
+  const avoid = new Set(Object.values(history).flat());
+  const kept = sameDay ? state.ids.filter((id) => live.has(id)) : [];
+  if (!kept.length) return { date, rules: RULES, ids: chooseToday(stories, date, avoid), history };
+  // One of the seven has gone during the day: only its channel changes.
+  const picks = chooseToday(stories, date, avoid, kept), fresh = picks.filter((id) => !kept.includes(id));
+  const ids = state.ids.map((id) => (live.has(id) ? id : fresh.shift())).filter(Boolean);
+  return { date, rules: RULES, ids: [...ids, ...fresh].slice(0, SEVEN), history };
 }

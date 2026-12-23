@@ -1,6 +1,7 @@
 import { after, before, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { access, mkdtemp, readFile, readdir, rm } from 'node:fs/promises';
+import { spawnSync } from 'node:child_process';
+import { access, mkdtemp, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { build, channels, settings } from '../build.mjs';
@@ -8,6 +9,7 @@ import { fitText, widthOf, wrap } from '../og.mjs';
 import { esc, languageNote, pictureHtml, textHtml, titleOf } from '../src/screen.js';
 import { homePage, storyPage } from '../templates.mjs';
 import { fill } from '../readme.mjs';
+import { shouldPublish, versionOf } from '../version.mjs';
 
 const read = async (f) => JSON.parse(await readFile(new URL(`../../data/${f}`, import.meta.url), 'utf8'));
 const site = { url: 'https://example.org/morning-box/', repo: 'https://github.com/example/morning-box' };
@@ -163,4 +165,26 @@ test('README: links come from the settings, counts from the data', async () => {
   const out = fill(text, { site, data, rejected });
   assert.ok(out.includes(`<${site.url}>`) && out.includes(`<${site.repo}>`) && out.includes(`**${data.stories.length} stories**`));
   assert.ok(fill(text, { site: { url: '', repo: '' }, data, rejected }).includes('not published yet'));
+});
+
+test('scheduled runs publish only when the live site is out of date', async () => {
+  const today = await read('today.json'), version = await versionOf(data, today);
+  assert.equal(version, JSON.parse(await page('version.json')).version);
+  assert.equal(await versionOf({ ...data, generatedAt: 'other', feeds: [] }, today), version, 'times and feeds do not count');
+  assert.notEqual(await versionOf(data, { ...today, date: '2027-01-01' }), version, 'a new day does');
+  const ask = (event, reply) => shouldPublish({ event, url: 'https://a.b/', version, fetchImpl: async () => reply }).then((r) => r.publish);
+  const says = (v) => new Response(JSON.stringify({ version: v }));
+  assert.equal(await ask('schedule', says(version)), false);
+  assert.equal(await ask('schedule', says('older')), true);
+  assert.equal(await ask('schedule', new Response('', { status: 404 })), true);
+  assert.equal(await ask('push', says(version)), true);
+  assert.equal(await ask('workflow_dispatch', says(version)), true);
+});
+
+test('the publish check runs as a script and hands its answer to the workflow', async () => {
+  const dir = await mkdtemp(path.join(os.tmpdir(), 'publish-')), out = path.join(dir, 'out');
+  await writeFile(out, '');
+  const run = spawnSync(process.execPath, [new URL('../version.mjs', import.meta.url).pathname], { env: { ...process.env, GITHUB_EVENT_NAME: 'push', GITHUB_OUTPUT: out }, encoding: 'utf8' });
+  assert.equal(run.status, 0, run.stderr);
+  assert.equal(await readFile(out, 'utf8'), 'publish=true\n');
 });

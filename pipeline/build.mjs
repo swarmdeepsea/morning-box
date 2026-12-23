@@ -140,6 +140,9 @@ async function writeJson(url, data) { // write then rename, so a crash never lea
   await rename(tmp, url);
 }
 
+/** What a visitor would notice, as text to compare. `today` changes every day, so every day counts as a change. */
+export const storyData = ({ stories = [], grouped = [] }, today) => JSON.stringify([stories, grouped, today?.date, today?.ids]);
+
 async function main() {
   const sources = await loadSources();
   const before = await readJson(STORIES, { stories: [], feeds: [] });
@@ -151,8 +154,8 @@ async function main() {
   for (const f of out.feeds) console.log(`${f.ok ? 'ok  ' : 'FAIL'} ${f.name}: ${f.ok ? `${f.items} items, ${f.inBox} in the box` : f.error}`);
   if (!out.feeds.some((f) => f.ok)) throw new Error('Every feed failed. Nothing written.');
 
-  const gist = (stories, grouped, rejected, feeds, day) => JSON.stringify([stories, grouped, rejected, feeds.map((f) => [f.name, f.ok]), day]);
-  const changed = gist(out.stories, out.grouped, out.rejected, out.feeds, out.today) !== gist(before.stories, before.grouped ?? [], beforeRejected.rejected, before.feeds, today);
+  // Only the stories and today's seven count. Times, feed counts and newly rejected items wait for the next real change.
+  const changed = storyData(out, out.today) !== storyData(before, today);
   const count = (key) => Object.entries(Object.groupBy ? Object.groupBy(out.stories, (s) => s[key]) : {}).map(([k, v]) => `${k} ${v.length}`).join(', ');
   console.log(`\n${out.stories.length} stories, ${out.grouped.length} more grouped with them (${out.added} new), ${out.rejected.length} rejected\nRegions: ${count('region')}`);
   if (!changed) return console.log('Nothing changed, files left as they were.');

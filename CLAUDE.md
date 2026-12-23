@@ -10,6 +10,7 @@ Read SPEC.md first: concept, hard rules, data fields, task queue.
 - `site/src/screen.js` draws the TV screen for both the build and the browser; `templates.mjs` pages; `og.mjs` share images (raise `VERSION` when the design changes)
 - `site/config.json` holds the published `SITE_URL` and `REPO_URL`; the environment wins over it
 - `site/art/` are copies. Never edit the originals. Sizes come from `layout.json`.
+- Scheduled runs publish only if `site/version.mjs` says the live `version.json` differs (stories, Today's 7 or code)
 - `sources.json`: `translate: false` means the publisher's terms forbid it; `homeOnly: true` means it only covers its own region
 - `sources.json`: `mixed: true` means the feed also carries ordinary news, so a headline must show a good outcome
 - Accepted stories are never re-filtered. To apply changed rules to everything, delete `data/stories.json` and `data/rejected.json` and refresh. Never delete `data/removed.json`.

@@ -19,6 +19,7 @@
     "test:site": "node --test site/test/*.test.mjs",
     "review": "node pipeline/review.mjs",
     "openers": "node pipeline/openers.mjs",
+    "test:model": "node pipeline/try-model.mjs",
     "readme": "node site/readme.mjs"
   },
   "dependencies": {

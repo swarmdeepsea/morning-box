@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-23T01:27:34.932Z",
+ "generatedAt": "2026-12-23T04:57:11.661Z",
  "rejected": [
+  {
+   "id": "834df482d200",
+   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "source": "Mongabay",
+   "published": "2026-12-23T03:00:21.000Z",
+   "rejectedAt": "2026-12-23T04:57:06.218Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Interview\""
+    }
+   ]
+  },
+  {
+   "id": "5fb95579e760",
+   "title": "Sea Pineapple Shells Offer A New Route To Turning CO₂ Into Methane",
+   "url": "https://www.asianscientist.com/2026/12/environment/sea-pineapple-shells-offer-a-new-route-to-turning-co%e2%82%82-into-methane/",
+   "source": "Asian Scientist",
+   "published": "2026-12-23T02:43:14.000Z",
+   "rejectedAt": "2026-12-23T04:57:06.218Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "470be7fd556a",
+   "title": "The hazy supply chain behind Chiang Mai’s smoke season",
+   "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
+   "source": "Mongabay",
+   "published": "2026-12-23T02:25:35.000Z",
+   "rejectedAt": "2026-12-23T04:57:06.218Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "85775fecc64c",
+   "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
+   "url": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
+   "source": "Mongabay",
+   "published": "2026-12-23T01:50:33.000Z",
+   "rejectedAt": "2026-12-23T04:57:06.218Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"expose\""
+    }
+   ]
+  },
+  {
+   "id": "9916ab40f68e",
+   "title": "A Harvard psychiatrist and Zen priest on why you might not need resolutions this year",
+   "url": "https://www.optimistdaily.com/2026/12/a-harvard-psychiatrist-and-zen-priest-on-why-you-might-not-need-resolutions-this-year/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-23T00:00:04.000Z",
+   "rejectedAt": "2026-12-23T04:57:06.218Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"you\""
+    }
+   ]
+  },
   {
    "id": "b4a39924d26f",
    "title": "Adventurous Gingerbread Man Escapes From Missouri Kindergarten Class to Travel the World",

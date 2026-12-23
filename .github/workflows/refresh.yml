@@ -1,11 +1,13 @@
 name: Refresh and deploy
 
-# Every 3 hours: read the feeds, save the new stories, build the site and put it on GitHub Pages.
+# About every hour; GitHub sometimes runs it late: read the feeds and save the new stories.
+# The site is built and put on GitHub Pages only if stories, Today's 7 or the code differ from what is live.
+# Today's 7 changes with the date, so the first run of each day always publishes.
 # The addresses come from site/config.json, unless the repository variables SITE_URL and REPO_URL say otherwise.
 # A push to main does the same. Before the first run, set Settings > Pages > Source to "GitHub Actions".
 on:
   schedule:
-    - cron: '17 */3 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,15 +25,26 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      publish: ${{ steps.live.outputs.publish }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      - name: Install, with up to 3 tries
+        run: |
+          for try in 1 2 3; do
+            npm ci && exit 0
+            echo "npm ci failed, try $try of 3"
+            if [ "$try" -lt 3 ]; then sleep $((try * 15)); fi
+          done
+          exit 1
         env:
           PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+          # The translation model runs on the CPU, so the large GPU files are not needed.
+          ONNXRUNTIME_NODE_INSTALL: skip
       # The site tests read live data, so an odd headline must not stop the feeds. They run on a push only.
       - run: npm run test:pipeline
       - if: github.event_name == 'push'
@@ -41,6 +54,9 @@ jobs:
         with:
           path: .cache/models
           key: models-${{ hashFiles('pipeline/translate.mjs', 'pipeline/marian.mjs') }}
+      - name: Check that the translation model works
+        if: github.event_name == 'push'
+        run: npm run test:model
       - run: npm run refresh
       - uses: actions/configure-pages@v6
       - name: Update the counts and links in the README
@@ -60,22 +76,31 @@ jobs:
           git commit -m "Refresh stories"
           git pull --rebase
           git push
+      - name: Compare with the live site
+        id: live
+        run: node site/version.mjs
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
       - name: Keep finished share images, so only new stories are drawn
+        if: steps.live.outputs.publish == 'true'
         uses: actions/cache@v6
         with:
           path: .cache/og
           key: og-${{ github.run_id }}
           restore-keys: og-
       - run: npm run build
+        if: steps.live.outputs.publish == 'true'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           REPO_URL: ${{ vars.REPO_URL }}
       - uses: actions/upload-pages-artifact@v5
+        if: steps.live.outputs.publish == 'true'
         with:
           path: dist
 
   deploy:
     needs: build
+    if: needs.build.outputs.publish == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     environment:
