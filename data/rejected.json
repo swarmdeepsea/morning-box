@@ -1,6 +1,192 @@
 {
- "generatedAt": "2026-12-23T12:18:29.287Z",
+ "generatedAt": "2026-12-23T19:35:58.637Z",
  "rejected": [
+  {
+   "id": "9546ae1ae1b4",
+   "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+   "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+   "source": "Good News Network",
+   "published": "2026-12-23T19:30:49.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "df5501e094e9",
+   "title": "Quatro cargas de troféus de caça são apreendidas no Aeroporto de Florianópolis",
+   "url": "https://conexaoplaneta.com.br/blog/quatro-cargas-de-trofeus-de-caca-sao-aprendidas-no-aeroporto-de-florianopolis/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-23T16:39:27.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"apreendidas\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "d5e941e8d483",
+   "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
+   "url": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/",
+   "source": "Mongabay",
+   "published": "2026-12-23T15:34:56.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"deaths\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "aef215e2d9b6",
+   "title": "How Businesses Can Verify the Environmental Claims of Their Energy Suppliers",
+   "url": "https://happyeconews.com/how-businesses-can-verify-the-environmental-claims-of-their-energy-suppliers/",
+   "source": "Happy Eco News",
+   "published": "2026-12-23T15:02:53.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"How Businesses Can\""
+    }
+   ]
+  },
+  {
+   "id": "6f9de9756ce8",
+   "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+   "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+   "source": "Mongabay",
+   "published": "2026-12-23T14:49:58.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "2f1f99a4662e",
+   "title": "Cambridge reaches 30 unicorn businesses, highlighting Britain's potential as an Innovation Nation.",
+   "url": "https://www.cam.ac.uk/news/cambridge-reaches-30-unicorn-businesses-highlighting-britains-potential-as-an-innovation-nation",
+   "source": "University of Cambridge",
+   "published": "2026-12-23T14:02:11.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "936a2022dafa",
+   "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+   "source": "Good News Network",
+   "published": "2026-12-23T14:00:12.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "4f5cb02c0a89",
+   "title": "El dengue avanza en Latinoamérica de la mano de El Niño: más de 800 muertos y 2.2 millones de casos",
+   "url": "https://es.mongabay.com/2026/12/dengue-avanza-latinoamerica-el-nino-muertos-millones-casos/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-23T13:33:45.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"muertos\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2f02c73f0a6d",
+   "title": "Man Who Spent Nearly 10 Years in Prison Is Now Giving Hundreds of Kids a Christmas to Remember",
+   "url": "https://www.sunnyskyz.com/good-news/6383/Man-Who-Spent-Nearly-10-Years-in-Prison-Is-Now-Giving-Hundreds-of-Kids-a-Christmas-to-Remember",
+   "source": "Sunny Skyz",
+   "published": "2026-12-23T13:00:00.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"Prison\""
+    }
+   ]
+  },
+  {
+   "id": "99a0da898a81",
+   "title": "As Nigerians Plan for 2027, Who Is Planning for Their Healthcare?",
+   "url": "https://nigeriahealthwatch.com/articles/thought-leadership/as-nigerians-plan-for-2027-who-is-planning-for-their-healthcare/",
+   "source": "Nigeria Health Watch",
+   "published": "2026-12-23T12:54:33.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Question, not a specific event: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "d09b0a2dd2fa",
+   "title": "“Narcoareneros”: las denuncias que hizo el defensor Vicente Landín por la extracción ilegal de arena en México antes de ser asesinado",
+   "url": "https://es.mongabay.com/2026/12/vicente-landin-defensor-asesinado-extraccion-ilegal-arena-mexico/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-23T12:03:24.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"Narcoareneros\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"denuncias\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "98ac5da6c1c9",
    "title": "From Protecting Sacred Hills to Earning ₹26 Lakh, Gram Sabhas Are Exercising Their Legal Rights. Here’s How",
@@ -12,6 +198,46 @@
     {
      "rule": "concrete",
      "reason": "Advice, opinion or background, not a specific event: \"Here’s How\""
+    }
+   ]
+  },
+  {
+   "id": "885a62ec6f3d",
+   "title": "29 avanços da ciência em 2026: Retrospectiva do Bem SNB",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/23/retrospectiva-2026-avancos-ciencia",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-23T11:25:36.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Retrospectiva\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "567b5476e97c",
+   "title": "Negocios a costa del medioambiente en 2026: pagos ocultos, 5000 hectáreas de humedal secadas para agricultura, centros de datos en un valle que se queda sin agua y más",
+   "url": "https://es.mongabay.com/2026/12/negocios-afectan-medioambiente-2026-latinoamerica/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-23T11:13:49.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -48,6 +274,20 @@
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "d7f624d86646",
+   "title": "Regenerative agriculture project delivers early results for more than 2,600 Mozambican farmers",
+   "url": "https://farmersreviewafrica.com/regenerative-agriculture-project-delivers-early-results-for-more-than-2600-mozambican-farmers/",
+   "source": "Farmers Review Africa",
+   "published": "2026-12-23T10:30:32.000Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
     }
    ]
   },
@@ -5027,8 +5267,12 @@
    "url": "https://www.cam.ac.uk/research/news/simply-restoring-biodiversity-wont-make-ecosystems-healthier-say-researchers",
    "source": "University of Cambridge",
    "published": "2026-12-09T19:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Says what does not work, not a specific event: \"won’t\""
@@ -5055,8 +5299,12 @@
    "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-09T14:50:35.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "no-roundup",
      "reason": "Roundup or regular column: \"What We’re Reading\""
@@ -5073,8 +5321,12 @@
    "url": "https://www.cam.ac.uk/research/news/signs-of-newborn-moons-spotted-in-orions-jewel",
    "source": "University of Cambridge",
    "published": "2026-12-09T14:42:58.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-23T19:35:50.080Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-09, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"

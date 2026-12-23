@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:18:29.287Z",
+ "generatedAt": "2026-12-23T19:35:58.637Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 34
+   "inBox": 37
   },
   {
    "name": "The Optimist Daily",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 26
+   "inBox": 27
   },
   {
    "name": "Village Square",
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 30,
+   "error": null,
    "inBox": 2
   },
   {
@@ -108,9 +108,9 @@
   {
    "name": "Nigeria Health Watch",
    "url": "https://nigeriahealthwatch.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -119,7 +119,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 20
+   "inBox": 21
   },
   {
    "name": "Conexão Planeta",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 5
+   "inBox": 6
   },
   {
    "name": "Mongabay Brasil",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 14
+   "inBox": 17
   },
   {
    "name": "Global Voices",
@@ -188,9 +188,9 @@
   {
    "name": "Farmers Review Africa",
    "url": "https://farmersreviewafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 1
   },
   {
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 0
   },
   {
@@ -220,21 +220,106 @@
  ],
  "stories": [
   {
-   "id": "b09a149035c6",
-   "slug": "this-ancient-plant-is-saving-malis-herds-b09a14",
-   "title": "This ancient plant is saving Mali’s herds",
-   "excerpt": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals.",
-   "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
-   "source": "Mongabay",
-   "author": "Juan Maza",
-   "published": "2026-12-23T10:47:32.000Z",
+   "id": "6eb6220ab528",
+   "slug": "his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-6eb622",
+   "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+   "excerpt": "",
+   "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+   "source": "Good News Network",
+   "author": "Gabriel Kinder",
+   "published": "2026-12-23T16:30:13.000Z",
    "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "Mali",
-   "country": "Mali",
-   "lat": 17,
-   "lon": -4,
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Grandfather\") and what happened (\"Freeing\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+    "Reported by Good News Network"
+   ]
+  },
+  {
+   "id": "3821bfb7110d",
+   "slug": "young-people-take-on-the-challenges-of-protecting-the-natural-world-3821bf",
+   "title": "Young people take on the challenges of protecting the natural world in 2026",
+   "excerpt": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature.",
+   "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
+   "source": "Mongabay",
+   "author": "David Brown",
+   "published": "2026-12-23T16:00:33.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
    "topic": "nature",
    "checks": [
     {
@@ -289,19 +374,457 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"saving\""
+     "reason": "Headline shows something going right: \"take on\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Mali\") and what happened (\"plant\")"
+     "reason": "Names who or where (\"Kids\") and what happened (\"take\")"
     }
    ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
+   "addedAt": "2026-12-23T19:35:50.080Z",
    "captions": [
-    "This ancient plant is saving Mali’s herds",
-    "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals."
+    "Young people take on the challenges of protecting the natural world in 2026",
+    "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature."
+   ]
+  },
+  {
+   "id": "8cb6e4ef1944",
+   "slug": "first-state-of-the-arctic-report-published-without-noaa-support-8cb6e4",
+   "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+   "excerpt": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA).",
+   "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+   "source": "Mongabay",
+   "author": "Bobby Bascomb",
+   "published": "2026-12-23T15:14:20.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "United States",
+   "country": "United States",
+   "lat": 38,
+   "lon": -97,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"First\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United States\") and what happened (\"published\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+    "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA)."
+   ]
+  },
+  {
+   "id": "a17350806f3b",
+   "slug": "alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-a17350",
+   "title": "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
+   "excerpt": "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios. Jovens indígenas, muito atentos, acompanham a conversa.",
+   "url": "https://conexaoplaneta.com.br/blog/alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-corredor-de-biodiversidade-em-ms/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-23T14:22:37.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-23 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"proteger\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"indígenas\") and what happened (\"ajuda\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "translation": {
+    "title": "Alliance between Kadiwéu indigenous and farmers helps protect biodiversity corridor in MS",
+    "excerpt": "By Gustavo Faleiros* Eudes de Souza opens a large map on the wooden table in front of the fire brigade station. Young indigenous people, very attentive, accompany the conversation.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
+    "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios.",
+    "Jovens indígenas, muito atentos, acompanham a conversa."
+   ]
+  },
+  {
+   "id": "c0d2d053afa1",
+   "slug": "how-fishermen-and-women-along-bihars-gandak-river-became-guardians-of-c0d2d0",
+   "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
+   "excerpt": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife.",
+   "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+   "source": "The Better India",
+   "author": "Sriroopa Dutta",
+   "published": "2026-12-23T13:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Bihar",
+   "country": "India",
+   "lat": 25.1,
+   "lon": 85.31,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Bihar\") and what happened (\"Became\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
+    "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species.",
+    "52 stories. 52 reasons to protect India’s wildlife."
+   ]
+  },
+  {
+   "id": "4100f7655288",
+   "slug": "largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes-4100f7",
+   "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+   "excerpt": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation.",
+   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-23T12:30:38.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "United Kingdom",
+   "country": "United Kingdom",
+   "lat": 54,
+   "lon": -2,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United Kingdom\") and what happened (\"Wind\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+    "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation."
+   ]
+  },
+  {
+   "id": "5593b1acda38",
+   "slug": "pai-doa-medula-salva-o-filho-de-3-anos-e-ele-vai-passar-o-natal-com-5593b1",
+   "title": "Pai doa medula, salva o filho de 3 anos e ele vai passar o Natal com família",
+   "excerpt": "O maior presente de Natal nem sempre é comprado em lojas.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/23/pai-doa-medula-filho-leucemia-natal-familia",
+   "source": "Só Notícia Boa",
+   "author": "Rinaldo de Oliveira",
+   "published": "2026-12-23T10:42:24.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"salva\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Pai\") and what happened (\"doa\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "translation": {
+    "title": "Father of the medulla, saves the son of 3 and he will spend Christmas with family",
+    "excerpt": "The biggest Christmas gift isn't always bought in stores.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Pai doa medula, salva o filho de 3 anos e ele vai passar o Natal com família",
+    "O maior presente de Natal nem sempre é comprado em lojas."
    ]
   },
   {
@@ -645,90 +1168,6 @@
    ]
   },
   {
-   "id": "77169efaaa4d",
-   "slug": "from-seed-banks-to-poultry-this-up-school-is-teaching-75-girls-to-farm-77169e",
-   "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
-   "excerpt": "",
-   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
-   "source": "The Better India",
-   "published": "2026-12-23T06:30:38.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Uttar Pradesh",
-   "country": "India",
-   "lat": 26.85,
-   "lon": 80.95,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Uttar Pradesh\") and what happened (\"Teaching\")"
-    }
-   ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
-   "captions": [
-    "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
-    "Reported by The Better India"
-   ]
-  },
-  {
    "id": "ffc770054a96",
    "slug": "in-rainy-meghalaya-small-businesses-run-on-sunshine-ffc770",
    "title": "In rainy Meghalaya, small businesses run on sunshine",
@@ -815,6 +1254,432 @@
    ]
   },
   {
+   "id": "27c4fcf5dd8a",
+   "slug": "santa-still-reaches-the-most-remote-places-on-earth-thanks-to-the-27c4fc",
+   "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+   "excerpt": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life.",
+   "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-23T16:00:04.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"PassItOn.com\") and what happened (\"Reaches\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+    "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life."
+   ]
+  },
+  {
+   "id": "57c1810b6f34",
+   "slug": "a-trip-through-a-wolfs-gut-helps-blueberries-grow-57c181",
+   "title": "A trip through a wolf’s gut helps blueberries grow",
+   "excerpt": "In July and August, the gray wolves of northern Minnesota have a considerable appetite for fruit. At the height of the season, berries can account for 83% of an adult wolf’s weekly diet.",
+   "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
+   "source": "Mongabay",
+   "author": "Rhett A. Butler",
+   "published": "2026-12-23T14:00:21.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Minnesota",
+   "country": "United States",
+   "lat": 46.3,
+   "lon": -94.3,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"helps\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Minnesota\") and what happened (\"helps\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "A trip through a wolf’s gut helps blueberries grow",
+    "In July and August, the gray wolves of northern Minnesota have a considerable appetite for fruit.",
+    "At the height of the season, berries can account for 83% of an adult wolf’s weekly diet."
+   ]
+  },
+  {
+   "id": "b09a149035c6",
+   "slug": "this-ancient-plant-is-saving-malis-herds-b09a14",
+   "title": "This ancient plant is saving Mali’s herds",
+   "excerpt": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals.",
+   "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+   "source": "Mongabay",
+   "author": "Juan Maza",
+   "published": "2026-12-23T10:47:32.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Mali",
+   "country": "Mali",
+   "lat": 17,
+   "lon": -4,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"saving\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mali\") and what happened (\"plant\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "This ancient plant is saving Mali’s herds",
+    "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals."
+   ]
+  },
+  {
+   "id": "77169efaaa4d",
+   "slug": "from-seed-banks-to-poultry-this-up-school-is-teaching-75-girls-to-farm-77169e",
+   "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
+   "excerpt": "",
+   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
+   "source": "The Better India",
+   "published": "2026-12-23T06:30:38.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Uttar Pradesh",
+   "country": "India",
+   "lat": 26.85,
+   "lon": 80.95,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Uttar Pradesh\") and what happened (\"Teaching\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
+    "Reported by The Better India"
+   ]
+  },
+  {
+   "id": "b1013495ad9f",
+   "slug": "at-2-000-metres-this-arunachal-pradesh-observatory-is-bringing-the-b10134",
+   "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
+   "excerpt": "What if a trip to a remote Himalayan town could take you closer to the stars? Anini, tucked away in Arunachal Pradesh's Dibang Valley, is now home to Northeast India's first astro-tourism observatory!",
+   "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
+   "source": "The Better India",
+   "author": "Sriroopa Dutta",
+   "published": "2026-12-23T05:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Arunachal Pradesh",
+   "country": "India",
+   "lat": 28.22,
+   "lon": 94.73,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Arunachal Pradesh\") and what happened (\"Bringing\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
+    "What if a trip to a remote Himalayan town could take you closer to the stars?",
+    "Anini, tucked away in Arunachal Pradesh's Dibang Valley, is now home to Northeast India's first astro-tourism observatory!"
+   ]
+  },
+  {
    "id": "b6eb5816c52b",
    "slug": "dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-b6eb58",
    "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
@@ -897,6 +1762,92 @@
    "captions": [
     "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
     "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation."
+   ]
+  },
+  {
+   "id": "c9b462fa4edb",
+   "slug": "this-duos-1-hour-soil-test-is-helping-20000-farmers-know-which-c9b462",
+   "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
+   "excerpt": "For years, Santosh Kumar had followed the same farming practices as his father and grandfather. He knew when to prepare his fields and how much fertiliser to apply.",
+   "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
+   "source": "The Better India",
+   "author": "Raajwrita Dutta",
+   "published": "2026-12-23T02:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Uttar Pradesh",
+   "country": "India",
+   "lat": 26.85,
+   "lon": 80.95,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Uttar Pradesh\") and what happened (\"Test\")"
+    }
+   ],
+   "addedAt": "2026-12-23T04:57:06.218Z",
+   "captions": [
+    "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
+    "For years, Santosh Kumar had followed the same farming practices as his father and grandfather.",
+    "He knew when to prepare his fields and how much fertiliser to apply."
    ]
   },
   {
@@ -1241,178 +2192,6 @@
    "captions": [
     "‘Tatas for Toys’ strippers break own record, raising $70K for hospitalized children",
     "On December 18, Tatas for Toys hosted their 16th annual fundraiser at the Aladdin Theater in Portland, Oregon."
-   ]
-  },
-  {
-   "id": "b1013495ad9f",
-   "slug": "at-2-000-metres-this-arunachal-pradesh-observatory-is-bringing-the-b10134",
-   "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
-   "excerpt": "What if a trip to a remote Himalayan town could take you closer to the stars? Anini, tucked away in Arunachal Pradesh's Dibang Valley, is now home to Northeast India's first astro-tourism observatory!",
-   "url": "https://thebetterindia.com/conservation/nature/anini-arunachal-northeast-first-astro-tourism-observatory-12938589",
-   "source": "The Better India",
-   "author": "Sriroopa Dutta",
-   "published": "2026-12-23T05:30:37.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Arunachal Pradesh",
-   "country": "India",
-   "lat": 28.22,
-   "lon": 94.73,
-   "topic": "science",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Arunachal Pradesh\") and what happened (\"Bringing\")"
-    }
-   ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
-   "captions": [
-    "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
-    "What if a trip to a remote Himalayan town could take you closer to the stars?",
-    "Anini, tucked away in Arunachal Pradesh's Dibang Valley, is now home to Northeast India's first astro-tourism observatory!"
-   ]
-  },
-  {
-   "id": "c9b462fa4edb",
-   "slug": "this-duos-1-hour-soil-test-is-helping-20000-farmers-know-which-c9b462",
-   "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
-   "excerpt": "For years, Santosh Kumar had followed the same farming practices as his father and grandfather. He knew when to prepare his fields and how much fertiliser to apply.",
-   "url": "https://thebetterindia.com/farming/ekosight-portable-soil-testing-kit-farmers-12933653",
-   "source": "The Better India",
-   "author": "Raajwrita Dutta",
-   "published": "2026-12-23T02:30:37.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Uttar Pradesh",
-   "country": "India",
-   "lat": 26.85,
-   "lon": 80.95,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Uttar Pradesh\") and what happened (\"Test\")"
-    }
-   ],
-   "addedAt": "2026-12-23T04:57:06.218Z",
-   "captions": [
-    "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
-    "For years, Santosh Kumar had followed the same farming practices as his father and grandfather.",
-    "He knew when to prepare his fields and how much fertiliser to apply."
    ]
   },
   {
