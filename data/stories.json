@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:19:57.671Z",
+ "generatedAt": "2026-12-24T07:26:25.975Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 3
+   "inBox": 4
   },
   {
    "name": "Good Good Good",
@@ -47,7 +47,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 10
+   "inBox": 11
   },
   {
    "name": "Reasons to be Cheerful",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 27
+   "inBox": 28
   },
   {
    "name": "Village Square",
@@ -220,6 +220,260 @@
  ],
  "stories": [
   {
+   "id": "4b98e2a6535c",
+   "slug": "un-world-restoration-flagships-land-restoration-awards-honor-brazil-4b98e2",
+   "title": "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
+   "excerpt": "",
+   "url": "https://happyeconews.com/un-world-restoration-flagships-land-restoration/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2026-12-24T07:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Restoration\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Restoration\") and what happened (\"Awards\")"
+    }
+   ],
+   "addedAt": "2026-12-24T07:26:18.179Z",
+   "captions": [
+    "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
+    "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "db2ce0848705",
+   "slug": "farming-beyond-the-border-fence-how-bsf-helps-punjabs-farmers-reach-db2ce0",
+   "title": "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land",
+   "excerpt": "A tractor heading towards a field is an ordinary sight in Punjab.",
+   "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
+   "source": "The Better India",
+   "author": "Avantika Krishna",
+   "published": "2026-12-24T06:30:38.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Helps\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Farmers\") and what happened (\"Helps\")"
+    }
+   ],
+   "addedAt": "2026-12-24T07:26:18.179Z",
+   "captions": [
+    "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land",
+    "A tractor heading towards a field is an ordinary sight in Punjab."
+   ]
+  },
+  {
+   "id": "6099e5951172",
+   "slug": "thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free-6099e5",
+   "title": "Thailand’s bigger rooftop solar subsidy could make small systems free",
+   "excerpt": "",
+   "url": "https://www.optimistdaily.com/2026/12/thailands-bigger-rooftop-solar-subsidy-could-make-small-systems-free/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-24T00:00:05.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Thailand",
+   "country": "Thailand",
+   "lat": 15,
+   "lon": 100,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Thailand\") and what happened (\"make\")"
+    }
+   ],
+   "addedAt": "2026-12-24T07:26:18.179Z",
+   "captions": [
+    "Thailand’s bigger rooftop solar subsidy could make small systems free",
+    "Reported by The Optimist Daily"
+   ]
+  },
+  {
    "id": "dabd22fa18f8",
    "slug": "rudolfo-nao-e-o-unico-a-brilhar-cientistas-descobrem-um-segredo-dabd22",
    "title": "Rudolfo não é o único a brilhar: cientistas descobrem um segredo luminoso dos cervos",
@@ -299,16 +553,16 @@
     }
    ],
    "addedAt": "2026-12-24T00:19:51.749Z",
+   "captions": [
+    "Rudolfo não é o único a brilhar: cientistas descobrem um segredo luminoso dos cervos",
+    "Chega a época do Natal e volta a circular a história de Rudolfo, a rena de nariz vermelho que ajuda a iluminar o caminho do trenó do Papai Noel."
+   ],
    "translation": {
     "title": "Rudolph is not the only one shining: scientists discover a bright secret of deer",
     "excerpt": "",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Rudolfo não é o único a brilhar: cientistas descobrem um segredo luminoso dos cervos",
-    "Chega a época do Natal e volta a circular a história de Rudolfo, a rena de nariz vermelho que ajuda a iluminar o caminho do trenó do Papai Noel."
-   ]
+   }
   },
   {
    "id": "6eb6220ab528",
@@ -1004,261 +1258,6 @@
    ]
   },
   {
-   "id": "c7c5f9cc7b6a",
-   "slug": "mustard-yield-in-winter-why-protecting-bees-should-be-part-of-indias-c7c5f9",
-   "title": "Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices",
-   "excerpt": "India's rabi sowing season is presenting a mixed picture this winter. While the area under wheat and gram has declined compared with the previous year, mustard is moving in the opposite direction.",
-   "url": "https://thebetterindia.com/wildlife/how-bees-improve-mustard-crop-yield-india-pollination-12939402",
-   "source": "The Better India",
-   "author": "Sriroopa Dutta",
-   "published": "2026-12-23T08:25:57.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "India",
-   "country": "India",
-   "lat": 20,
-   "lon": 77,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Protecting\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"India\") and what happened (\"Protecting\")"
-    }
-   ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
-   "captions": [
-    "Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices",
-    "India's rabi sowing season is presenting a mixed picture this winter.",
-    "While the area under wheat and gram has declined compared with the previous year, mustard is moving in the opposite direction."
-   ]
-  },
-  {
-   "id": "a5f1307f18bc",
-   "slug": "kenya-completes-42-days-with-no-new-ebola-cases-a5f130",
-   "title": "Kenya completes 42 days with no new Ebola cases",
-   "excerpt": "",
-   "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
-   "source": "WHO Africa",
-   "published": "2026-12-23T08:12:45.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "Kenya",
-   "country": "Kenya",
-   "lat": 1,
-   "lon": 38,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"completes\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Kenya\") and what happened (\"completes\")"
-    }
-   ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
-   "captions": [
-    "Kenya completes 42 days with no new Ebola cases",
-    "Reported by WHO Africa"
-   ]
-  },
-  {
-   "id": "3986b2f200e9",
-   "slug": "orphaned-hippo-rescued-in-kenya-finds-a-safe-home-at-kaluku-3986b2",
-   "title": "Orphaned Hippo Rescued in Kenya Finds a Safe Home at Kaluku",
-   "excerpt": "Orphaned hippo rescued in Kenya, Bumpy now paddles, naps, and chatters his way through life at the Sheldrick Wildlife Trust's Kaluku unit after losing his mother.",
-   "url": "https://happyeconews.com/orphaned-hippo-rescued-in-kenya/",
-   "source": "Happy Eco News",
-   "author": "Jospin Issa Ludunge",
-   "published": "2026-12-23T07:00:00.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "Kenya",
-   "country": "Kenya",
-   "lat": 1,
-   "lon": 38,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Rescued\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Kenya\") and what happened (\"Rescued\")"
-    }
-   ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
-   "captions": [
-    "Orphaned Hippo Rescued in Kenya Finds a Safe Home at Kaluku",
-    "Orphaned hippo rescued in Kenya, Bumpy now paddles, naps, and chatters his way through life at the Sheldrick Wildlife Trust's Kaluku unit after losing his mother."
-   ]
-  },
-  {
    "id": "27c4fcf5dd8a",
    "slug": "santa-still-reaches-the-most-remote-places-on-earth-thanks-to-the-27c4fc",
    "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
@@ -1512,6 +1511,261 @@
    "captions": [
     "This ancient plant is saving Mali’s herds",
     "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals."
+   ]
+  },
+  {
+   "id": "c7c5f9cc7b6a",
+   "slug": "mustard-yield-in-winter-why-protecting-bees-should-be-part-of-indias-c7c5f9",
+   "title": "Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices",
+   "excerpt": "India's rabi sowing season is presenting a mixed picture this winter. While the area under wheat and gram has declined compared with the previous year, mustard is moving in the opposite direction.",
+   "url": "https://thebetterindia.com/wildlife/how-bees-improve-mustard-crop-yield-india-pollination-12939402",
+   "source": "The Better India",
+   "author": "Sriroopa Dutta",
+   "published": "2026-12-23T08:25:57.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "India",
+   "country": "India",
+   "lat": 20,
+   "lon": 77,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Protecting\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"India\") and what happened (\"Protecting\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "Mustard Yield in Winter: Why Protecting Bees Should Be Part of India’s Farming Practices",
+    "India's rabi sowing season is presenting a mixed picture this winter.",
+    "While the area under wheat and gram has declined compared with the previous year, mustard is moving in the opposite direction."
+   ]
+  },
+  {
+   "id": "a5f1307f18bc",
+   "slug": "kenya-completes-42-days-with-no-new-ebola-cases-a5f130",
+   "title": "Kenya completes 42 days with no new Ebola cases",
+   "excerpt": "",
+   "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+   "source": "WHO Africa",
+   "published": "2026-12-23T08:12:45.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Kenya",
+   "country": "Kenya",
+   "lat": 1,
+   "lon": 38,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"completes\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Kenya\") and what happened (\"completes\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "Kenya completes 42 days with no new Ebola cases",
+    "Reported by WHO Africa"
+   ]
+  },
+  {
+   "id": "3986b2f200e9",
+   "slug": "orphaned-hippo-rescued-in-kenya-finds-a-safe-home-at-kaluku-3986b2",
+   "title": "Orphaned Hippo Rescued in Kenya Finds a Safe Home at Kaluku",
+   "excerpt": "Orphaned hippo rescued in Kenya, Bumpy now paddles, naps, and chatters his way through life at the Sheldrick Wildlife Trust's Kaluku unit after losing his mother.",
+   "url": "https://happyeconews.com/orphaned-hippo-rescued-in-kenya/",
+   "source": "Happy Eco News",
+   "author": "Jospin Issa Ludunge",
+   "published": "2026-12-23T07:00:00.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Kenya",
+   "country": "Kenya",
+   "lat": 1,
+   "lon": 38,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-23"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Rescued\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Kenya\") and what happened (\"Rescued\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "Orphaned Hippo Rescued in Kenya Finds a Safe Home at Kaluku",
+    "Orphaned hippo rescued in Kenya, Bumpy now paddles, naps, and chatters his way through life at the Sheldrick Wildlife Trust's Kaluku unit after losing his mother."
    ]
   },
   {

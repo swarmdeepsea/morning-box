@@ -1,6 +1,98 @@
 {
- "generatedAt": "2026-12-24T00:19:57.671Z",
+ "generatedAt": "2026-12-24T07:26:25.975Z",
  "rejected": [
+  {
+   "id": "baa07cdda241",
+   "title": "Translating environmental negotiations to action on the ground [Commentary]",
+   "url": "https://india.mongabay.com/2026/12/translating-environmental-negotiations-to-action-on-the-ground-commentary/",
+   "source": "Mongabay India",
+   "published": "2026-12-24T09:01:57.000Z",
+   "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Commentary\""
+    }
+   ]
+  },
+  {
+   "id": "bbb8e101783c",
+   "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+   "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+   "source": "Mongabay",
+   "published": "2026-12-24T05:44:08.000Z",
+   "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "012acce822a5",
+   "title": "After Losing His Parents, He Built a Support System for Seniors Living Alone",
+   "url": "https://thebetterindia.com/senior-citizens/tarun-sharma-yodda-eldercare-emergency-care-12937200",
+   "source": "The Better India",
+   "published": "2026-12-24T05:30:37.000Z",
+   "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"Losing\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "7e0f264e0278",
+   "title": "No Rancho dos Gnomos, Shell explora novo recinto, enquanto Ishtaar recebe cuidados veterinários",
+   "url": "https://conexaoplaneta.com.br/blog/no-rancho-dos-gnomos-shell-explora-novo-recinto-enquanto-ishtaar-recebe-cuidados-veterinarios/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-24T02:33:34.000Z",
+   "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "322eedb3241e",
+   "title": "Dear India, Our 2026 Report Card Is In. These Are the Lives We Changed Together",
+   "url": "https://thebetterindia.com/changemakers/the-better-india-impact-report-card-2026-12940472",
+   "source": "The Better India",
+   "published": "2026-12-24T02:30:37.000Z",
+   "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "98aec41812ea",
+   "title": "Getting up close and personal with Tasmania’s tallest trees",
+   "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+   "source": "Mongabay",
+   "published": "2026-12-24T01:10:14.000Z",
+   "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
   {
    "id": "369ea078be6c",
    "title": "Heading to the Theater This Christmas? 5 Blockbusters to Add to Your Watch List",
