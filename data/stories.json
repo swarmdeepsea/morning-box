@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T15:42:49.042Z",
+ "generatedAt": "2026-12-24T21:18:06.098Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 39
+   "inBox": 41
   },
   {
    "name": "The Optimist Daily",
@@ -20,9 +20,9 @@
   {
    "name": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/rss.xml",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 100,
+   "error": null,
    "inBox": 11
   },
   {
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": true,
-   "items": 30,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 415",
    "inBox": 2
   },
   {
@@ -167,7 +167,7 @@
    "ok": true,
    "items": 15,
    "error": null,
-   "inBox": 1
+   "inBox": 2
   },
   {
    "name": "UK Research and Innovation",
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 415",
    "inBox": 0
   },
   {
@@ -219,6 +219,261 @@
   }
  ],
  "stories": [
+  {
+   "id": "c3b5fda40cba",
+   "slug": "green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-c3b5fd",
+   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+   "excerpt": "A new pastime is taking root across the world thanks to a software designer who loves old trees.",
+   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-24T20:00:59.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"App\") and what happened (\"Builds\")"
+    }
+   ],
+   "addedAt": "2026-12-24T21:17:53.266Z",
+   "captions": [
+    "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+    "A new pastime is taking root across the world thanks to a software designer who loves old trees."
+   ]
+  },
+  {
+   "id": "417ee8d0f48d",
+   "slug": "nerve-implant-restores-bladder-and-bowel-control-in-animals-with-417ee8",
+   "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
+   "excerpt": "",
+   "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
+   "source": "University of Cambridge",
+   "author": "Sarah Collins",
+   "published": "2026-12-24T19:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "lat": 52.2,
+   "lon": 0.12,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"restores\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Cambridge\") and what happened (\"restores\")"
+    }
+   ],
+   "addedAt": "2026-12-24T21:17:53.266Z",
+   "captions": [
+    "Nerve implant restores bladder and bowel control in animals with spinal injury",
+    "Reported by University of Cambridge"
+   ]
+  },
+  {
+   "id": "f4dd2371d748",
+   "slug": "seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-f4dd23",
+   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+   "excerpt": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises.",
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-24T16:30:59.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Seoul",
+   "country": "South Korea",
+   "lat": 37.57,
+   "lon": 126.98,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Return\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Seoul\") and what happened (\"Sees\")"
+    }
+   ],
+   "addedAt": "2026-12-24T21:17:53.266Z",
+   "captions": [
+    "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+    "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises."
+   ]
+  },
   {
    "id": "9c07a0bebd10",
    "slug": "sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-9c07a0",
@@ -305,99 +560,6 @@
    ]
   },
   {
-   "id": "af0a8f647f04",
-   "slug": "three-inmates-rush-into-burning-home-to-rescue-2-children-and-their-af0a8f",
-   "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-   "excerpt": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside.",
-   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-24T15:00:26.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Rescue\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Inmates\") and what happened (\"Rush\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "alsoReportedBy": [
-    {
-     "source": "Sunny Skyz",
-     "title": "Three Kentucky Inmates Rush Into Burning Home to Save Grandmother and Two Young Children",
-     "url": "https://www.sunnyskyz.com/good-news/6381/Three-Kentucky-Inmates-Rush-Into-Burning-Home-to-Save-Grandmother-and-Two-Young-Children",
-     "language": "en"
-    }
-   ],
-   "captions": [
-    "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-    "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside."
-   ]
-  },
-  {
    "id": "099c2bb38f4f",
    "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
    "title": "Botanists discover a new tree species and reclassify another in China",
@@ -480,91 +642,6 @@
    "captions": [
     "Botanists discover a new tree species and reclassify another in China",
     "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
-   ]
-  },
-  {
-   "id": "845a9ead77b3",
-   "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
-   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-   "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each.",
-   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-24T13:00:09.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Texas",
-   "country": "United States",
-   "lat": 31.5,
-   "lon": -99.3,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Texas\") and what happened (\"Spend\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-    "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
    ]
   },
   {
@@ -732,16 +809,16 @@
     }
    ],
    "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Bebê que não viveria até os 2 anos vai passar o primeiro Natal saudável, com ajuda de Ryan Reynolds",
+    "Colocar a estrela no topo da árvore é o momento mágico de muita criança."
+   ],
    "translation": {
     "title": "Baby who wouldn't live until she's 2 is spending the first healthy Christmas with Ryan Reynolds' help",
     "excerpt": "Putting the star on top of the tree is the magical moment of a lot of children.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Bebê que não viveria até os 2 anos vai passar o primeiro Natal saudável, com ajuda de Ryan Reynolds",
-    "Colocar a estrela no topo da árvore é o momento mágico de muita criança."
-   ]
+   }
   },
   {
    "id": "66e99354cde0",
@@ -823,16 +900,16 @@
     }
    ],
    "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Neymar ajuda a entregar 12 casas mobiliadas a famílias das enchentes no RS",
+    "Valdeni Costa Silva, de 70 anos, e Noeci da Silva, de 69, perderam a casa num deslizamento de terra e foram morar de aluguel."
+   ],
    "translation": {
     "title": "Neymar helps deliver 12 mobile homes to families of floods in RS",
     "excerpt": "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved to live on rent.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Neymar ajuda a entregar 12 casas mobiliadas a famílias das enchentes no RS",
-    "Valdeni Costa Silva, de 70 anos, e Noeci da Silva, de 69, perderam a casa num deslizamento de terra e foram morar de aluguel."
-   ]
+   }
   },
   {
    "id": "1f3aff2d8dc5",
@@ -1173,6 +1250,184 @@
    "captions": [
     "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
     "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "af0a8f647f04",
+   "slug": "three-inmates-rush-into-burning-home-to-rescue-2-children-and-their-af0a8f",
+   "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+   "excerpt": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside.",
+   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-24T15:00:26.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Rescue\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Inmates\") and what happened (\"Rush\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+    "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside."
+   ],
+   "alsoReportedBy": [
+    {
+     "source": "Sunny Skyz",
+     "title": "Three Kentucky Inmates Rush Into Burning Home to Save Grandmother and Two Young Children",
+     "url": "https://www.sunnyskyz.com/good-news/6381/Three-Kentucky-Inmates-Rush-Into-Burning-Home-to-Save-Grandmother-and-Two-Young-Children",
+     "language": "en"
+    }
+   ]
+  },
+  {
+   "id": "845a9ead77b3",
+   "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
+   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+   "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each.",
+   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-24T13:00:09.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Texas",
+   "country": "United States",
+   "lat": 31.5,
+   "lon": -99.3,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Texas\") and what happened (\"Spend\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+    "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
    ]
   },
   {

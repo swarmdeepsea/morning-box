@@ -1,6 +1,56 @@
 {
- "generatedAt": "2026-12-24T15:42:49.042Z",
+ "generatedAt": "2026-12-24T21:18:06.098Z",
  "rejected": [
+  {
+   "id": "c3f64f8877a1",
+   "title": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
+   "url": "https://es.mongabay.com/short-article/2026/12/jaguares-pantanal-comportamiento-social-estudio/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-24T18:11:16.000Z",
+   "rejectedAt": "2026-12-24T21:17:53.266Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "41216bde2b57",
+   "title": "Derrame minero en el río Mapocho, Chile: expertos advierten efectos «irreparables» y a largo plazo",
+   "url": "https://es.mongabay.com/2026/12/derrame-minero-en-el-rio-mapocho-chile-expertos-advierten-efectos-irreparables-y-a-largo-plazo/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-24T18:09:08.000Z",
+   "rejectedAt": "2026-12-24T21:17:53.266Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"Derrame\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "80d276e0341d",
+   "title": "From shark meat to turtle eggs, stories that helped make a difference",
+   "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/",
+   "source": "Mongabay",
+   "published": "2026-12-24T18:03:33.000Z",
+   "rejectedAt": "2026-12-24T21:17:53.266Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
   {
    "id": "849bfb49759d",
    "title": "Five extreme weather events in 2026 where climate change played a central role",
@@ -5645,8 +5695,12 @@
    "url": "https://india.mongabay.com/2026/12/three-years-on-the-aravalli-green-wall-exists-mostly-on-paper/",
    "source": "Mongabay India",
    "published": "2026-12-10T16:38:49.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T21:17:53.266Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -5663,8 +5717,12 @@
    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-10T15:53:44.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T21:17:53.266Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
