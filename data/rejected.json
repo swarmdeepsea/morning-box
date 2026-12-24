@@ -1,6 +1,252 @@
 {
- "generatedAt": "2026-12-24T07:26:25.975Z",
+ "generatedAt": "2026-12-24T15:42:49.042Z",
  "rejected": [
+  {
+   "id": "849bfb49759d",
+   "title": "Five extreme weather events in 2026 where climate change played a central role",
+   "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
+   "source": "Mongabay",
+   "published": "2026-12-24T15:14:29.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "63d10bde91ce",
+   "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
+   "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "source": "Mongabay",
+   "published": "2026-12-24T14:59:44.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "af2f65a5d9bd",
+   "title": "‘I Want to Become a Farmer’: How One Pune School Is Changing the Way Children See Agriculture",
+   "url": "https://thebetterindia.com/farming/pune-school-farming-lessons-nursery-class-8-kisan-diwas-12940449",
+   "source": "The Better India",
+   "published": "2026-12-24T14:30:37.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"How One Pune School Is\""
+    }
+   ]
+  },
+  {
+   "id": "57962bf33ea8",
+   "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+   "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+   "source": "Mongabay",
+   "published": "2026-12-24T14:13:48.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "e3df6fdc577a",
+   "title": "From Daily Wages to Stable Incomes: How One Foundation Is Changing the Lives of 1.5 Lakh Sanitation Workers",
+   "url": "https://thebetterindia.com/changemakers/kam-foundation-sanitation-workers-livelihoods-12939824",
+   "source": "The Better India",
+   "published": "2026-12-24T13:30:37.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"How One Foundation Is\""
+    }
+   ]
+  },
+  {
+   "id": "5dddca24ffe1",
+   "title": "Stranger Rents Home for 12-Year-Old Girl Paralyzed in Accident So Her Family Can Be Together for Christmas",
+   "url": "https://www.sunnyskyz.com/good-news/6384/Stranger-Rents-Home-for-12-Year-Old-Girl-Paralyzed-in-Accident-So-Her-Family-Can-Be-Together-for-Christmas",
+   "source": "Sunny Skyz",
+   "published": "2026-12-24T13:00:00.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "535a6a7d6bf2",
+   "title": "El 2026 de América Latina en 12 fotografías ambientales: bosques devorados por el crimen, extractivismo y nuevos hallazgos de fauna silvestre",
+   "url": "https://es.mongabay.com/custom-story/2026/12/america-latina-2026-fotografias-ambientales/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-24T12:36:00.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"crimen\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "40019bbf15f5",
+   "title": "Dr Asheena Khalakdina takes up post as WHO Representative to Zimbabwe",
+   "url": "https://www.afro.who.int/countries/zimbabwe/news/dr-asheena-khalakdina-takes-post-who-representative-zimbabwe",
+   "source": "WHO Africa",
+   "published": "2026-12-24T11:53:52.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "33c253dcda16",
+   "title": "Human-made noise changes 80% of species studied, analysis finds",
+   "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+   "source": "Mongabay",
+   "published": "2026-12-24T11:41:40.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"analysis\""
+    }
+   ]
+  },
+  {
+   "id": "5ab760aa01b7",
+   "title": "Five interesting entrepreneur interviews from 2026",
+   "url": "https://www.howwemadeitinafrica.com/p/five-interesting-entrepreneur-interviews",
+   "source": "How we made it in Africa",
+   "published": "2026-12-24T11:35:32.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "f7f6744e68f8",
+   "title": "Did Gajar Ka Halwa Come From Persia? Tracing the History of This Winter Dessert",
+   "url": "https://thebetterindia.com/food/history-of-gajar-ka-halwa-winter-delicacy-12938306",
+   "source": "The Better India",
+   "published": "2026-12-24T11:30:38.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"the History of\""
+    }
+   ]
+  },
+  {
+   "id": "8fad99540122",
+   "title": "21 conquistas do Brasil em 2026 para comemorar; Retrospectiva do Bem 2026",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/24/retrospectiva-2026-conquistas-brasil",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-24T10:12:37.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Retrospectiva\""
+    },
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"morreram\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "cf4104f47933",
+   "title": "Troca de garrafa PET vira panetone e frango de Natal em São Bernardo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/24/sao-bernardo-troca-garrafa-pet-panetone-frango-natal",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-24T10:12:22.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "dce86964298f",
+   "title": "Gabriel Leone será Renato Russo em filme sobre o líder da Legião Urbana",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/24/gabriel-leone-renato-russo-filme-legiao-urbana",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-24T10:03:09.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a916686f8ec5",
+   "title": "Licença-paternidade dobra para 10 dias em 2027 e inclui MEIs e autônomos; veja os valores",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/24/licenca-paternidade-mei-autonomos-valores-2027",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-24T09:05:07.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "baa07cdda241",
    "title": "Translating environmental negotiations to action on the ground [Commentary]",
@@ -16,6 +262,56 @@
     {
      "rule": "concrete",
      "reason": "Advice, opinion or background, not a specific event: \"Commentary\""
+    }
+   ]
+  },
+  {
+   "id": "39133c81a80b",
+   "title": "Africa’s fertilizer security faces a defining test after 2026 market turmoil",
+   "url": "https://farmersreviewafrica.com/africas-fertilizer-security-faces-a-defining-test-after-2026-market-turmoil/",
+   "source": "Farmers Review Africa",
+   "published": "2026-12-24T08:00:41.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "263759a86ee0",
+   "title": "Good News in History, December 24",
+   "url": "https://www.goodnewsnetwork.org/events061224/",
+   "source": "Good News Network",
+   "published": "2026-12-24T08:00:00.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, promotes a book or course: \"the course\""
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "fae5ec8ae1ef",
+   "title": "What Gift Does Your Dog Really Want for Christmas?",
+   "url": "https://nicenews.com/environment/what-gift-does-your-dog-really-want-for-christmas/",
+   "source": "Nice News",
+   "published": "2026-12-24T07:25:13.000Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"What\""
     }
    ]
   },
@@ -5381,8 +5677,12 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/serie-da-mongabay-sobre-microplasticos-na-amazonia-leva-prata-de-correspondentes-da-onu/",
    "source": "Mongabay Brasil",
    "published": "2026-12-10T15:26:09.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "no-advert",
      "reason": "The outlet is writing about itself"
@@ -5413,8 +5713,12 @@
    "url": "https://www.sunnyskyz.com/good-news/6374/Two-Delivery-Drivers-Discovered-a-Bedridden-Woman-Living-Alone-What-They-Did-Next-Changed-Her-Life",
    "source": "Sunny Skyz",
    "published": "2026-12-10T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "no-bait",
      "reason": "Bait wording: \"What They Did Next\""
@@ -5427,8 +5731,12 @@
    "url": "https://www.cam.ac.uk/research/news/cambridge-researchers-awarded-european-research-council-mid-career-grants",
    "source": "University of Cambridge",
    "published": "2026-12-10T11:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a press release, announces money, not what it did: \"awarded European Research Council mid-career grants\""
@@ -5441,8 +5749,12 @@
    "url": "https://www.sanbi.org/news/sanbi-opens-year-round-garden-and-zoo-access-to-international-visitors/",
    "source": "SANBI",
    "published": "2026-12-10T10:01:40.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a press release, organisation news: \"access to international\""
@@ -5455,8 +5767,12 @@
    "url": "https://www.ukri.org/news/new-partnership-to-transform-national-knowledge-exchange-metrics/",
    "source": "UK Research and Innovation",
    "published": "2026-12-10T09:00:19.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -5469,8 +5785,12 @@
    "url": "https://brasil.mongabay.com/2026/12/fibra-optica-avanca-por-rios-da-amazonia-em-meio-a-desafios-estruturais/",
    "source": "Mongabay Brasil",
    "published": "2026-12-10T09:00:14.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-24T15:42:32.515Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
