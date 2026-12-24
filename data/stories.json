@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T19:35:58.637Z",
+ "generatedAt": "2026-12-24T00:19:57.671Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 2
+   "inBox": 3
   },
   {
    "name": "Good Good Good",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 6
+   "inBox": 7
   },
   {
    "name": "Mongabay Brasil",
@@ -219,6 +219,97 @@
   }
  ],
  "stories": [
+  {
+   "id": "dabd22fa18f8",
+   "slug": "rudolfo-nao-e-o-unico-a-brilhar-cientistas-descobrem-um-segredo-dabd22",
+   "title": "Rudolfo não é o único a brilhar: cientistas descobrem um segredo luminoso dos cervos",
+   "excerpt": "Chega a época do Natal e volta a circular a história de Rudolfo, a rena de nariz vermelho que ajuda a iluminar o caminho do trenó do Papai Noel.",
+   "url": "https://conexaoplaneta.com.br/blog/rudolfo-nao-e-o-unico-a-brilhar-cientistas-descobrem-um-segredo-luminoso-dos-cervos/",
+   "source": "Conexão Planeta",
+   "author": "Suzana Camargo",
+   "published": "2026-12-23T21:35:45.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-24 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"descobrem\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"cientistas\") and what happened (\"é\")"
+    }
+   ],
+   "addedAt": "2026-12-24T00:19:51.749Z",
+   "translation": {
+    "title": "Rudolph is not the only one shining: scientists discover a bright secret of deer",
+    "excerpt": "",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Rudolfo não é o único a brilhar: cientistas descobrem um segredo luminoso dos cervos",
+    "Chega a época do Natal e volta a circular a história de Rudolfo, a rena de nariz vermelho que ajuda a iluminar o caminho do trenó do Papai Noel."
+   ]
+  },
   {
    "id": "6eb6220ab528",
    "slug": "his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-6eb622",
@@ -553,17 +644,17 @@
     }
    ],
    "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
+    "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios.",
+    "Jovens indígenas, muito atentos, acompanham a conversa."
+   ],
    "translation": {
     "title": "Alliance between Kadiwéu indigenous and farmers helps protect biodiversity corridor in MS",
     "excerpt": "By Gustavo Faleiros* Eudes de Souza opens a large map on the wooden table in front of the fire brigade station. Young indigenous people, very attentive, accompany the conversation.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
-    "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios.",
-    "Jovens indígenas, muito atentos, acompanham a conversa."
-   ]
+   }
   },
   {
    "id": "c0d2d053afa1",
@@ -816,16 +907,16 @@
     }
    ],
    "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "Pai doa medula, salva o filho de 3 anos e ele vai passar o Natal com família",
+    "O maior presente de Natal nem sempre é comprado em lojas."
+   ],
    "translation": {
     "title": "Father of the medulla, saves the son of 3 and he will spend Christmas with family",
     "excerpt": "The biggest Christmas gift isn't always bought in stores.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Pai doa medula, salva o filho de 3 anos e ele vai passar o Natal com família",
-    "O maior presente de Natal nem sempre é comprado em lojas."
-   ]
+   }
   },
   {
    "id": "4244fcafe2e2",
@@ -1165,92 +1256,6 @@
    "captions": [
     "Orphaned Hippo Rescued in Kenya Finds a Safe Home at Kaluku",
     "Orphaned hippo rescued in Kenya, Bumpy now paddles, naps, and chatters his way through life at the Sheldrick Wildlife Trust's Kaluku unit after losing his mother."
-   ]
-  },
-  {
-   "id": "ffc770054a96",
-   "slug": "in-rainy-meghalaya-small-businesses-run-on-sunshine-ffc770",
-   "title": "In rainy Meghalaya, small businesses run on sunshine",
-   "excerpt": "Meghalaya means “abode of clouds”, and the state lives up to its name. East Khasi Hills district is home to some of the wettest places on Earth, where rain can last for days.",
-   "url": "https://villagesquare.in/in-rainy-meghalaya-small-businesses-run-on-sunshine-solar/",
-   "source": "Village Square",
-   "author": "Ibapdianghun Myria",
-   "published": "2026-12-23T06:00:00.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Meghalaya",
-   "country": "India",
-   "lat": 25.47,
-   "lon": 91.37,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source site answered on 2026-12-23 but blocks automated checks (HTTP 403)"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Meghalaya\") and what happened (\"run\")"
-    }
-   ],
-   "addedAt": "2026-12-23T12:18:23.103Z",
-   "captions": [
-    "In rainy Meghalaya, small businesses run on sunshine",
-    "Meghalaya means “abode of clouds”, and the state lives up to its name.",
-    "East Khasi Hills district is home to some of the wettest places on Earth, where rain can last for days."
    ]
   },
   {
@@ -1594,6 +1599,92 @@
    ]
   },
   {
+   "id": "ffc770054a96",
+   "slug": "in-rainy-meghalaya-small-businesses-run-on-sunshine-ffc770",
+   "title": "In rainy Meghalaya, small businesses run on sunshine",
+   "excerpt": "Meghalaya means “abode of clouds”, and the state lives up to its name. East Khasi Hills district is home to some of the wettest places on Earth, where rain can last for days.",
+   "url": "https://villagesquare.in/in-rainy-meghalaya-small-businesses-run-on-sunshine-solar/",
+   "source": "Village Square",
+   "author": "Ibapdianghun Myria",
+   "published": "2026-12-23T06:00:00.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Meghalaya",
+   "country": "India",
+   "lat": 25.47,
+   "lon": 91.37,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-23 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Meghalaya\") and what happened (\"run\")"
+    }
+   ],
+   "addedAt": "2026-12-23T12:18:23.103Z",
+   "captions": [
+    "In rainy Meghalaya, small businesses run on sunshine",
+    "Meghalaya means “abode of clouds”, and the state lives up to its name.",
+    "East Khasi Hills district is home to some of the wettest places on Earth, where rain can last for days."
+   ]
+  },
+  {
    "id": "b1013495ad9f",
    "slug": "at-2-000-metres-this-arunachal-pradesh-observatory-is-bringing-the-b10134",
    "title": "At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors",
@@ -1932,6 +2023,91 @@
    "captions": [
     "Old mice regained youthful bone-building cells after three months of this treatment",
     "Reported by The Optimist Daily"
+   ]
+  },
+  {
+   "id": "201c0948b95a",
+   "slug": "infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-201c09",
+   "title": "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
+   "excerpt": "For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down. This month, the focus shifted in an important way.",
+   "url": "https://www.optimistdaily.com/2026/12/infinite-scroll-on-trial-why-tiktok-and-meta-are-being-forced-to-redesign/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-23T00:00:20.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"trial\") and what happened (\"redesign\")"
+    }
+   ],
+   "addedAt": "2026-12-24T00:19:51.749Z",
+   "captions": [
+    "Infinite scroll on trial: why TikTok and Meta are being forced to redesign",
+    "For years, the argument about social media and young people usually centered on content: what kids see, who they talk to, what gets taken down.",
+    "This month, the focus shifted in an important way."
    ]
   },
   {
