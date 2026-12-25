@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:34:03.245Z",
+ "generatedAt": "2026-12-25T10:27:27.519Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -47,7 +47,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 12
+   "inBox": 14
   },
   {
    "name": "Reasons to be Cheerful",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 19
+   "inBox": 20
   },
   {
    "name": "Global Voices",
@@ -219,6 +219,261 @@
   }
  ],
  "stories": [
+  {
+   "id": "5eaab03aa2f0",
+   "slug": "caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-5eaab0",
+   "title": "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
+   "excerpt": "",
+   "url": "https://happyeconews.com/caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-helping-nature-recover/",
+   "source": "Happy Eco News",
+   "author": "Dan Sanderson",
+   "published": "2026-12-25T09:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Recover\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Cornish\") and what happened (\"Taught\")"
+    }
+   ],
+   "addedAt": "2026-12-25T10:27:23.727Z",
+   "captions": [
+    "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
+    "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "7a20076d0d9b",
+   "slug": "protecting-island-raptors-gets-a-boost-from-a-global-network-of-local-7a2007",
+   "title": "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
+   "excerpt": "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened.",
+   "url": "https://happyeconews.com/protecting-island-raptors-gets-a-boost/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2026-12-25T07:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Protecting\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Network\") and what happened (\"Protecting\")"
+    }
+   ],
+   "addedAt": "2026-12-25T10:27:23.727Z",
+   "captions": [
+    "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
+    "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened."
+   ]
+  },
+  {
+   "id": "a26c9b9c4091",
+   "slug": "indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-a26c9b",
+   "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+   "excerpt": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic.",
+   "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+   "source": "Mongabay",
+   "author": "Spoorthy Raman",
+   "published": "2026-12-25T04:37:44.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Canada",
+   "country": "Canada",
+   "lat": 60,
+   "lon": -95,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"help\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Canada\") and what happened (\"help\")"
+    }
+   ],
+   "addedAt": "2026-12-25T10:27:23.727Z",
+   "captions": [
+    "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+    "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic."
+   ]
+  },
   {
    "id": "c3b5fda40cba",
    "slug": "green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-c3b5fd",
@@ -557,91 +812,6 @@
    "captions": [
     "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
     "Reported by Mongabay"
-   ]
-  },
-  {
-   "id": "099c2bb38f4f",
-   "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
-   "title": "Botanists discover a new tree species and reclassify another in China",
-   "excerpt": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study.",
-   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
-   "source": "Mongabay",
-   "author": "Naina Rao",
-   "published": "2026-12-24T14:47:29.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "China",
-   "country": "China",
-   "lat": 35,
-   "lon": 105,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"discover\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"China\") and what happened (\"discover\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Botanists discover a new tree species and reclassify another in China",
-    "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
    ]
   },
   {
@@ -998,91 +1168,6 @@
    ]
   },
   {
-   "id": "7ce4e75fcad4",
-   "slug": "from-shark-dives-to-plastic-credits-five-philippine-blue-economy-7ce4e7",
-   "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
-   "excerpt": "Philippine blue economy enterprises get a boost as Rare, UNDP, and Canada select five ocean-friendly businesses from 79 applicants for a program that prepares them to attract investors.",
-   "url": "https://happyeconews.com/philippine-blue-economy-enterprises/",
-   "source": "Happy Eco News",
-   "author": "Mariz Guiniawan",
-   "published": "2026-12-24T09:00:00.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Canada",
-   "country": "Canada",
-   "lat": 60,
-   "lon": -95,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Canada\") and what happened (\"Prepare\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
-    "Philippine blue economy enterprises get a boost as Rare, UNDP, and Canada select five ocean-friendly businesses from 79 applicants for a program that prepares them to attract investors."
-   ]
-  },
-  {
    "id": "3486ad840b99",
    "slug": "how-this-bengaluru-mother-gets-her-kids-to-bake-make-gifts-celebrate-3486ad",
    "title": "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
@@ -1165,91 +1250,6 @@
    "captions": [
     "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
     "Reported by The Better India"
-   ]
-  },
-  {
-   "id": "4b98e2a6535c",
-   "slug": "un-world-restoration-flagships-land-restoration-awards-honor-brazil-4b98e2",
-   "title": "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
-   "excerpt": "",
-   "url": "https://happyeconews.com/un-world-restoration-flagships-land-restoration/",
-   "source": "Happy Eco News",
-   "author": "Cyrene Oraya Reyes",
-   "published": "2026-12-24T07:00:00.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Restoration\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Restoration\") and what happened (\"Awards\")"
-    }
-   ],
-   "addedAt": "2026-12-24T07:26:18.179Z",
-   "captions": [
-    "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
-    "Reported by Happy Eco News"
    ]
   },
   {
@@ -1346,6 +1346,91 @@
    ]
   },
   {
+   "id": "099c2bb38f4f",
+   "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
+   "title": "Botanists discover a new tree species and reclassify another in China",
+   "excerpt": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study.",
+   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "source": "Mongabay",
+   "author": "Naina Rao",
+   "published": "2026-12-24T14:47:29.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "China",
+   "country": "China",
+   "lat": 35,
+   "lon": 105,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"discover\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"China\") and what happened (\"discover\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Botanists discover a new tree species and reclassify another in China",
+    "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
+   ]
+  },
+  {
    "id": "845a9ead77b3",
    "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
    "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
@@ -1428,6 +1513,176 @@
    "captions": [
     "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
     "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
+   ]
+  },
+  {
+   "id": "7ce4e75fcad4",
+   "slug": "from-shark-dives-to-plastic-credits-five-philippine-blue-economy-7ce4e7",
+   "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
+   "excerpt": "Philippine blue economy enterprises get a boost as Rare, UNDP, and Canada select five ocean-friendly businesses from 79 applicants for a program that prepares them to attract investors.",
+   "url": "https://happyeconews.com/philippine-blue-economy-enterprises/",
+   "source": "Happy Eco News",
+   "author": "Mariz Guiniawan",
+   "published": "2026-12-24T09:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Canada",
+   "country": "Canada",
+   "lat": 60,
+   "lon": -95,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Canada\") and what happened (\"Prepare\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
+    "Philippine blue economy enterprises get a boost as Rare, UNDP, and Canada select five ocean-friendly businesses from 79 applicants for a program that prepares them to attract investors."
+   ]
+  },
+  {
+   "id": "4b98e2a6535c",
+   "slug": "un-world-restoration-flagships-land-restoration-awards-honor-brazil-4b98e2",
+   "title": "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
+   "excerpt": "",
+   "url": "https://happyeconews.com/un-world-restoration-flagships-land-restoration/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2026-12-24T07:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Restoration\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Restoration\") and what happened (\"Awards\")"
+    }
+   ],
+   "addedAt": "2026-12-24T07:26:18.179Z",
+   "captions": [
+    "UN World Restoration Flagships Land Restoration Awards Honor Brazil, the Sahel, and Saudi Arabia",
+    "Reported by Happy Eco News"
    ]
   },
   {

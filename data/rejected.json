@@ -1,6 +1,116 @@
 {
- "generatedAt": "2026-12-25T02:34:03.245Z",
+ "generatedAt": "2026-12-25T10:27:27.519Z",
  "rejected": [
+  {
+   "id": "6d22ae905922",
+   "title": "India’s remarkable biodiversity discoveries in 2026",
+   "url": "https://india.mongabay.com/2026/12/indias-remarkable-biodiversity-discoveries-in-2026/",
+   "source": "Mongabay India",
+   "published": "2026-12-25T10:00:46.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "17e397e04258",
+   "title": "Can a Robot Move Like a Snake Through Rubble? We Asked NDRF and the Students Who Built One",
+   "url": "https://thebetterindia.com/innovation/snake-inspired-rescue-robot-vasuki-noida-students-ndrf-12940437",
+   "source": "The Better India",
+   "published": "2026-12-25T08:30:37.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Can\""
+    }
+   ]
+  },
+  {
+   "id": "e2e56d9d786c",
+   "title": "Artificial intelligence could transform agrifood systems in developing countries, World Bank says",
+   "url": "https://farmersreviewafrica.com/artificial-intelligence-could-transform-agrifood-systems-in-developing-countries-world-bank-says/",
+   "source": "Farmers Review Africa",
+   "published": "2026-12-25T08:00:14.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "fa79c5960c20",
+   "title": "Good News in History, December 25",
+   "url": "https://www.goodnewsnetwork.org/events061225/",
+   "source": "Good News Network",
+   "published": "2026-12-25T08:00:00.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "ba5f4c650f74",
+   "title": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
+   "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+   "source": "Mongabay",
+   "published": "2026-12-25T07:04:29.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a3d518c887cf",
+   "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+   "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+   "source": "Mongabay",
+   "published": "2026-12-25T07:00:39.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "545ccca23a6f",
+   "title": "5 Smart Ways To Reuse Orange & Lemon Peels, Inspired by Gardeners, Founders & DIY Enthusiasts",
+   "url": "https://thebetterindia.com/sustainability/orange-lemon-peel-uses-home-winter-12938362",
+   "source": "The Better India",
+   "published": "2026-12-25T05:30:37.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"5 Smart Ways\""
+    }
+   ]
+  },
   {
    "id": "206d40bca220",
    "title": "Who Was the Carnatic Singer Who Won Sarojini Naidu’s Admiration?",
@@ -12,6 +122,24 @@
     {
      "rule": "concrete",
      "reason": "Explainer or question, not a specific event: \"Who\""
+    }
+   ]
+  },
+  {
+   "id": "d56d42ff3aad",
+   "title": "Tirudui ped: A bamboo voice that carries a community in India",
+   "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/",
+   "source": "Global Voices",
+   "published": "2026-12-25T00:00:00.000Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -5699,8 +5827,12 @@
    "url": "https://www.ukri.org/news/80-million-boost-for-future-connectivity-hubs/",
    "source": "UK Research and Innovation",
    "published": "2026-12-11T09:00:55.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -5731,8 +5863,12 @@
    "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-11T08:00:28.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T10:27:23.727Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
