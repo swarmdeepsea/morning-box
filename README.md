@@ -75,7 +75,7 @@ A small open model turns Spanish and Portuguese into English. It makes real mist
 "570 bear", and comfort toys became "nannies". So:
 
 - **Mongabay's Brazilian and Latin American editions are not translated.** Their terms do not allow derivative works, so
-  those stories stay in Portuguese or Spanish. Só Notícia Boa and Conexão Planeta publish no reuse terms that we could find.
+  those stories stay in Portuguese or Spanish. The same goes for a Mongabay article that another site republishes. Só Notícia Boa and Conexão Planeta publish no reuse terms that we could find.
 - A new translation is **not** shown on the TV, in the guide, in Today's 7 or on a share image. Those keep the original
   headline, marked "In Portuguese" or "In Spanish". The English is on the story page only, marked "Rough machine translation".
 - After review the English is shown as "Machine translation from Portuguese", with ", corrected" if anything was changed.
