@@ -1,6 +1,56 @@
 {
- "generatedAt": "2026-12-24T21:18:06.098Z",
+ "generatedAt": "2026-12-25T02:34:03.245Z",
  "rejected": [
+  {
+   "id": "206d40bca220",
+   "title": "Who Was the Carnatic Singer Who Won Sarojini Naidu’s Admiration?",
+   "url": "https://thebetterindia.com/culture/ms-subbulakshmi-sarojini-naidu-nightingale-of-india-12943119",
+   "source": "The Better India",
+   "published": "2026-12-25T02:30:37.000Z",
+   "rejectedAt": "2026-12-25T02:33:58.895Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Who\""
+    }
+   ]
+  },
+  {
+   "id": "ef359531f0bb",
+   "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+   "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+   "source": "Mongabay",
+   "published": "2026-12-24T22:55:12.000Z",
+   "rejectedAt": "2026-12-25T02:33:58.895Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"What\""
+    }
+   ]
+  },
+  {
+   "id": "a6d37969358e",
+   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+   "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+   "source": "Mongabay",
+   "published": "2026-12-24T21:12:24.000Z",
+   "rejectedAt": "2026-12-25T02:33:58.895Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "c3f64f8877a1",
    "title": "Los jaguares no son tan solitarios como se creía: se juntan para acicalarse, jugar y cazar en el Pantanal, revela estudio",
@@ -432,6 +482,20 @@
    "source": "Mongabay",
    "published": "2026-12-24T01:10:14.000Z",
    "rejectedAt": "2026-12-24T07:26:18.179Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "daea0c34fc43",
+   "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+   "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/",
+   "source": "Global Voices",
+   "published": "2026-12-24T00:00:00.000Z",
+   "rejectedAt": "2026-12-25T02:33:58.895Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -5681,8 +5745,12 @@
    "url": "https://www.goodgoodgood.co/articles/brazil-i-brake-for-animals-campaign",
    "source": "Good Good Good",
    "published": "2026-12-10T22:13:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T02:33:58.895Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-10, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"

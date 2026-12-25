@@ -27,11 +27,11 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-24, 21:18 UTC there were **186 stories** from 24 of 27 feeds on the TV, and **585 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-25, 02:34 UTC there were **186 stories** from 24 of 27 feeds on the TV, and **589 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
-| Recent | Published in the last 14 days when it was picked. | 233 |
+| Recent | Published in the last 14 days when it was picked. | 234 |
 | Source page opens | Links to the story at its publisher, and that page opened when we checked. | 0 |
 | Not a repeat | No other story has the same link or headline. The same event from several outlets becomes one story. | 0 |
 | No bait | No “you won’t believe” and no shouting. | 4 |
@@ -39,8 +39,8 @@ At the refresh of 2026-12-24, 21:18 UTC there were **186 stories** from 24 of 27
 | Not a promotion | Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done. | 24 |
 | One story, not a list | One story, not a list, podcast or newsletter. | 52 |
 | Not about harm | Not mainly about death, war, crime or abuse. | 36 |
-| Something went right | The headline says that something went right. | 287 |
-| A real event | It says who or where, and what happened. No opinion or plans in general. | 351 |
+| Something went right | The headline says that something went right. | 290 |
+| A real event | It says who or where, and what happened. No opinion or plans in general. | 354 |
 
 37 stories are in Spanish or Portuguese: 24 translations reviewed (23 of them corrected), 13 shown in the original.
 <!-- counts:end -->
