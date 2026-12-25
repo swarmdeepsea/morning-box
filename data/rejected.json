@@ -1,6 +1,24 @@
 {
- "generatedAt": "2026-12-25T10:27:27.519Z",
+ "generatedAt": "2026-12-25T11:01:28.733Z",
  "rejected": [
+  {
+   "id": "99b337dfffd4",
+   "title": "Three agriculture business opportunities in West Africa",
+   "url": "https://www.howwemadeitinafrica.com/p/three-agriculture-business-opportunities",
+   "source": "How we made it in Africa",
+   "published": "2026-12-25T10:26:40.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "6d22ae905922",
    "title": "India’s remarkable biodiversity discoveries in 2026",
@@ -108,6 +126,20 @@
     {
      "rule": "no-roundup",
      "reason": "Listicle: \"5 Smart Ways\""
+    }
+   ]
+  },
+  {
+   "id": "a26c9b9c4091",
+   "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+   "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+   "source": "Mongabay",
+   "published": "2026-12-25T04:37:44.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is mainly bad news: \"worsened by\""
     }
    ]
   },
@@ -244,6 +276,20 @@
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "9c07a0bebd10",
+   "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+   "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+   "source": "Mongabay",
+   "published": "2026-12-24T15:10:09.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is mainly bad news: \"seizure highlights\""
     }
    ]
   },
@@ -800,6 +846,20 @@
    ]
   },
   {
+   "id": "8cb6e4ef1944",
+   "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+   "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+   "source": "Mongabay",
+   "published": "2026-12-23T15:14:20.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is mainly bad news: \"paints grim picture\""
+    }
+   ]
+  },
+  {
    "id": "fd729809a137",
    "title": "De cazadores a protectores: jóvenes guerreros masái cambian la caza de leones por el deporte en Kenia",
    "url": "https://es.mongabay.com/short-article/2026/12/jovenes-guerreros-masai-cambian-caza-leones-por-deporte-kenia/",
@@ -1254,6 +1314,20 @@
    ]
   },
   {
+   "id": "b6eb5816c52b",
+   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "source": "Mongabay",
+   "published": "2026-12-23T02:41:29.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is mainly bad news: \"but hunting and conflict continue\""
+    }
+   ]
+  },
+  {
    "id": "470be7fd556a",
    "title": "The hazy supply chain behind Chiang Mai’s smoke season",
    "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
@@ -1484,6 +1558,20 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "2457c97cbf7f",
+   "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+   "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
+   "source": "Mongabay",
+   "published": "2026-12-22T15:47:44.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is mainly bad news: \"How pollution changed lives\""
     }
    ]
   },
@@ -5970,6 +6058,20 @@
    ]
   },
   {
+   "id": "ed26914fe26d",
+   "title": "More swamp deer but fewer fawns in Manas’ growing population",
+   "url": "https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/",
+   "source": "Mongabay India",
+   "published": "2026-12-10T13:24:16.000Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
    "id": "c612b38516f3",
    "title": "Two Delivery Drivers Discovered a Bedridden Woman Living Alone. What They Did Next Changed Her Life",
    "url": "https://www.sunnyskyz.com/good-news/6374/Two-Delivery-Drivers-Discovered-a-Bedridden-Woman-Living-Alone-What-They-Did-Next-Changed-Her-Life",
@@ -6311,11 +6413,15 @@
    "url": "https://www.howwemadeitinafrica.com/p/lessons-from-growing-a-popcorn-business",
    "source": "How we made it in Africa",
    "published": "2026-12-08T08:24:41.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T11:01:24.384Z",
    "reasons": [
     {
      "rule": "fresh",
      "reason": "Published 2026-12-08, more than 14 days before it was checked"
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
     }
    ]
   },

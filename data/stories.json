@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T10:27:27.519Z",
+ "generatedAt": "2026-12-25T11:01:28.733Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -87,7 +87,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 2
+   "inBox": 1
   },
   {
    "name": "Asian Scientist",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 20
+   "inBox": 15
   },
   {
    "name": "Global Voices",
@@ -191,7 +191,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 2
+   "inBox": 3
   },
   {
    "name": "African Conservation Foundation",
@@ -220,6 +220,91 @@
  ],
  "stories": [
   {
+   "id": "eddc26731131",
+   "slug": "study-detects-two-tsetse-fly-species-in-south-africas-kwazulu-natal-eddc26",
+   "title": "Study detects two tsetse fly species in South Africa’s KwaZulu-Natal Province",
+   "excerpt": "",
+   "url": "https://farmersreviewafrica.com/study-detects-two-tsetse-fly-species-and-diverse-livestock-trypanosomes-in-south-africas-kwazulu-natal-province/",
+   "source": "Farmers Review Africa",
+   "author": "Zablon Oyugi",
+   "published": "2026-12-25T11:00:27.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "South Africa",
+   "country": "South Africa",
+   "lat": -29,
+   "lon": 24,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"detects\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"South Africa\") and what happened (\"detects\")"
+    }
+   ],
+   "addedAt": "2026-12-25T11:01:24.384Z",
+   "captions": [
+    "Study detects two tsetse fly species in South Africa’s KwaZulu-Natal Province",
+    "Reported by Farmers Review Africa"
+   ]
+  },
+  {
    "id": "5eaab03aa2f0",
    "slug": "caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-5eaab0",
    "title": "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
@@ -229,8 +314,8 @@
    "author": "Dan Sanderson",
    "published": "2026-12-25T09:00:00.000Z",
    "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
+   "region": "Europe",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -314,7 +399,7 @@
    "author": "Cyrene Oraya Reyes",
    "published": "2026-12-25T07:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -390,176 +475,6 @@
    ]
   },
   {
-   "id": "a26c9b9c4091",
-   "slug": "indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-a26c9b",
-   "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-   "excerpt": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic.",
-   "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
-   "source": "Mongabay",
-   "author": "Spoorthy Raman",
-   "published": "2026-12-25T04:37:44.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Canada",
-   "country": "Canada",
-   "lat": 60,
-   "lon": -95,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"help\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Canada\") and what happened (\"help\")"
-    }
-   ],
-   "addedAt": "2026-12-25T10:27:23.727Z",
-   "captions": [
-    "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
-    "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic."
-   ]
-  },
-  {
-   "id": "c3b5fda40cba",
-   "slug": "green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-c3b5fd",
-   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
-   "excerpt": "A new pastime is taking root across the world thanks to a software designer who loves old trees.",
-   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-24T20:00:59.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"App\") and what happened (\"Builds\")"
-    }
-   ],
-   "addedAt": "2026-12-24T21:17:53.266Z",
-   "captions": [
-    "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
-    "A new pastime is taking root across the world thanks to a software designer who loves old trees."
-   ]
-  },
-  {
    "id": "417ee8d0f48d",
    "slug": "nerve-implant-restores-bladder-and-bowel-control-in-animals-with-417ee8",
    "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
@@ -575,7 +490,7 @@
    "country": "United Kingdom",
    "lat": 52.2,
    "lon": 0.12,
-   "topic": "nature",
+   "topic": "health",
    "checks": [
     {
      "rule": "fresh",
@@ -730,21 +645,21 @@
    ]
   },
   {
-   "id": "9c07a0bebd10",
-   "slug": "sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-9c07a0",
-   "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-   "excerpt": "",
-   "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+   "id": "099c2bb38f4f",
+   "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
+   "title": "Botanists discover a new tree species and reclassify another in China",
+   "excerpt": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study.",
+   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
    "source": "Mongabay",
    "author": "Naina Rao",
-   "published": "2026-12-24T15:10:09.000Z",
+   "published": "2026-12-24T14:47:29.000Z",
    "language": "en",
    "region": "Asia",
    "regionFrom": "story",
-   "place": "Sri Lanka",
-   "country": "Sri Lanka",
-   "lat": 7,
-   "lon": 81,
+   "place": "China",
+   "country": "China",
+   "lat": 35,
+   "lon": 105,
    "topic": "nature",
    "checks": [
     {
@@ -799,19 +714,104 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"growing\""
+     "reason": "Headline shows something going right: \"discover\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Sri Lanka\") and what happened (\"growing\")"
+     "reason": "Names who or where (\"China\") and what happened (\"discover\")"
     }
    ],
    "addedAt": "2026-12-24T15:42:32.515Z",
    "captions": [
-    "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
-    "Reported by Mongabay"
+    "Botanists discover a new tree species and reclassify another in China",
+    "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
+   ]
+  },
+  {
+   "id": "845a9ead77b3",
+   "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
+   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+   "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each.",
+   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-24T13:00:09.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Texas",
+   "country": "United States",
+   "lat": 31.5,
+   "lon": -99.3,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Texas\") and what happened (\"Spend\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+    "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
    ]
   },
   {
@@ -1253,6 +1253,91 @@
    ]
   },
   {
+   "id": "c3b5fda40cba",
+   "slug": "green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-c3b5fd",
+   "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+   "excerpt": "A new pastime is taking root across the world thanks to a software designer who loves old trees.",
+   "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-24T20:00:59.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"App\") and what happened (\"Builds\")"
+    }
+   ],
+   "addedAt": "2026-12-24T21:17:53.266Z",
+   "captions": [
+    "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+    "A new pastime is taking root across the world thanks to a software designer who loves old trees."
+   ]
+  },
+  {
    "id": "af0a8f647f04",
    "slug": "three-inmates-rush-into-burning-home-to-rescue-2-children-and-their-af0a8f",
    "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
@@ -1262,7 +1347,7 @@
    "author": "Daniel Kuhn",
    "published": "2026-12-24T15:00:26.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -1346,176 +1431,6 @@
    ]
   },
   {
-   "id": "099c2bb38f4f",
-   "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
-   "title": "Botanists discover a new tree species and reclassify another in China",
-   "excerpt": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study.",
-   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
-   "source": "Mongabay",
-   "author": "Naina Rao",
-   "published": "2026-12-24T14:47:29.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "China",
-   "country": "China",
-   "lat": 35,
-   "lon": 105,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"discover\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"China\") and what happened (\"discover\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Botanists discover a new tree species and reclassify another in China",
-    "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
-   ]
-  },
-  {
-   "id": "845a9ead77b3",
-   "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
-   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-   "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each.",
-   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-24T13:00:09.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Texas",
-   "country": "United States",
-   "lat": 31.5,
-   "lon": -99.3,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Texas\") and what happened (\"Spend\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-    "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
-   ]
-  },
-  {
    "id": "7ce4e75fcad4",
    "slug": "from-shark-dives-to-plastic-credits-five-philippine-blue-economy-7ce4e7",
    "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
@@ -1525,12 +1440,12 @@
    "author": "Mariz Guiniawan",
    "published": "2026-12-24T09:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Asia",
    "regionFrom": "story",
-   "place": "Canada",
-   "country": "Canada",
-   "lat": 60,
-   "lon": -95,
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
    "topic": "nature",
    "checks": [
     {
@@ -1610,7 +1525,7 @@
    "author": "Cyrene Oraya Reyes",
    "published": "2026-12-24T07:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -1955,7 +1870,7 @@
    "author": "Gabriel Kinder",
    "published": "2026-12-23T16:30:13.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -2125,7 +2040,7 @@
    "author": "Daniel Kuhn",
    "published": "2026-12-23T16:00:04.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -2198,91 +2113,6 @@
    "captions": [
     "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
     "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life."
-   ]
-  },
-  {
-   "id": "8cb6e4ef1944",
-   "slug": "first-state-of-the-arctic-report-published-without-noaa-support-8cb6e4",
-   "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-   "excerpt": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA).",
-   "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
-   "source": "Mongabay",
-   "author": "Bobby Bascomb",
-   "published": "2026-12-23T15:14:20.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "United States",
-   "country": "United States",
-   "lat": 38,
-   "lon": -97,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"First\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"United States\") and what happened (\"published\")"
-    }
-   ],
-   "addedAt": "2026-12-23T19:35:50.080Z",
-   "captions": [
-    "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
-    "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA)."
    ]
   },
   {
@@ -3406,91 +3236,6 @@
    ]
   },
   {
-   "id": "b6eb5816c52b",
-   "slug": "dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-b6eb58",
-   "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-   "excerpt": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation.",
-   "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
-   "source": "Mongabay",
-   "author": "Kamran Reza Chowdhury",
-   "published": "2026-12-23T02:41:29.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Bangladesh",
-   "country": "Bangladesh",
-   "lat": 24,
-   "lon": 90,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"ban\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Bangladesh\") and what happened (\"grows\")"
-    }
-   ],
-   "addedAt": "2026-12-23T04:57:06.218Z",
-   "captions": [
-    "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
-    "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation."
-   ]
-  },
-  {
    "id": "c9b462fa4edb",
    "slug": "this-duos-1-hour-soil-test-is-helping-20000-farmers-know-which-c9b462",
    "title": "This Duo’s 1-Hour Soil Test Is Helping 20000+ Farmers Know Which Fertilisers Their Crops Need",
@@ -3585,7 +3330,7 @@
    "source": "The Optimist Daily",
    "published": "2026-12-23T00:00:49.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -3669,7 +3414,7 @@
    "source": "The Optimist Daily",
    "published": "2026-12-23T00:00:20.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -4091,91 +3836,6 @@
    ]
   },
   {
-   "id": "2457c97cbf7f",
-   "slug": "from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-2457c9",
-   "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
-   "excerpt": "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing.",
-   "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/",
-   "source": "Mongabay",
-   "author": "Stephin Thomas",
-   "published": "2026-12-22T15:47:44.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Pune",
-   "country": "India",
-   "lat": 18.52,
-   "lon": 73.86,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-22, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-23"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"cleaning\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Pune\") and what happened (\"cleaning\")"
-    }
-   ],
-   "addedAt": "2026-12-23T01:27:28.457Z",
-   "captions": [
-    "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
-    "One afternoon in Pune, a city in India’s Maharashtra state, a group of fishers along the Pawna riverside worked together beside the water, though this time they were not fishing."
-   ]
-  },
-  {
    "id": "a24e14f44652",
    "slug": "how-namibias-communities-helped-eliminate-trachoma-as-a-public-health-a24e14",
    "title": "How Namibia’s communities helped eliminate trachoma as a public health problem",
@@ -4438,7 +4098,7 @@
    "source": "Sunny Skyz",
    "published": "2026-12-22T13:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -6362,7 +6022,7 @@
    "author": "Daniel Kuhn",
    "published": "2026-12-21T16:40:35.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -8536,7 +8196,7 @@
    "source": "Good News Network",
    "published": "2026-12-20T19:26:50.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -11486,7 +11146,7 @@
    "published": "2026-12-17T20:28:00.000Z",
    "language": "en",
    "region": "North America",
-   "regionFrom": "source",
+   "regionFrom": "story",
    "place": null,
    "country": null,
    "lat": null,
@@ -12342,7 +12002,7 @@
    "source": "The Optimist Daily",
    "published": "2026-12-17T00:00:34.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -12597,7 +12257,7 @@
    "author": "Daniel Kuhn",
    "published": "2026-12-16T16:05:41.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -13540,7 +13200,7 @@
    "source": "Good Good Good",
    "published": "2026-12-15T20:42:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -13625,7 +13285,7 @@
    "author": "Daniel Kuhn",
    "published": "2026-12-15T20:19:17.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -14488,7 +14148,7 @@
    "author": "Andy Corbley",
    "published": "2026-12-14T21:02:41.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -14919,7 +14579,7 @@
    "source": "Sunny Skyz",
    "published": "2026-12-14T13:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -15765,7 +15425,7 @@
    "source": "Good News Network",
    "published": "2026-12-12T16:00:46.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -15849,7 +15509,7 @@
    "source": "Sunny Skyz",
    "published": "2026-12-11T13:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -16018,7 +15678,7 @@
    "source": "Good Good Good",
    "published": "2026-12-10T17:57:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -16262,91 +15922,6 @@
    ]
   },
   {
-   "id": "ed26914fe26d",
-   "slug": "more-swamp-deer-but-fewer-fawns-in-manas-growing-population-ed2691",
-   "title": "More swamp deer but fewer fawns in Manas’ growing population",
-   "excerpt": "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park.",
-   "url": "https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/",
-   "source": "Mongabay India",
-   "author": "Sneha Mahale",
-   "published": "2026-12-10T13:24:16.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Assam",
-   "country": "India",
-   "lat": 26.2,
-   "lon": 92.94,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-10, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-22"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"growing\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Assam\") and what happened (\"growing\")"
-    }
-   ],
-   "addedAt": "2026-12-22T14:31:45.898Z",
-   "captions": [
-    "More swamp deer but fewer fawns in Manas’ growing population",
-    "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park."
-   ]
-  },
-  {
    "id": "8984a65fd622",
    "slug": "making-a-clean-living-one-soap-bar-at-a-time-8984a6",
    "title": "Making a clean living, one soap bar at a time",
@@ -16441,7 +16016,7 @@
    "source": "Sunny Skyz",
    "published": "2026-12-09T13:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
@@ -16959,7 +16534,7 @@
    "source": "Sunny Skyz",
    "published": "2026-12-15T13:00:00.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
