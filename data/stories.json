@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:10:56.504Z",
+ "generatedAt": "2026-12-25T17:43:49.207Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 41
+   "inBox": 44
   },
   {
    "name": "The Optimist Daily",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 29
+   "inBox": 30
   },
   {
    "name": "Village Square",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 15
+   "inBox": 16
   },
   {
    "name": "Global Voices",
@@ -219,6 +219,262 @@
   }
  ],
  "stories": [
+  {
+   "id": "f25cb90dca39",
+   "slug": "17-year-old-sock-kid-collects-and-donates-more-than-20-000-winter-f25cb9",
+   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+   "excerpt": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock.",
+   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-25T14:00:48.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Kentucky",
+   "country": "United States",
+   "lat": 37.5,
+   "lon": -85.3,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Kentucky\") and what happened (\"Collects\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+    "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock."
+   ]
+  },
+  {
+   "id": "815c4a427c1e",
+   "slug": "400-people-rescued-24-new-schools-opened-11-ias-officers-whose-work-815c4a",
+   "title": "400+ People Rescued, 24 New Schools Opened: 11 IAS Officers Whose Work Inspired Us in 2026",
+   "excerpt": "In Ranchi, 641 children from disadvantaged families were selected for private-school seats through an online lottery in May.",
+   "url": "https://thebetterindia.com/governance/11-ias-officers-good-governance-india-2026-12939890",
+   "source": "The Better India",
+   "author": "Avantika Krishna",
+   "published": "2026-12-25T13:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Madhya Pradesh",
+   "country": "India",
+   "lat": 22.97,
+   "lon": 78.66,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Rescued\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Madhya Pradesh\") and what happened (\"Rescued\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "400+ People Rescued, 24 New Schools Opened: 11 IAS Officers Whose Work Inspired Us in 2026",
+    "In Ranchi, 641 children from disadvantaged families were selected for private-school seats through an online lottery in May."
+   ]
+  },
+  {
+   "id": "9cc1205b0f96",
+   "slug": "christmas-miracle-arrives-as-viral-video-helps-81-year-old-finally-9cc120",
+   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+   "excerpt": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week.",
+   "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-25T13:00:43.000Z",
+   "language": "en",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": "Melbourne",
+   "country": "Australia",
+   "lat": -37.81,
+   "lon": 144.96,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Helps\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Melbourne\") and what happened (\"Helps\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+    "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree.",
+    "McCarthy had been mowing lawns for money, seven days a week."
+   ]
+  },
   {
    "id": "eddc26731131",
    "slug": "study-detects-two-tsetse-fly-species-in-south-africas-kwazulu-natal-eddc26",
@@ -475,6 +731,91 @@
    ]
   },
   {
+   "id": "978a55287553",
+   "slug": "giant-dung-beetles-help-chimpanzees-regenerate-rainforests-978a55",
+   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+   "excerpt": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor.",
+   "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+   "source": "Mongabay",
+   "author": "Ryan Truscott",
+   "published": "2026-12-25T04:26:48.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Ivory Coast",
+   "country": "Ivory Coast",
+   "lat": 8,
+   "lon": -5,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"help\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Ivory Coast\") and what happened (\"help\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "Giant dung beetles help chimpanzees regenerate rainforests",
+    "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor."
+   ]
+  },
+  {
    "id": "417ee8d0f48d",
    "slug": "nerve-implant-restores-bladder-and-bowel-control-in-animals-with-417ee8",
    "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
@@ -560,91 +901,6 @@
    ]
   },
   {
-   "id": "f4dd2371d748",
-   "slug": "seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-f4dd23",
-   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-   "excerpt": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises.",
-   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-24T16:30:59.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Seoul",
-   "country": "South Korea",
-   "lat": 37.57,
-   "lon": 126.98,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Return\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Seoul\") and what happened (\"Sees\")"
-    }
-   ],
-   "addedAt": "2026-12-24T21:17:53.266Z",
-   "captions": [
-    "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-    "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises."
-   ]
-  },
-  {
    "id": "099c2bb38f4f",
    "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
    "title": "Botanists discover a new tree species and reclassify another in China",
@@ -727,91 +983,6 @@
    "captions": [
     "Botanists discover a new tree species and reclassify another in China",
     "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
-   ]
-  },
-  {
-   "id": "845a9ead77b3",
-   "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
-   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-   "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each.",
-   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-24T13:00:09.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Texas",
-   "country": "United States",
-   "lat": 31.5,
-   "lon": -99.3,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Texas\") and what happened (\"Spend\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-    "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
    ]
   },
   {
@@ -1084,120 +1255,34 @@
    }
   },
   {
-   "id": "1f3aff2d8dc5",
-   "slug": "improved-food-oat-varieties-offer-new-possibilities-for-ethiopian-1f3aff",
-   "title": "Improved food oat varieties offer new possibilities for Ethiopian farmers on acid-affected land",
-   "excerpt": "Farmer in an oat field in Shurmo kebele, Lemo district, Central Ethiopia Region. Photo courtesy of ICARDA.",
-   "url": "https://farmersreviewafrica.com/improved-food-oat-varieties-offer-new-possibilities-for-ethiopian-farmers-on-acid-affected-soil/",
-   "source": "Farmers Review Africa",
-   "author": "Zablon Oyugi",
-   "published": "2026-12-24T09:37:48.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "Ethiopia",
-   "country": "Ethiopia",
-   "lat": 8,
-   "lon": 38,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Improved\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Ethiopia\") and what happened (\"offer\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Improved food oat varieties offer new possibilities for Ethiopian farmers on acid-affected land",
-    "Farmer in an oat field in Shurmo kebele, Lemo district, Central Ethiopia Region.",
-    "Photo courtesy of ICARDA."
-   ]
-  },
-  {
-   "id": "3486ad840b99",
-   "slug": "how-this-bengaluru-mother-gets-her-kids-to-bake-make-gifts-celebrate-3486ad",
-   "title": "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
-   "excerpt": "",
-   "url": "https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773",
-   "source": "The Better India",
-   "author": "Nishtha Kawrani",
-   "published": "2026-12-24T08:30:38.000Z",
+   "id": "ddc967b40404",
+   "slug": "buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria-ddc967",
+   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+   "excerpt": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work.",
+   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-25T16:30:16.000Z",
    "language": "en",
    "region": "Asia",
    "regionFrom": "story",
-   "place": "Bengaluru",
-   "country": "India",
-   "lat": 12.97,
-   "lon": 77.59,
-   "topic": "kindness",
+   "place": "Bhutan",
+   "country": "Bhutan",
+   "lat": 27.5,
+   "lon": 90.5,
+   "topic": "health",
    "checks": [
     {
      "rule": "fresh",
      "label": "Recent",
      "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
+     "reason": "Published 2026-12-25, within 14 days of being picked"
     },
     {
      "rule": "source-link",
      "label": "Source page opens",
      "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
     },
     {
      "rule": "not-duplicate",
@@ -1245,13 +1330,13 @@
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Bengaluru\") and what happened (\"Gets\")"
+     "reason": "Names who or where (\"Bhutan\") and what happened (\"Becomes\")"
     }
    ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
+   "addedAt": "2026-12-25T17:43:36.696Z",
    "captions": [
-    "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
-    "Reported by The Better India"
+    "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+    "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work."
    ]
   },
   {
@@ -1337,6 +1422,91 @@
    "captions": [
     "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
     "A new pastime is taking root across the world thanks to a software designer who loves old trees."
+   ]
+  },
+  {
+   "id": "f4dd2371d748",
+   "slug": "seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-f4dd23",
+   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+   "excerpt": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises.",
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-24T16:30:59.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Seoul",
+   "country": "South Korea",
+   "lat": 37.57,
+   "lon": 126.98,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Return\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Seoul\") and what happened (\"Sees\")"
+    }
+   ],
+   "addedAt": "2026-12-24T21:17:53.266Z",
+   "captions": [
+    "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+    "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises."
    ]
   },
   {
@@ -1433,6 +1603,177 @@
    ]
   },
   {
+   "id": "845a9ead77b3",
+   "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
+   "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+   "excerpt": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each.",
+   "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-24T13:00:09.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Texas",
+   "country": "United States",
+   "lat": 31.5,
+   "lon": -99.3,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Texas\") and what happened (\"Spend\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+    "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
+   ]
+  },
+  {
+   "id": "1f3aff2d8dc5",
+   "slug": "improved-food-oat-varieties-offer-new-possibilities-for-ethiopian-1f3aff",
+   "title": "Improved food oat varieties offer new possibilities for Ethiopian farmers on acid-affected land",
+   "excerpt": "Farmer in an oat field in Shurmo kebele, Lemo district, Central Ethiopia Region. Photo courtesy of ICARDA.",
+   "url": "https://farmersreviewafrica.com/improved-food-oat-varieties-offer-new-possibilities-for-ethiopian-farmers-on-acid-affected-soil/",
+   "source": "Farmers Review Africa",
+   "author": "Zablon Oyugi",
+   "published": "2026-12-24T09:37:48.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Ethiopia",
+   "country": "Ethiopia",
+   "lat": 8,
+   "lon": 38,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Improved\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Ethiopia\") and what happened (\"offer\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Improved food oat varieties offer new possibilities for Ethiopian farmers on acid-affected land",
+    "Farmer in an oat field in Shurmo kebele, Lemo district, Central Ethiopia Region.",
+    "Photo courtesy of ICARDA."
+   ]
+  },
+  {
    "id": "7ce4e75fcad4",
    "slug": "from-shark-dives-to-plastic-credits-five-philippine-blue-economy-7ce4e7",
    "title": "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
@@ -1515,6 +1856,91 @@
    "captions": [
     "From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors",
     "Philippine blue economy enterprises get a boost as Rare, UNDP, and Canada select five ocean-friendly businesses from 79 applicants for a program that prepares them to attract investors."
+   ]
+  },
+  {
+   "id": "3486ad840b99",
+   "slug": "how-this-bengaluru-mother-gets-her-kids-to-bake-make-gifts-celebrate-3486ad",
+   "title": "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
+   "excerpt": "",
+   "url": "https://thebetterindia.com/parenting/sustainable-christmas-decor-baking-ideas-bangalore-family-12942773",
+   "source": "The Better India",
+   "author": "Nishtha Kawrani",
+   "published": "2026-12-24T08:30:38.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Bengaluru",
+   "country": "India",
+   "lat": 12.97,
+   "lon": 77.59,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Bengaluru\") and what happened (\"Gets\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "How This Bengaluru Mother Gets Her Kids to Bake, Make Gifts & Celebrate a Greener Christmas",
+    "Reported by The Better India"
    ]
   },
   {

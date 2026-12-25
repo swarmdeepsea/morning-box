@@ -1,6 +1,84 @@
 {
- "generatedAt": "2026-12-25T11:10:56.504Z",
+ "generatedAt": "2026-12-25T17:43:49.207Z",
  "rejected": [
+  {
+   "id": "e2cbb86a5082",
+   "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+   "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+   "source": "Mongabay",
+   "published": "2026-12-25T14:50:45.000Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"risks\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "e7c5f00cb437",
+   "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+   "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+   "source": "Mongabay",
+   "published": "2026-12-25T14:43:02.000Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"concerns\""
+    }
+   ]
+  },
+  {
+   "id": "c07908b340fc",
+   "title": "Open Skies, Heavier Gates: What the EU Space Act Means for Africa",
+   "url": "https://spaceinafrica.com/2026/12/25/open-skies-heavier-gates-what-the-eu-space-act-means-for-africa/",
+   "source": "Space in Africa",
+   "published": "2026-12-25T14:42:36.000Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "dbbe25a00ac4",
+   "title": "How The Better India Readers Helped 2 Mumbai Mums Get 100 Orders for Their Lemon Peel Cleaners",
+   "url": "https://thebetterindia.com/impact/sonia-farheen-mumbai-mothers-startup-urthy-lemon-peel-bioenzyme-cleaners-impact-12942981",
+   "source": "The Better India",
+   "published": "2026-12-25T11:30:38.000Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    }
+   ]
+  },
+  {
+   "id": "d62e1a7d73f6",
+   "title": "In 2026, tigers grab headlines among big cats in Nepal",
+   "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
+   "source": "Mongabay",
+   "published": "2026-12-25T11:25:47.000Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "99b337dfffd4",
    "title": "Three agriculture business opportunities in West Africa",
@@ -26,6 +104,20 @@
    "source": "Mongabay India",
    "published": "2026-12-25T10:00:46.000Z",
    "rejectedAt": "2026-12-25T10:27:23.727Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "de927963d9f4",
+   "title": "Congo’s endangered gorillas get a ray of hope",
+   "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+   "source": "Mongabay",
+   "published": "2026-12-25T09:22:07.000Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -5837,8 +5929,12 @@
    "url": "https://india.mongabay.com/2026/12/myristica-swamps-reveal-freshwater-biodiversity/",
    "source": "Mongabay India",
    "published": "2026-12-11T14:58:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -5851,8 +5947,12 @@
    "url": "https://www.cam.ac.uk/research/news/two-cambridge-led-hubs-win-more-than-ps28m-in-funding-to-develop-and-commercialise-secure-resilient",
    "source": "University of Cambridge",
    "published": "2026-12-11T14:41:53.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a press release, announces money, not what it did: \"win more than £28m in funding\""
@@ -5865,8 +5965,12 @@
    "url": "https://india.mongabay.com/2026/12/irrigation-can-carry-arsenic-into-rice-yet-fixes-stop-at-the-tap-commentary/",
    "source": "Mongabay India",
    "published": "2026-12-11T13:46:51.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -5883,8 +5987,12 @@
    "url": "https://villagesquare.in/trekking-with-awe-and-respect-har-ki-dun-trek-bio-toilets/",
    "source": "Village Square",
    "published": "2026-12-11T12:32:22.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T17:43:36.696Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
