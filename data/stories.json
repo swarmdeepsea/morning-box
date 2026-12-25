@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T11:01:28.733Z",
+ "generatedAt": "2026-12-25T11:10:56.504Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 7
+   "inBox": 6
   },
   {
    "name": "Mongabay Brasil",
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": true,
-   "items": 15,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 1
   },
   {
@@ -980,14 +980,15 @@
    ],
    "addedAt": "2026-12-24T15:42:32.515Z",
    "captions": [
-    "Bebê que não viveria até os 2 anos vai passar o primeiro Natal saudável, com ajuda de Ryan Reynolds",
-    "Colocar a estrela no topo da árvore é o momento mágico de muita criança."
+    "Baby who was not expected to live to 2 will spend his first healthy Christmas, with help from Ryan Reynolds",
+    "Putting the star on top of the tree is a magical moment for many children."
    ],
    "translation": {
-    "title": "Baby who wouldn't live until she's 2 is spending the first healthy Christmas with Ryan Reynolds' help",
-    "excerpt": "Putting the star on top of the tree is the magical moment of a lot of children.",
+    "title": "Baby who was not expected to live to 2 will spend his first healthy Christmas, with help from Ryan Reynolds",
+    "excerpt": "Putting the star on top of the tree is a magical moment for many children.",
     "from": "pt",
-    "reviewed": false
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -1071,14 +1072,15 @@
    ],
    "addedAt": "2026-12-24T15:42:32.515Z",
    "captions": [
-    "Neymar ajuda a entregar 12 casas mobiliadas a famílias das enchentes no RS",
-    "Valdeni Costa Silva, de 70 anos, e Noeci da Silva, de 69, perderam a casa num deslizamento de terra e foram morar de aluguel."
+    "Neymar helps deliver 12 furnished houses to families hit by the floods in Rio Grande do Sul",
+    "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved into a rented home."
    ],
    "translation": {
-    "title": "Neymar helps deliver 12 mobile homes to families of floods in RS",
-    "excerpt": "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved to live on rent.",
+    "title": "Neymar helps deliver 12 furnished houses to families hit by the floods in Rio Grande do Sul",
+    "excerpt": "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved into a rented home.",
     "from": "pt",
-    "reviewed": false
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -1850,14 +1852,15 @@
    ],
    "addedAt": "2026-12-24T00:19:51.749Z",
    "captions": [
-    "Rudolfo não é o único a brilhar: cientistas descobrem um segredo luminoso dos cervos",
-    "Chega a época do Natal e volta a circular a história de Rudolfo, a rena de nariz vermelho que ajuda a iluminar o caminho do trenó do Papai Noel."
+    "Rudolph is not the only one who glows: scientists discover a glowing secret about deer",
+    "Christmas time comes round, and so does the story of Rudolph, the red-nosed reindeer who helps light the way for Santa's sleigh."
    ],
    "translation": {
-    "title": "Rudolph is not the only one shining: scientists discover a bright secret of deer",
-    "excerpt": "",
+    "title": "Rudolph is not the only one who glows: scientists discover a glowing secret about deer",
+    "excerpt": "Christmas time comes round, and so does the story of Rudolph, the red-nosed reindeer who helps light the way for Santa's sleigh.",
     "from": "pt",
-    "reviewed": false
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -2114,97 +2117,6 @@
     "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
     "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life."
    ]
-  },
-  {
-   "id": "a17350806f3b",
-   "slug": "alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-a17350",
-   "title": "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
-   "excerpt": "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios. Jovens indígenas, muito atentos, acompanham a conversa.",
-   "url": "https://conexaoplaneta.com.br/blog/alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-corredor-de-biodiversidade-em-ms/",
-   "source": "Conexão Planeta",
-   "published": "2026-12-23T14:22:37.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-23, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source site answered on 2026-12-23 but blocks automated checks (HTTP 403)"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"proteger\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"indígenas\") and what happened (\"ajuda\")"
-    }
-   ],
-   "addedAt": "2026-12-23T19:35:50.080Z",
-   "captions": [
-    "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
-    "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios.",
-    "Jovens indígenas, muito atentos, acompanham a conversa."
-   ],
-   "translation": {
-    "title": "Alliance between Kadiwéu indigenous and farmers helps protect biodiversity corridor in MS",
-    "excerpt": "By Gustavo Faleiros* Eudes de Souza opens a large map on the wooden table in front of the fire brigade station. Young indigenous people, very attentive, accompany the conversation.",
-    "from": "pt",
-    "reviewed": false
-   }
   },
   {
    "id": "57c1810b6f34",
@@ -2629,14 +2541,15 @@
    ],
    "addedAt": "2026-12-23T19:35:50.080Z",
    "captions": [
-    "Pai doa medula, salva o filho de 3 anos e ele vai passar o Natal com família",
-    "O maior presente de Natal nem sempre é comprado em lojas."
+    "Father donates bone marrow and saves his 3-year-old son, who will spend Christmas with his family",
+    "The greatest Christmas gift is not always bought in a shop."
    ],
    "translation": {
-    "title": "Father of the medulla, saves the son of 3 and he will spend Christmas with family",
-    "excerpt": "The biggest Christmas gift isn't always bought in stores.",
+    "title": "Father donates bone marrow and saves his 3-year-old son, who will spend Christmas with his family",
+    "excerpt": "The greatest Christmas gift is not always bought in a shop.",
     "from": "pt",
-    "reviewed": false
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -3506,7 +3419,7 @@
    "country": "Brazil",
    "lat": -25.25,
    "lon": -52.02,
-   "topic": "community",
+   "topic": "nature",
    "checks": [
     {
      "rule": "fresh",
@@ -3571,14 +3484,15 @@
    ],
    "addedAt": "2026-12-23T01:27:28.457Z",
    "captions": [
-    "Reforço da população de jacutinga em reserva do Paraná ganha apoio do Instituto Alok",
-    "Vítima da caça e do desmatamento, a jacutinga (Aburria jacutinga) foi levada à beira da extinção em muitas regiões da Mata Atlântica brasileira."
+    "Effort to boost the population of the jacutinga bird in a Paraná reserve gains support from the Alok Institute",
+    "A victim of hunting and deforestation, the jacutinga (Aburria jacutinga), was driven to the brink of extinction in many parts of Brazil's Atlantic Forest."
    ],
    "translation": {
-    "title": "Strengthening of the jacutinga population in Paraná reserve wins support from the Alok Institute",
-    "excerpt": "",
+    "title": "Effort to boost the population of the jacutinga bird in a Paraná reserve gains support from the Alok Institute",
+    "excerpt": "A victim of hunting and deforestation, the jacutinga (Aburria jacutinga), was driven to the brink of extinction in many parts of Brazil's Atlantic Forest.",
     "from": "pt",
-    "reviewed": false
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
@@ -7677,6 +7591,14 @@
     "Indígenas e fazendeiros se unem para proteger corredor ecológico em MS",
     "Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios.",
     "Jovens indígenas, muito atentos, acompanham a conversa."
+   ],
+   "alsoReportedBy": [
+    {
+     "source": "Conexão Planeta",
+     "title": "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
+     "url": "https://conexaoplaneta.com.br/blog/alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-corredor-de-biodiversidade-em-ms/",
+     "language": "pt"
+    }
    ]
   },
   {
@@ -16179,6 +16101,92 @@
    "groupedInto": "af0a8f647f04"
   },
   {
+   "id": "a17350806f3b",
+   "slug": "alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-a17350",
+   "title": "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
+   "excerpt": "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios. Jovens indígenas, muito atentos, acompanham a conversa.",
+   "url": "https://conexaoplaneta.com.br/blog/alianca-entre-indigenas-kadiweu-e-fazendeiros-ajuda-a-proteger-corredor-de-biodiversidade-em-ms/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-23T14:22:37.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-23, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-23 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"proteger\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"indígenas\") and what happened (\"ajuda\")"
+    }
+   ],
+   "addedAt": "2026-12-23T19:35:50.080Z",
+   "captions": [
+    "Aliança entre indígenas Kadiwéu e fazendeiros ajuda a proteger corredor de biodiversidade em MS",
+    "Por Gustavo Faleiros* Eudes de Souza abre um grande mapa sobre a mesa de madeira em frente ao posto da brigada de combate a incêndios.",
+    "Jovens indígenas, muito atentos, acompanham a conversa."
+   ],
+   "groupedInto": "b406d000a4f5"
+  },
+  {
    "id": "5f5d08aee600",
    "slug": "brigadista-florestal-senado-aprova-projeto-que-regulamenta-profissao-5f5d08",
    "title": "Brigadista florestal: Senado aprova projeto que regulamenta profissão; só falta a sanção presidencial",
@@ -16260,10 +16268,11 @@
    "addedAt": "2026-12-22T15:05:23.816Z",
    "groupedInto": "7d34d917b945",
    "translation": {
-    "title": "Forest Brigade: Senate approves project regulating profession; only presidential sanction missing",
-    "excerpt": "The definitive recognition of professionals who work in forest fire prevention and control is by a slash.",
+    "title": "Forest firefighters: Senate approves bill regulating the profession; needs only the president's signature",
+    "excerpt": "Full recognition for the professionals who prevent and fight forest fires is one step away.",
     "from": "pt",
-    "reviewed": false
+    "reviewed": true,
+    "corrected": true
    }
   },
   {
