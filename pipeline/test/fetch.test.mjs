@@ -12,7 +12,8 @@ test('sources.json is complete and covers the regions the brief asks for', async
   assert.ok(s.length >= 12);
   for (const x of s) for (const k of ['name', 'url', 'homepage', 'region', 'language', 'trust']) assert.ok(x[k], `${x.name} ${k}`);
   const n = (r) => s.filter((x) => x.region === r).length;
-  assert.ok(new Set(s.map((x) => x.region).filter((r) => r !== 'Global')).size >= 5);
+  // Publishers based in North America cover the world, so their home region is Global; their stories get a region from the text.
+  assert.deepEqual([...new Set(s.map((x) => x.region))].sort(), ['Africa', 'Asia', 'Europe', 'Global', 'Latin America']);
   for (const r of ['Asia', 'Africa', 'Latin America']) assert.ok(n(r) >= 2, r);
 });
 
@@ -105,6 +106,10 @@ test('place: only what the text says, otherwise null', () => {
 
 test('region: the headline first, with continents, cities and nationalities', () => {
   const region = (t, e = '') => detectPlace(t, e)?.region ?? null;
+  assert.equal(region('Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover'), 'Europe');
+  assert.equal(region('From Shark Dives to Plastic Credits, Five Philippine Blue Economy Enterprises Prepare to Meet Investors'), 'Asia');
+  assert.equal(region('New study finds that nearly 84 million Americans volunteered last year — a 24-year high'), 'North America');
+  assert.equal(region('Lebanon and Sierra Leone show how free care cuts maternal mortality'), null, 'two regions: not known');
   assert.equal(region('Electric vehicles are now outselling gasoline cars in Europe'), 'Europe');
   assert.equal(region('Cientistas ajudam coalas a ter filhotes, repovoam parque e eles já são 25, após 20 anos'), 'Oceania');
   assert.equal(region('Growing Food Under Solar Panels: Swedish Broccoli Trial Shows Promise'), 'Europe');
@@ -121,6 +126,7 @@ test('topic: wildlife is nature, giving is kindness, figures of speech are neith
 });
 
 test('topic: best keyword match, community by default', () => {
+  assert.equal(detectTopic('Nerve implant restores bladder and bowel control in animals with spinal injury', ''), 'health');
   assert.equal(detectTopic('New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains', ''), 'nature');
   assert.equal(detectTopic('Cadela Stella volta ao Recife pela Azul após tratamento contra câncer em SP', ''), 'health');
   assert.equal(detectTopic('Watershed moment', ''), 'community');

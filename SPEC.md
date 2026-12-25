@@ -55,7 +55,7 @@ Stories stay for 60 days so their URLs keep working.
 | `author` | Only when the feed names a person |
 | `published`, `addedAt`, `language` | ISO dates, language code (`en`, `es`, `pt`) |
 | `place`, `country`, `lat`, `lon` | Only if named in the title or excerpt, otherwise `null`. It is the place mentioned. |
-| `region`, `regionFrom` | `regionFrom: "story"` means from the place; `"source"` means the publisher's home region. |
+| `region`, `regionFrom` | `regionFrom: "story"` means from the place; `"source"` means no place was named: the publisher's home region, or `Global` for publishers that cover the world. |
 | `topic` | kindness, nature, science, health, community or culture |
 | `checks[]` | `{ rule, label, pass, reason }` for the teletext page |
 | `translation` | `{ title, excerpt, from, reviewed, corrected? }`, English made by machine. Shown on the TV only when `reviewed`. The original stays in `title` and `excerpt`. |

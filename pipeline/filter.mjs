@@ -168,17 +168,26 @@ const PROBLEM = words([
   'ameaça\\p{L}*', 'risco', 'crise', 'desmatamento', 'polêmica', 'alerta\\p{L}*', 'denúncia\\p{L}*', 'denuncia\\p{L}*', 'disputa', 'declínio', 'invasor\\p{L}*', 'contaminação', 'poluição', 'seca', 'enchente', 'investigação', 'perde\\p{L}*', 'deve(?:m)?', 'sumiram',
   'amenaza\\p{L}*', 'riesgo', 'crisis', 'deforestación', 'polémica', 'alarma', 'derrames?', 'mínimo histórico', 'contaminación', 'acciones judiciales', 'sequía', 'conflictos?', 'pérdida', 'perder', 'grietas', 'rechazo', 'sin control', 'asedio', 'expuls\\p{L}+', 'despojo', 'temor', 'vulner\\p{L}+', 'impactos?', 'debe(?:n)?', 'megaminer\\p{L}+',
 ].join('|'));
+// Whole phrases that stay bad news whatever else the headline says: "help detect a disease, likely worsened by climate change".
+// Single words such as "grim", "dire" or "worsening" are not enough: "beat dire prognosis" is good news.
+const GRIM = words([
+  '(?:paints?|painted) (?:an? )?(?:\\p{L}+ )?(?:grim|bleak|dire|dark|worrying) (?:picture|outlook)', '(?:grim|bleak|dire) (?:picture|outlook|warnings?|news|reality)', 'worsened by', 'gets? worse', 'seizures? (?:highlights?|exposes?|reveals?|shows?)',
+  'how (?:pollution|climate change|deforestation|mining|drought) (?:changed (?:the )?li(?:fe|ves)|ruined|hurts?|threatens?)',
+  'but (?:\\p{L}+ ){0,4}?(?:conflicts?|threats?|risks?|problems?|dangers?|hunting|poaching|pollution|losses) (?:continues?|persists?|remains?)',
+].join('|'));
 // A problem word next to one of these is usually a problem being solved.
 const SOLVED = words([
   'protect\\p{L}*', 'sav(?:e|es|ed|ing)', 'restor\\p{L}+', 'rescu\\p{L}+', 'recover\\p{L}*', 'rebound\\p{L}*', 'revers(?:e|es|ed|ing)', 'reviv\\p{L}+', 'return(?:s|ed)?', 'reintroduc\\p{L}+', 'overcom\\p{L}+', 'defeat\\p{L}*', 'win(?:s|ning)?', 'won', 'solv\\p{L}+', 'cure[sd]?', 'treat(?:s|ed|ment)', 'clean(?:s|ed|ing)?', 'removes?', 'removed', 'reduc\\p{L}+', 'cuts?', 'curb\\p{L}*', 'ends?', 'ended', 'ban(?:s|ned)?', 'prevent\\p{L}*', 'reclaim\\p{L}*', 'combat\\p{L}*', 'beat(?:s|ing)?', 'hedge against', 'taking on', 'take on', 'helps?', 'helped', 'back from', 'no longer', 'despite', 'adopt\\p{L}*', 'refuse\\p{L}* to let', 'detect\\p{L}*', 'spots', 'lower\\p{L}*',
   'proteg\\p{L}+', 'salv\\p{L}+', 'resgat\\p{L}+', 'rescat\\p{L}+', 'recuper\\p{L}+', 'restaur\\p{L}+', 'reduz\\p{L}*', 'reduc\\p{L}+', 'combat\\p{L}+', 'conserva(?:m|n|r)?', 'enfrentar', 'vence\\p{L}*', 'cura', 'renasc\\p{L}+', 'volta(?:m)?', 'vuelve\\p{L}*',
 ].join('|'));
 const POSITIVE = words([
-  'launch\\p{L}*', 'open(?:s|ed)', 'approv(?:e|es|ed)', 'award(?:s|ed)?', 'prize', 'crown(?:s|ed)', 'first', 'new (?:[\\p{L}-]+ ){0,3}?(?:species|treatment|vaccine|therapy|school|park|reserve|hope|life|route|method|tool)', 'discover(?:s|ed)?', 'identified', 'named', 'breakthrough', 'record (?:high|number)', 'success\\p{L}*', 'thriv\\p{L}+', 'reborn', 'rebuild\\p{L}*', 'revitali[sz]\\p{L}+', 'improv\\p{L}+', 'train(?:s|ed)', 'empower\\p{L}*', 'teach(?:es)?', 'built', 'builds?', 'creat(?:e|es|ed)', 'plant(?:s|ed) ', 'grow(?:s|n|ing)', 'celebrat\\p{L}+', 'donat\\p{L}+', 'free(?:s|d)', 'heal(?:s|ed|ing)', 'expand(?:s|ed)', 'secur(?:e|es|ed)', 'complete[sd]?', 'turn(?:s|ed) .{3,60} into', 'detects?', 'breath\\p{L}* new',
+  'launch\\p{L}*', 'open(?:s|ed)', 'approv(?:e|es|ed)', 'award(?:s|ed)?', 'prize', 'crown(?:s|ed)', 'first', 'new (?:[\\p{L}-]+ ){0,3}?(?:species|treatment|vaccine|therapy|school|park|reserve|hope|life|route|method|tool)', 'discover(?:s|ed)?', 'identified', 'named', 'breakthrough', 'record (?:high|number)', 'success\\p{L}*', 'thriv\\p{L}+', 'reborn', 'rebuild\\p{L}*', 'revitali[sz]\\p{L}+', 'improv\\p{L}+', 'train(?:s|ed)', 'empower\\p{L}*', 'teach(?:es)?', 'built', 'builds?', 'creat(?:e|es|ed)', 'plant(?:s|ed) ', 'grow(?:s|n)', 'celebrat\\p{L}+', 'donat\\p{L}+', 'free(?:s|d)', 'heal(?:s|ed|ing)', 'expand(?:s|ed)', 'secur(?:e|es|ed)', 'complete[sd]?', 'turn(?:s|ed) .{3,60} into', 'detects?', 'breath\\p{L}* new',
   'lança\\p{L}*', 'aprova\\p{L}*', 'prêmio', 'premi\\p{L}+', 'conquista\\p{L}*', 'primeir[oa]', 'nov[oa]s? (?:espécies?|plataforma|parque|reserva|tratamento|vacina)', 'descobr\\p{L}+', 'descobert\\p{L}+', 'emocion\\p{L}+', 'surpresa', 'adotad\\p{L}+', 'homenage\\p{L}+', 'gratuit\\p{L}+', 'doar', 'alegrar', 'sorrir', 'solidári\\p{L}+', 'ajud\\p{L}+', 'sobreviv\\p{L}+', 'supera', 'nota máxima', 'bolsa', 'sonho', 'mandou', 'costura', 'cria(?:m|ram|da|do)?', 'ganha\\p{L}*', 'une(?:m)?', 'inaugur\\p{L}+', 'nasce\\p{L}*', 'doa(?:m|ram|ção)?', 'aproxima', 'sem derrubar', 'comemora\\p{L}*', 'liberta\\p{L}*', 'solt[oa]s?',
   'lanza\\p{L}*', 'aprueba\\p{L}*', 'premio', 'logr\\p{L}+', 'primer[oa]?', 'nuev[oa]s? (?:especies?|parque|reserva|tratamiento|vacuna)', 'descubr\\p{L}+', 'descubiert\\p{L}+', 'crea(?:n|ron)?', 'gana\\p{L}*', 'nace\\p{L}*', 'renace\\p{L}*', 'transform\\p{L}+',
 ].join('|'));
 export function goodOutcome(story, { mixed = false } = {}) {
+  const grim = hit(GRIM, story.title);
+  if (grim) return no(`Headline is mainly bad news: "${grim}"`);
   const problem = hit(PROBLEM, story.title);
   const solved = hit(SOLVED, story.title);
   if (problem && !solved) return no(`Headline is about a problem, with nothing solved: "${problem}"`);

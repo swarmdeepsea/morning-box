@@ -487,9 +487,9 @@ function findAll(text) {
 
 // Nationalities never set a place, but one in the headline that disagrees with the excerpt's place cancels it.
 const PEOPLE = {
-  Australia: 'Australian', India: 'Indian', 'United Kingdom': 'British|English|Scottish|Welsh', 'United States': 'American', Canada: 'Canadian', Brazil: 'Brazilian|Brasileir[oa]s?', Mexico: 'Mexican', Argentina: 'Argentine|Argentinian',
-  Peru: 'Peruvian', Colombia: 'Colombian', Chile: 'Chilean', Kenya: 'Kenyan', Nigeria: 'Nigerian', Ghana: 'Ghanaian', 'South Africa': 'South African', Uganda: 'Ugandan', Ethiopia: 'Ethiopian', Tanzania: 'Tanzanian|Maasai', Indonesia: 'Indonesian',
-  Japan: 'Japanese', China: 'Chinese', Vietnam: 'Vietnamese', Thailand: 'Thai', Philippines: 'Filipino|Filipina', Nepal: 'Nepali|Nepalese', 'Sri Lanka': 'Sri Lankan', Germany: 'German', France: 'French', Spain: 'Spanish', Italy: 'Italian', Portugal: 'Portuguese',
+  Australia: 'Australians?', India: 'Indians?', 'United Kingdom': 'British|English|Scottish|Welsh|Cornish', 'United States': 'Americans?', Canada: 'Canadians?', Brazil: 'Brazilian|Brasileir[oa]s?', Mexico: 'Mexicans?', Argentina: 'Argentine|Argentinian',
+  Peru: 'Peruvian', Colombia: 'Colombian', Chile: 'Chilean', Kenya: 'Kenyans?', Nigeria: 'Nigerians?', Ghana: 'Ghanaian', 'South Africa': 'South Africans?', Uganda: 'Ugandan', Ethiopia: 'Ethiopian', Tanzania: 'Tanzanian|Maasai', Indonesia: 'Indonesian',
+  Japan: 'Japanese', China: 'Chinese', Vietnam: 'Vietnamese', Thailand: 'Thai', Philippines: 'Filipin[oa]s?|Philippine', Nepal: 'Nepali|Nepalese', 'Sri Lanka': 'Sri Lankan', Germany: 'German', France: 'French', Spain: 'Spanish', Italy: 'Italian', Portugal: 'Portuguese',
   Sweden: 'Swedish', Norway: 'Norwegian', Denmark: 'Danish', Netherlands: 'Dutch', Switzerland: 'Swiss', Ireland: 'Irish', 'New Zealand': 'Kiwi', Palestine: 'Palestinian', Israel: 'Israeli', Ukraine: 'Ukrainian',
 };
 const peopleRe = Object.entries(PEOPLE).map(([country, re]) => [country, new RegExp(`(?<!\\p{L})(?:${re})(?!\\p{L})`, 'u')]);

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { balance, captionsFor, mergeStories, refresh, storyData } from '../build.mjs';
+import { balance, captionsFor, mergeStories, refresh, storyData, recheck } from '../build.mjs';
 import { dropRemoved } from '../removed.mjs';
 import { NOW, items, rss } from './helpers.mjs';
 
@@ -119,4 +119,22 @@ test('what counts as a change: stories and the day, not times, feed counts or re
   assert.equal(storyData({ ...later, feeds, generatedAt: 'later', rejected: [] }, today), storyData({ ...one, generatedAt: 'before' }, today));
   assert.notEqual(storyData({ ...one, stories: one.stories.slice(1) }, today), storyData(one, today));
   assert.notEqual(storyData(one, { ...today, date: '2026-12-23' }), storyData(one, today));
+});
+
+test('recheck: stories already on the TV follow new headline and region rules', () => {
+  const sources = [{ name: 'Mongabay', region: 'Global', mixed: true }, { name: 'The Optimist Daily', region: 'Global', mixed: false }, { name: 'Happy Eco News', region: 'Global', mixed: false }];
+  const story = (title, source, more = {}) => ({ id: title, title, source, region: 'North America', regionFrom: 'source', place: null, checks: [{ rule: 'good-outcome', pass: true, reason: 'old' }], ...more });
+  const { kept, dropped } = recheck([
+    story('First ‘state of the Arctic’ report published without NOAA support paints grim picture', 'Mongabay'),
+    story('Lebanon and Sierra Leone show how free care cuts maternal mortality', 'The Optimist Daily'),
+    story('Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover', 'Happy Eco News'),
+    story('New study finds that nearly 84 million Americans volunteered last year — a 24-year high', 'The Optimist Daily'),
+    story('Nerve implant restores bladder and bowel control in animals with spinal injury', 'Mongabay', { topic: 'nature' }),
+    story('At 2,000 Metres, This Arunachal Pradesh Observatory Is Bringing the Stars Closer to Visitors', 'The Optimist Daily', { topic: 'science' }),
+    story('A trip through a wolf’s gut helps blueberries grow', 'Mongabay', { regionFrom: 'story', place: 'Minnesota' }),
+  ], sources);
+  assert.deepEqual(dropped.map(({ check }) => [check.rule, check.pass]), [['good-outcome', false]]);
+  assert.deepEqual(kept.map((s) => s.region), ['Global', 'Europe', 'North America', 'Global', 'Asia', 'North America']);
+  assert.deepEqual(kept.slice(3, 5).map((s) => s.topic), ['health', 'science']);
+  assert.equal(kept[5].place, 'Minnesota');
 });

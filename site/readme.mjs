@@ -24,6 +24,7 @@ At the refresh of ${data.generatedAt.slice(0, 16).replace('T', ', ')} UTC there 
 | --- | --- | --- |
 ${RULES.map(({ id, label }) => `| ${label} | ${RULE_TEXT[id]} | ${hits(id)} |`).join('\n')}
 
+${data.grouped?.length ?? 0} more reports of the same events are listed under those stories.
 ${foreign.length} stories are in Spanish or Portuguese: ${done.length} translations reviewed (${fixed.length} of them corrected), ${foreign.length - done.length} shown in the original.`);
   return text;
 }

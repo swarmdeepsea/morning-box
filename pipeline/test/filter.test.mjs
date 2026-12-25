@@ -101,6 +101,19 @@ headlines('good-outcome: mixed sources must show something going right', goodOut
   fail: ['A human resource specialist in China admits men are prioritized in hiring decisions', 'Casi la mitad de los acuerdos mundiales sobre minerales críticos son secretos', 'Gatinha viajante dorme em rede no painel do caminhão e viraliza; vídeo'],
 }, { mixed: true });
 
+// Found on the live TV on 25 Dec 2026: a good word in the headline let bad news through.
+headlines('good-outcome: mainly bad news fails, whatever else the headline says', goodOutcome, {
+  pass: ['A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals', 'Freshwater Fish Populations Increased Over Last 1/4 Century, ‘Encouraging’ Numbers From England’s Rivers', 'Indigenous Climate Resilience Takes Root as Salish and Kootenai Tribes Piece Together Solutions Amid Funding Cuts', 'She Planted a Front-Yard Garden and Ended Up Growing a Community'],
+  fail: ['First ‘state of the Arctic’ report published without NOAA support paints grim picture', 'Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates', 'Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change', 'Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue', 'From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk'],
+});
+headlines('good-outcome: on mixed sources, "growing" alone is not a good outcome', goodOutcome, {
+  fail: ['More swamp deer but fewer fawns in Manas’ growing population'],
+}, { mixed: true });
+// Made-up wording, to keep the pattern narrow.
+test('good-outcome: a grim word that is overcome is not bad news', () => {
+  for (const t of ['Toddler beats dire prognosis and walks again', 'New treatment reverses grim prognosis for rare cancer', 'Neighbours turn bleak lot into garden', 'Mangroves protect coast from worsening storms', 'Storm hits village, but hope remains as volunteers rebuild homes', 'Hospital sees more births but fewer deaths']) assert.ok(goodOutcome({ title: t }).pass, t);
+});
+
 headlines('concrete: advice, questions, opinion and service items fail', concrete, {
   pass: ['Both she and her street dog now have jobs', '17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier', 'After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall', 'Menino que passou 6 anos à espera de adoção é adotado e terá família neste Natal; vídeo'].map(String),
   fail: ['Simply restoring biodiversity won’t make ecosystems healthier, say researchers', 'Nature Has Been Talking All Along. We’re Finally Learning to Listen.', 'Vovó Xuxa emociona gerações no Maracanã com megashow e pede “por um mundo melhor”', 'Your Summer Gardening Routine May Not Work in Winter. 5 Things to Change', 'Why Do Fresh Winter Peas Taste Sweeter? The Science Behind Every Little Pod', 'Fermented foods vs. probiotics: what your gut gets from each', 'Caribbean fish conservation must look beyond reefs (commentary)',

@@ -14,7 +14,7 @@ The TV Guide below the set lists everything. No account, no cookies, no trackers
 ## How stories are found
 
 1. About every hour a GitHub Action reads the public RSS feeds in `pipeline/sources.json`; GitHub sometimes runs it late. Feeds whose `robots.txt` did not allow it were left out when the list was made.
-2. Ten plain rules decide what gets on the TV. A story must pass all of them, and its source page must open.
+2. Ten plain rules decide what gets on the TV. A story must pass all of them, and its source page must open, or at least answer: a few publishers block automated visits, and TXT says so on their stories.
 3. Reports of the same event become one story with "Also reported by". Votes in two houses of a parliament stay separate.
 4. Most Spanish and Portuguese stories are translated on the machine that runs the refresh (see [Translations](#translations)).
 5. "Today's 7" is picked by a score written out at the top of `pipeline/today.mjs`. `npm run openers` shows the next 7 mornings.
@@ -62,6 +62,12 @@ added later. These are judgement calls, and nobody outside the project has repea
 Region and topic were checked the same way on 50 random stories before and after the last change to those rules:
 regions went from 4 wrong to 0, topics from 8 wrong to 1. That one was then fixed too.
 
+**That sample was too kind.** On 25 December 2026 a second AI reviewer read the live site. After its report, all 189
+headlines were read again: 6 stories were mainly bad news (such as a report that "paints grim picture"), and more regions were
+wrong, mostly because a story without a named place was given its publisher's home region. Three things changed:
+headlines that are mainly bad news are turned away even when they contain a good word, publishers that cover the world
+now count as "Global", and stories already on the TV are checked again at every refresh for bad news in the headline, region and topic.
+
 ## Translations
 
 A small open model turns Spanish and Portuguese into English. It makes real mistakes: "570 teddy bears" became
@@ -90,9 +96,9 @@ A reader or publisher can use the "Correction or removal" issue form. To take a 
 
 - The rules read headlines and summaries, not whole articles. Passing them is not proof. Read the source.
 - They are blunt, and good stories get turned away. The cutting-room floor page shows which ones and why.
-- The place is the one named in the text, and can be incidental. Without one, the publisher's home region is used.
+- The place is the one named in the text, and can be incidental. Without one, the publisher's home region is used, or "Global" for publishers that cover the world.
 - Two reports of one event stay separate when their headlines share few words.
-- Most feeds are in English, and North America is over-represented.
+- Most feeds are in English, and many of them are based in North America.
 - New Spanish and Portuguese stories stay in the original language until someone reviews them.
 - Many summaries are missing: a feed gives none, or its first sentence is too long to show whole. The TV then shows the headline and the publisher.
 - Checked in Chromium and in WebKit, the engine of Safari, but not yet on a real phone.

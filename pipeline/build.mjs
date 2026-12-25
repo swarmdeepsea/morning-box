@@ -2,7 +2,8 @@
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { detectTopic, fetchAll, loadSources } from './fetch.mjs';
-import { RULES, checkLink, runRules, sourceLink } from './filter.mjs';
+import { detectPlace } from './gazetteer.mjs';
+import { RULES, checkLink, goodOutcome, runRules, sourceLink } from './filter.mjs';
 import { groupStories } from './group.mjs';
 import { updateToday } from './today.mjs';
 import { dropRemoved } from './removed.mjs';
@@ -91,15 +92,40 @@ const rejection = (story, failed, now) => ({
 // The English words are the better guide to the topic, reviewed or not.
 const withTopic = (s) => (s.translation ? { ...s, topic: detectTopic(s.translation.title, s.translation.excerpt) } : s);
 
+/**
+ * Stories already on the TV follow the current rules for what the headline can tell: whether something went right, the
+ * region and the topic. The stored summary is shorter than the one first read, so the other rules are not run again.
+ */
+export function recheck(stories, sources) {
+  const byName = new Map(sources.map((s) => [s.name, s]));
+  const kept = [], dropped = [];
+  for (const story of stories) {
+    const source = byName.get(story.source);
+    if (!source) { kept.push(story); continue; }
+    const { label } = RULES.find((r) => r.id === 'good-outcome');
+    const check = { rule: 'good-outcome', label, ...goodOutcome(story, { mixed: source.mixed }) };
+    if (!check.pass) { dropped.push({ story, check }); continue; }
+    const named = detectPlace(story.title);
+    // A headline without a topic word says nothing new: the longer summary decided it before.
+    const topic = detectTopic(story.title, '') === 'community' ? story.topic : detectTopic(story.title, story.excerpt ?? '');
+    const next = { ...story, topic, checks: story.checks.map((c) => (c.rule === 'good-outcome' ? check : c)) };
+    if (named?.region && !source.homeOnly && (named.region !== story.region || story.regionFrom === 'source')) {
+      Object.assign(next, { region: named.region, regionFrom: 'story', place: named.place, country: named.country, lat: named.lat, lon: named.lon });
+    } else if (story.regionFrom === 'source') next.region = source.region;
+    kept.push(next);
+  }
+  return { kept, dropped };
+}
+
 // Pure apart from fetchImpl, so tests can run it end to end.
 export async function refresh({ sources, stories: existing = [], rejected: oldRejected = [], translations = {}, fixes = {}, engine, today = null, removed = [], fetchImpl = fetch, now = new Date(), pauseMs = 400, log }) {
   const results = await fetchAll(sources, fetchImpl);
   const mixed = new Map(sources.map((s) => [s.name, s.mixed]));
-  const kept = dropRemoved(mergeStories(existing, [], now), removed);
+  const { kept, dropped } = recheck(dropRemoved(mergeStories(existing, [], now), removed), sources);
   const known = new Set(existing.map((s) => s.id));
   const seen = new Set();
   let passed = [];
-  const rejected = [];
+  const rejected = dropped.map(({ story, check }) => rejection(story, [check], now));
   // Oldest first: when two headlines match, the one published first stays.
   const items = dropRemoved(results.flatMap((r) => r.stories), removed).sort((a, b) => (a.published ?? '').localeCompare(b.published ?? ''));
   for (const story of items) {
