@@ -27,11 +27,11 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-25, 17:43 UTC there were **188 stories** from 24 of 27 feeds on the TV, and **610 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-25, 22:52 UTC there were **189 stories** from 24 of 27 feeds on the TV, and **610 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
-| Recent | Published in the last 14 days when it was picked. | 240 |
+| Recent | Published in the last 14 days when it was picked. | 241 |
 | Source page opens | Links to the story at its publisher. That page opened when we checked, or the site answered but blocks automated visits. | 0 |
 | Not a repeat | No other story has the same link or headline. The same event from several outlets becomes one story. | 0 |
 | No bait | No “you won’t believe” and no headline in capitals. | 4 |

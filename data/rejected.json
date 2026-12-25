@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:43:49.207Z",
+ "generatedAt": "2026-12-25T22:52:20.381Z",
  "rejected": [
   {
    "id": "e2cbb86a5082",
@@ -5897,8 +5897,12 @@
    "url": "https://www.goodgoodgood.co/articles/after-the-beep-anonymous-voice-mail-kindness",
    "source": "Good Good Good",
    "published": "2026-12-11T22:04:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-25T22:52:07.963Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a promotion, a product pitch: \"This new app\""
