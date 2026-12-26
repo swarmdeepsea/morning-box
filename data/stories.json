@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T09:54:46.943Z",
+ "generatedAt": "2026-12-26T16:22:45.318Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 45
+   "inBox": 46
   },
   {
    "name": "The Optimist Daily",
@@ -20,9 +20,9 @@
   {
    "name": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/rss.xml",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ETIMEDOUT",
    "inBox": 11
   },
   {
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 30,
    "error": null,
-   "inBox": 6
+   "inBox": 7
   },
   {
    "name": "Mongabay",
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": true,
-   "items": 15,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 1
   },
   {
@@ -219,6 +219,174 @@
   }
  ],
  "stories": [
+  {
+   "id": "a71c97ef045f",
+   "slug": "he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-a71c97",
+   "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+   "excerpt": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport.",
+   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+   "source": "Good News Network",
+   "published": "2026-12-26T16:18:55.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "South Africa",
+   "country": "South Africa",
+   "lat": -29,
+   "lon": 24,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Winning\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"South Africa\") and what happened (\"Winning\")"
+    }
+   ],
+   "addedAt": "2026-12-26T16:22:33.081Z",
+   "captions": [
+    "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+    "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport."
+   ]
+  },
+  {
+   "id": "538ecdb3bb79",
+   "slug": "un-felino-confundido-con-un-gato-domestico-una-serpiente-ciega-y-una-538ecd",
+   "title": "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
+   "excerpt": "El descubrimiento de nuevas especies de animales silvestres en Latinoamérica durante 2026 revela cuánto desconocemos aún de la extraordinaria biodiversidad de la región.",
+   "url": "https://es.mongabay.com/2026/12/seis-nuevas-especies-descubiertas-latinoamerica-2026/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-26T11:52:30.000Z",
+   "language": "es",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"descubiertas\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"gato\") and what happened (\"una\")"
+    }
+   ],
+   "addedAt": "2026-12-26T16:22:33.081Z",
+   "captions": [
+    "Un felino confundido con un gato doméstico, una «serpiente ciega» y una rana venenosa: seis especies descubiertas en Latinoamérica en 2026",
+    "El descubrimiento de nuevas especies de animales silvestres en Latinoamérica durante 2026 revela cuánto desconocemos aún de la extraordinaria biodiversidad de la región."
+   ]
+  },
   {
    "id": "18c70f90ce0b",
    "slug": "how-one-researcher-and-15-villages-are-protecting-himalayan-king-18c70f",
@@ -472,92 +640,6 @@
    "captions": [
     "400+ People Rescued, 24 New Schools Opened: 11 IAS Officers Whose Work Inspired Us in 2026",
     "In Ranchi, 641 children from disadvantaged families were selected for private-school seats through an online lottery in May."
-   ]
-  },
-  {
-   "id": "9cc1205b0f96",
-   "slug": "christmas-miracle-arrives-as-viral-video-helps-81-year-old-finally-9cc120",
-   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
-   "excerpt": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week.",
-   "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-25T13:00:43.000Z",
-   "language": "en",
-   "region": "Oceania",
-   "regionFrom": "story",
-   "place": "Melbourne",
-   "country": "Australia",
-   "lat": -37.81,
-   "lon": 144.96,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Helps\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Melbourne\") and what happened (\"Helps\")"
-    }
-   ],
-   "addedAt": "2026-12-25T17:43:36.696Z",
-   "captions": [
-    "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
-    "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree.",
-    "McCarthy had been mowing lawns for money, seven days a week."
    ]
   },
   {
@@ -1156,98 +1238,6 @@
    ]
   },
   {
-   "id": "dbed1c7948cb",
-   "slug": "bebe-que-nao-viveria-ate-os-2-anos-vai-passar-o-primeiro-natal-dbed1c",
-   "title": "Bebê que não viveria até os 2 anos vai passar o primeiro Natal saudável, com ajuda de Ryan Reynolds",
-   "excerpt": "Colocar a estrela no topo da árvore é o momento mágico de muita criança.",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/24/bebe-primeiro-natal-saudavel-ryan-reynolds-ollie",
-   "source": "Só Notícia Boa",
-   "author": "Lorena Fassina",
-   "published": "2026-12-24T10:09:05.000Z",
-   "language": "pt",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "England",
-   "country": "United Kingdom",
-   "lat": 52.36,
-   "lon": -1.17,
-   "topic": "health",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"primeiro\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"England\") and what happened (\"vai\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Baby who was not expected to live to 2 will spend his first healthy Christmas, with help from Ryan Reynolds",
-    "Putting the star on top of the tree is a magical moment for many children."
-   ],
-   "translation": {
-    "title": "Baby who was not expected to live to 2 will spend his first healthy Christmas, with help from Ryan Reynolds",
-    "excerpt": "Putting the star on top of the tree is a magical moment for many children.",
-    "from": "pt",
-    "reviewed": true,
-    "corrected": true
-   }
-  },
-  {
    "id": "978d382a0f61",
    "slug": "gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-978d38",
    "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
@@ -1415,6 +1405,92 @@
    "captions": [
     "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
     "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work."
+   ]
+  },
+  {
+   "id": "9cc1205b0f96",
+   "slug": "christmas-miracle-arrives-as-viral-video-helps-81-year-old-finally-9cc120",
+   "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+   "excerpt": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week.",
+   "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-25T13:00:43.000Z",
+   "language": "en",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": "Melbourne",
+   "country": "Australia",
+   "lat": -37.81,
+   "lon": 144.96,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Helps\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Melbourne\") and what happened (\"Helps\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+    "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree.",
+    "McCarthy had been mowing lawns for money, seven days a week."
    ]
   },
   {
@@ -1764,6 +1840,98 @@
     "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
     "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
    ]
+  },
+  {
+   "id": "dbed1c7948cb",
+   "slug": "bebe-que-nao-viveria-ate-os-2-anos-vai-passar-o-primeiro-natal-dbed1c",
+   "title": "Bebê que não viveria até os 2 anos vai passar o primeiro Natal saudável, com ajuda de Ryan Reynolds",
+   "excerpt": "Colocar a estrela no topo da árvore é o momento mágico de muita criança.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/24/bebe-primeiro-natal-saudavel-ryan-reynolds-ollie",
+   "source": "Só Notícia Boa",
+   "author": "Lorena Fassina",
+   "published": "2026-12-24T10:09:05.000Z",
+   "language": "pt",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "England",
+   "country": "United Kingdom",
+   "lat": 52.36,
+   "lon": -1.17,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"primeiro\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"England\") and what happened (\"vai\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Baby who was not expected to live to 2 will spend his first healthy Christmas, with help from Ryan Reynolds",
+    "Putting the star on top of the tree is a magical moment for many children."
+   ],
+   "translation": {
+    "title": "Baby who was not expected to live to 2 will spend his first healthy Christmas, with help from Ryan Reynolds",
+    "excerpt": "Putting the star on top of the tree is a magical moment for many children.",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
+   }
   },
   {
    "id": "66e99354cde0",

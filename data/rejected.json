@@ -1,6 +1,188 @@
 {
- "generatedAt": "2026-12-26T09:54:46.943Z",
+ "generatedAt": "2026-12-26T16:22:45.318Z",
  "rejected": [
+  {
+   "id": "9b3fe6882b81",
+   "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+   "source": "Good News Network",
+   "published": "2026-12-26T14:51:38.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"Your\""
+    }
+   ]
+  },
+  {
+   "id": "bc630116d3bd",
+   "title": "Ending River Blindness in Cross River Requires Planning with Those on the Frontlines",
+   "url": "https://nigeriahealthwatch.com/articles/thought-leadership/ending-river-blindness-in-cross-river-requires-planning-with-those-on-the-frontlines/",
+   "source": "Nigeria Health Watch",
+   "published": "2026-12-26T14:29:24.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "a83a200f2d75",
+   "title": "From Cleaner Indoor Air to Safer Oil Tanks: 8 Indian Innovations That Made 2026 Better",
+   "url": "https://thebetterindia.com/innovation/indian-innovations-2026-real-world-solutions-12943504",
+   "source": "The Better India",
+   "published": "2026-12-26T13:30:37.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"8 Indian Innovations That\""
+    }
+   ]
+  },
+  {
+   "id": "672ad5e38599",
+   "title": "Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño",
+   "url": "https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-26T12:42:34.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"pérdida\""
+    }
+   ]
+  },
+  {
+   "id": "976e3cdf97a3",
+   "title": "Calorão: arara pega mangueira sozinha para tomar banho e diverte a internet; vídeo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/26/arara-aladim-banho-mangueira-calor",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-26T12:06:49.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "b83106459adc",
+   "title": "Togolese entrepreneur expands from handmade shoes to military boots",
+   "url": "https://www.howwemadeitinafrica.com/p/togolese-entrepreneur-expands-from",
+   "source": "How we made it in Africa",
+   "published": "2026-12-26T11:44:41.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"military\""
+    }
+   ]
+  },
+  {
+   "id": "e781d1995e27",
+   "title": "No calor do Rio, jovens saem às ruas com água gelada para matar a sede de cachorros; vídeo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/26/jovens-agua-gelada-cachorros-rua-calor-rio",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-26T11:27:30.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"matar\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a69b4ef3e618",
+   "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
+   "source": "Good News Network",
+   "published": "2026-12-26T11:00:00.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Horoscope: \"Horoscope\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"Your\""
+    }
+   ]
+  },
+  {
+   "id": "010d809b1893",
+   "title": "Os avanços da natureza em 2026: Retrospectiva do Bem Só Notícia Boa",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/26/retrospectiva-2026-avancos-natureza-brasil",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-26T10:54:37.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Retrospectiva\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "93b0d06831a7",
+   "title": "Tá calor aí? Veja como pedir à prefeitura para plantar árvores na sua rua: reduz calor em 8%",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/26/arvores-ruas-reduzem-sensacao-calor-cidades",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-26T10:24:55.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Veja como\""
+    }
+   ]
+  },
+  {
+   "id": "aaedab381eae",
+   "title": "Jovem derruba bandeja de bebida em cliente e tem a melhor reação da equipe; vídeo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/26/garcom-derruba-bebida-cliente-equipe-emociona",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-26T09:31:42.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "ff349f4efae9",
    "title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
@@ -16,6 +198,28 @@
     {
      "rule": "concrete",
      "reason": "Advice, opinion or background, not a specific event: \"Q&A\""
+    }
+   ]
+  },
+  {
+   "id": "8f6c4c9b242a",
+   "title": "Good News in History, December 26",
+   "url": "https://www.goodnewsnetwork.org/events061226/",
+   "source": "Good News Network",
+   "published": "2026-12-26T08:00:00.000Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
+   "reasons": [
+    {
+     "rule": "no-promo",
+     "reason": "Reads like a promotion, promotes a book or course: \"the course\""
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -5879,8 +6083,12 @@
    "url": "https://www.howwemadeitinafrica.com/p/stanbic-ibtc-bank-leads-charge-in",
    "source": "How we made it in Africa",
    "published": "2026-12-12T11:35:46.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-26T16:22:33.081Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-12, more than 14 days before it was checked"
+    },
     {
      "rule": "no-advert",
      "reason": "Reads as an advert, appeal or call to sign up: \"integration launch\""
