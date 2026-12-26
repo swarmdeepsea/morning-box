@@ -27,7 +27,7 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-26, 16:22 UTC there were **192 stories** from 24 of 27 feeds on the TV, and **624 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-26, 20:52 UTC there were **195 stories** from 24 of 27 feeds on the TV, and **624 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ At the refresh of 2026-12-26, 16:22 UTC there were **192 stories** from 24 of 27
 | A real event | It says who or where, and what happened. No opinion or plans in general. | 372 |
 
 7 more reports of the same events are listed under those stories.
-37 stories are in Spanish or Portuguese: 29 translations reviewed (28 of them corrected), 8 shown in the original.
+38 stories are in Spanish or Portuguese: 29 translations reviewed (28 of them corrected), 9 shown in the original.
 <!-- counts:end -->
 
 ## How often the rules are wrong

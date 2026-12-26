@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T16:22:45.318Z",
+ "generatedAt": "2026-12-26T20:52:09.627Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 46
+   "inBox": 47
   },
   {
    "name": "The Optimist Daily",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 40,
    "error": null,
-   "inBox": 5
+   "inBox": 6
   },
   {
    "name": "Happy Eco News",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 6
+   "inBox": 7
   },
   {
    "name": "Mongabay Brasil",
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "Timed out after 10 s",
+   "ok": true,
+   "items": 15,
+   "error": null,
    "inBox": 1
   },
   {
@@ -219,6 +219,181 @@
   }
  ],
  "stories": [
+  {
+   "id": "c529ca398c41",
+   "slug": "wisconsin-families-earning-100k-or-less-can-send-students-to-c529ca",
+   "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+   "excerpt": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "source": "Good News Network",
+   "published": "2026-12-26T20:10:48.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Wisconsin",
+   "country": "United States",
+   "lat": 44.6,
+   "lon": -89.9,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Wisconsin\") and what happened (\"Earning\")"
+    }
+   ],
+   "addedAt": "2026-12-26T20:52:03.265Z",
+   "captions": [
+    "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+    "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year."
+   ]
+  },
+  {
+   "id": "74ce2f647695",
+   "slug": "nascem-mais-duas-ararinhas-azuis-no-zoo-de-sp-renovando-esperancas-74ce2f",
+   "title": "Nascem mais duas ararinhas-azuis no Zoo de SP, renovando esperanças para recuperação da espécie",
+   "excerpt": "",
+   "url": "https://conexaoplaneta.com.br/blog/nascem-mais-duas-ararinhas-azuis-no-zoo-de-sp-trazendo-mais-esperanca-para-recuperacao-da-especie/",
+   "source": "Conexão Planeta",
+   "author": "Suzana Camargo",
+   "published": "2026-12-26T16:33:25.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "São Paulo",
+   "country": "Brazil",
+   "lat": -23.55,
+   "lon": -46.63,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-26 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"recuperação\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"São Paulo\") and what happened (\"Nascem\")"
+    }
+   ],
+   "addedAt": "2026-12-26T20:52:03.265Z",
+   "translation": {
+    "title": "Two more blue-pearls are born in the SP Zoo, renewing hopes for recovery of the species",
+    "excerpt": "",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Nascem mais duas ararinhas-azuis no Zoo de SP, renovando esperanças para recuperação da espécie",
+    "Reported by Conexão Planeta"
+   ]
+  },
   {
    "id": "a71c97ef045f",
    "slug": "he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-a71c97",
@@ -301,6 +476,90 @@
    "captions": [
     "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
     "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport."
+   ]
+  },
+  {
+   "id": "d28b670b3799",
+   "slug": "pilot-holds-moms-baby-during-flight-giving-her-an-unexpected-d28b67",
+   "title": "Pilot Holds Mom's Baby During Flight, Giving Her an Unexpected Christmas Miracle",
+   "excerpt": "",
+   "url": "https://www.sunnyskyz.com/good-news/6385/Pilot-Holds-Momand-039-s-Baby-During-Flight-Giving-Her-an-Unexpected-Christmas-Miracle",
+   "source": "Sunny Skyz",
+   "published": "2026-12-26T13:00:00.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mom\") and what happened (\"Giving\")"
+    }
+   ],
+   "addedAt": "2026-12-26T20:52:03.265Z",
+   "captions": [
+    "Pilot Holds Mom's Baby During Flight, Giving Her an Unexpected Christmas Miracle",
+    "Reported by Sunny Skyz"
    ]
   },
   {
@@ -470,91 +729,6 @@
    "captions": [
     "How One Researcher and 15 Villages Are Protecting Himalayan King Cobras",
     "On December 16 last year, a man working in the bushes in Assam's Kamrup Rural district closed his hand around what he took for an ordinary snake."
-   ]
-  },
-  {
-   "id": "f25cb90dca39",
-   "slug": "17-year-old-sock-kid-collects-and-donates-more-than-20-000-winter-f25cb9",
-   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
-   "excerpt": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock.",
-   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
-   "source": "Good News Network",
-   "author": "Daniel Kuhn",
-   "published": "2026-12-25T14:00:48.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Kentucky",
-   "country": "United States",
-   "lat": 37.5,
-   "lon": -85.3,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Kentucky\") and what happened (\"Collects\")"
-    }
-   ],
-   "addedAt": "2026-12-25T17:43:36.696Z",
-   "captions": [
-    "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
-    "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock."
    ]
   },
   {
@@ -1068,176 +1242,6 @@
    ]
   },
   {
-   "id": "099c2bb38f4f",
-   "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
-   "title": "Botanists discover a new tree species and reclassify another in China",
-   "excerpt": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study.",
-   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
-   "source": "Mongabay",
-   "author": "Naina Rao",
-   "published": "2026-12-24T14:47:29.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "China",
-   "country": "China",
-   "lat": 35,
-   "lon": 105,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"discover\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"China\") and what happened (\"discover\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Botanists discover a new tree species and reclassify another in China",
-    "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
-   ]
-  },
-  {
-   "id": "dc7708ba15c3",
-   "slug": "christmas-carols-bring-communities-together-in-meghalaya-dc7708",
-   "title": "Christmas carols bring communities together in Meghalaya",
-   "excerpt": "In Jennifer Hek’s neighbourhood in Shillong, the Christmas carol group now mostly travels by car.",
-   "url": "https://villagesquare.in/christmas-carols-bring-communities-together-in-meghalaya/",
-   "source": "Village Square",
-   "author": "Ibapdianghun Myria",
-   "published": "2026-12-24T11:38:39.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Meghalaya",
-   "country": "India",
-   "lat": 25.47,
-   "lon": 91.37,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Meghalaya\") and what happened (\"bring\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Christmas carols bring communities together in Meghalaya",
-    "In Jennifer Hek’s neighbourhood in Shillong, the Christmas carol group now mostly travels by car."
-   ]
-  },
-  {
    "id": "978d382a0f61",
    "slug": "gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-978d38",
    "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
@@ -1405,6 +1409,91 @@
    "captions": [
     "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
     "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work."
+   ]
+  },
+  {
+   "id": "f25cb90dca39",
+   "slug": "17-year-old-sock-kid-collects-and-donates-more-than-20-000-winter-f25cb9",
+   "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+   "excerpt": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock.",
+   "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-25T14:00:48.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Kentucky",
+   "country": "United States",
+   "lat": 37.5,
+   "lon": -85.3,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Kentucky\") and what happened (\"Collects\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+    "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock."
    ]
   },
   {
@@ -1757,6 +1846,91 @@
    ]
   },
   {
+   "id": "099c2bb38f4f",
+   "slug": "botanists-discover-a-new-tree-species-and-reclassify-another-in-china-099c2b",
+   "title": "Botanists discover a new tree species and reclassify another in China",
+   "excerpt": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study.",
+   "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "source": "Mongabay",
+   "author": "Naina Rao",
+   "published": "2026-12-24T14:47:29.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "China",
+   "country": "China",
+   "lat": 35,
+   "lon": 105,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"discover\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"China\") and what happened (\"discover\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Botanists discover a new tree species and reclassify another in China",
+    "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study."
+   ]
+  },
+  {
    "id": "845a9ead77b3",
    "slug": "twins-born-at-23-weeks-spend-first-christmas-together-after-509-days-845a9e",
    "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
@@ -1839,6 +2013,91 @@
    "captions": [
     "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
     "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
+   ]
+  },
+  {
+   "id": "dc7708ba15c3",
+   "slug": "christmas-carols-bring-communities-together-in-meghalaya-dc7708",
+   "title": "Christmas carols bring communities together in Meghalaya",
+   "excerpt": "In Jennifer Hek’s neighbourhood in Shillong, the Christmas carol group now mostly travels by car.",
+   "url": "https://villagesquare.in/christmas-carols-bring-communities-together-in-meghalaya/",
+   "source": "Village Square",
+   "author": "Ibapdianghun Myria",
+   "published": "2026-12-24T11:38:39.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Meghalaya",
+   "country": "India",
+   "lat": 25.47,
+   "lon": 91.37,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Meghalaya\") and what happened (\"bring\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Christmas carols bring communities together in Meghalaya",
+    "In Jennifer Hek’s neighbourhood in Shillong, the Christmas carol group now mostly travels by car."
    ]
   },
   {
