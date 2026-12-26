@@ -1,6 +1,38 @@
 {
- "generatedAt": "2026-12-26T02:59:05.918Z",
+ "generatedAt": "2026-12-26T09:54:46.943Z",
  "rejected": [
+  {
+   "id": "ff349f4efae9",
+   "title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+   "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
+   "source": "Global Voices",
+   "published": "2026-12-26T08:23:49.000Z",
+   "rejectedAt": "2026-12-26T09:54:41.808Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Q&A\""
+    }
+   ]
+  },
+  {
+   "id": "d287fd6341f7",
+   "title": "‘We Still Make It Every Winter’: Sanjeev Kapoor on His Mum’s Sarson Ka Saag & a Family-Favourite Undhiyu Recipe",
+   "url": "https://thebetterindia.com/culture/sanjeev-kapoor-winter-food-memories-gujarati-undhiyu-recipe-12943242",
+   "source": "The Better India",
+   "published": "2026-12-26T03:30:37.000Z",
+   "rejectedAt": "2026-12-26T09:54:41.808Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Recipe\""
+    }
+   ]
+  },
   {
    "id": "e2cbb86a5082",
    "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
@@ -5879,8 +5911,12 @@
    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-12-2026",
    "source": "Good Good Good",
    "published": "2026-12-12T08:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-26T09:54:41.808Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-12, more than 14 days before it was checked"
+    },
     {
      "rule": "no-roundup",
      "reason": "Roundup or regular column: \"more good news\""

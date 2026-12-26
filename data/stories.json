@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:59:05.918Z",
+ "generatedAt": "2026-12-26T09:54:46.943Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -44,9 +44,9 @@
   {
    "name": "Happy Eco News",
    "url": "https://happyeconews.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "Timed out after 10 s",
+   "ok": true,
+   "items": 20,
+   "error": null,
    "inBox": 14
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 30
+   "inBox": 31
   },
   {
    "name": "Village Square",
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 30,
+   "error": null,
    "inBox": 2
   },
   {
@@ -108,9 +108,9 @@
   {
    "name": "Nigeria Health Watch",
    "url": "https://nigeriahealthwatch.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -188,9 +188,9 @@
   {
    "name": "Farmers Review Africa",
    "url": "https://farmersreviewafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 0
   },
   {
@@ -219,6 +219,91 @@
   }
  ],
  "stories": [
+  {
+   "id": "18c70f90ce0b",
+   "slug": "how-one-researcher-and-15-villages-are-protecting-himalayan-king-18c70f",
+   "title": "How One Researcher and 15 Villages Are Protecting Himalayan King Cobras",
+   "excerpt": "On December 16 last year, a man working in the bushes in Assam's Kamrup Rural district closed his hand around what he took for an ordinary snake.",
+   "url": "https://thebetterindia.com/wildlife/king-cobra-conservation-kumaon-jignasu-dolia-wwf-india-12940942",
+   "source": "The Better India",
+   "author": "Sriroopa Dutta",
+   "published": "2026-12-26T06:30:38.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Assam",
+   "country": "India",
+   "lat": 26.2,
+   "lon": 92.94,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Protecting\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Assam\") and what happened (\"Protecting\")"
+    }
+   ],
+   "addedAt": "2026-12-26T09:54:41.808Z",
+   "captions": [
+    "How One Researcher and 15 Villages Are Protecting Himalayan King Cobras",
+    "On December 16 last year, a man working in the bushes in Assam's Kamrup Rural district closed his hand around what he took for an ordinary snake."
+   ]
+  },
   {
    "id": "f25cb90dca39",
    "slug": "17-year-old-sock-kid-collects-and-donates-more-than-20-000-winter-f25cb9",
@@ -1163,98 +1248,6 @@
    }
   },
   {
-   "id": "66e99354cde0",
-   "slug": "neymar-ajuda-a-entregar-12-casas-mobiliadas-a-familias-das-enchentes-66e993",
-   "title": "Neymar ajuda a entregar 12 casas mobiliadas a famílias das enchentes no RS",
-   "excerpt": "Valdeni Costa Silva, de 70 anos, e Noeci da Silva, de 69, perderam a casa num deslizamento de terra e foram morar de aluguel.",
-   "url": "https://www.sonoticiaboa.com.br/2026/12/24/neymar-12-casas-mobiliadas-familias-enchentes-rs",
-   "source": "Só Notícia Boa",
-   "author": "Lorena Fassina",
-   "published": "2026-12-24T10:06:32.000Z",
-   "language": "pt",
-   "region": "Latin America",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"ajuda\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Costa\") and what happened (\"ajuda\")"
-    }
-   ],
-   "addedAt": "2026-12-24T15:42:32.515Z",
-   "captions": [
-    "Neymar helps deliver 12 furnished houses to families hit by the floods in Rio Grande do Sul",
-    "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved into a rented home."
-   ],
-   "translation": {
-    "title": "Neymar helps deliver 12 furnished houses to families hit by the floods in Rio Grande do Sul",
-    "excerpt": "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved into a rented home.",
-    "from": "pt",
-    "reviewed": true,
-    "corrected": true
-   }
-  },
-  {
    "id": "978d382a0f61",
    "slug": "gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-978d38",
    "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
@@ -1771,6 +1764,98 @@
     "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
     "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each."
    ]
+  },
+  {
+   "id": "66e99354cde0",
+   "slug": "neymar-ajuda-a-entregar-12-casas-mobiliadas-a-familias-das-enchentes-66e993",
+   "title": "Neymar ajuda a entregar 12 casas mobiliadas a famílias das enchentes no RS",
+   "excerpt": "Valdeni Costa Silva, de 70 anos, e Noeci da Silva, de 69, perderam a casa num deslizamento de terra e foram morar de aluguel.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/24/neymar-12-casas-mobiliadas-familias-enchentes-rs",
+   "source": "Só Notícia Boa",
+   "author": "Lorena Fassina",
+   "published": "2026-12-24T10:06:32.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"ajuda\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Costa\") and what happened (\"ajuda\")"
+    }
+   ],
+   "addedAt": "2026-12-24T15:42:32.515Z",
+   "captions": [
+    "Neymar helps deliver 12 furnished houses to families hit by the floods in Rio Grande do Sul",
+    "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved into a rented home."
+   ],
+   "translation": {
+    "title": "Neymar helps deliver 12 furnished houses to families hit by the floods in Rio Grande do Sul",
+    "excerpt": "Valdeni Costa Silva, 70, and Noeci da Silva, 69, lost their house in a landslide and moved into a rented home.",
+    "from": "pt",
+    "reviewed": true,
+    "corrected": true
+   }
   },
   {
    "id": "1f3aff2d8dc5",
