@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:52:20.381Z",
+ "generatedAt": "2026-12-26T02:59:05.918Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -44,9 +44,9 @@
   {
    "name": "Happy Eco News",
    "url": "https://happyeconews.com/feed/",
-   "ok": true,
-   "items": 20,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 14
   },
   {
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": true,
-   "items": 30,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 415",
    "inBox": 2
   },
   {
@@ -108,9 +108,9 @@
   {
    "name": "Nigeria Health Watch",
    "url": "https://nigeriahealthwatch.com/feed/",
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ETIMEDOUT",
    "inBox": 3
   },
   {
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "Timed out after 10 s",
+   "ok": true,
+   "items": 15,
+   "error": null,
    "inBox": 1
   },
   {
@@ -188,9 +188,9 @@
   {
    "name": "Farmers Review Africa",
    "url": "https://farmersreviewafrica.com/feed/",
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ETIMEDOUT",
    "inBox": 3
   },
   {
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "HTTP 415",
    "inBox": 0
   },
   {
