@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T20:52:09.627Z",
+ "generatedAt": "2026-12-27T00:45:14.920Z",
  "rejected": [
   {
    "id": "9b3fe6882b81",
@@ -40,6 +40,24 @@
     {
      "rule": "no-roundup",
      "reason": "Listicle: \"8 Indian Innovations That\""
+    }
+   ]
+  },
+  {
+   "id": "7f9b242adc8d",
+   "title": "Literacy rates have skyrocketed — and more good news from this week: December 26, 2026",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-26T13:00:00.000Z",
+   "rejectedAt": "2026-12-27T00:45:07.248Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"more good news\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
