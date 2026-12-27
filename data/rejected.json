@@ -1,6 +1,20 @@
 {
- "generatedAt": "2026-12-27T14:33:07.894Z",
+ "generatedAt": "2026-12-27T19:44:50.236Z",
  "rejected": [
+  {
+   "id": "bc695e34f02e",
+   "title": "How a Custom Home Builder Turns a Client’s Vision Into Reality",
+   "url": "https://happyeconews.com/how-a-custom-home-builder-turns-a-clients-vision-into-reality/",
+   "source": "Happy Eco News",
+   "published": "2026-12-27T15:06:02.000Z",
+   "rejectedAt": "2026-12-27T19:44:37.448Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
   {
    "id": "1f37c95f01ba",
    "title": "El futuro de los cactus: entre el 29 % y el 54 % de las especies podría perderse en gran parte de Latinoamérica para 2100 | ESTUDIO",
@@ -38,6 +52,46 @@
     {
      "rule": "concrete",
      "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "37e594d7b72c",
+   "title": "Piloto de folga pega bebê no colo durante voo para mãe exausta descansar",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/27/piloto-bebe-colo-mae-descansar",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-27T12:07:21.000Z",
+   "rejectedAt": "2026-12-27T19:44:37.448Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "028b384d65be",
+   "title": "Estudantes brasileiros que orgulharam a gente em 2026: Retrospectiva do Bem",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/27/retrospectiva-2026-estudantes-brasileiros",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-27T11:49:38.000Z",
+   "rejectedAt": "2026-12-27T19:44:37.448Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Retrospectiva\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },

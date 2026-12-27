@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:33:07.894Z",
+ "generatedAt": "2026-12-27T19:44:50.236Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 48
+   "inBox": 50
   },
   {
    "name": "The Optimist Daily",
@@ -20,9 +20,9 @@
   {
    "name": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/rss.xml",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ETIMEDOUT",
    "inBox": 11
   },
   {
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": true,
-   "items": 15,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 1
   },
   {
@@ -220,21 +220,21 @@
  ],
  "stories": [
   {
-   "id": "459df510968c",
-   "slug": "couples-back-road-whim-leads-them-to-save-motorists-crashed-in-a-459df5",
-   "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-   "excerpt": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”.",
-   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+   "id": "357fe4315d00",
+   "slug": "l-a-collects-3-3bil-gallons-of-water-during-recent-storms-equal-to-5-357fe4",
+   "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+   "excerpt": "",
+   "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
    "source": "Good News Network",
-   "published": "2026-12-27T12:21:32.000Z",
+   "published": "2026-12-27T19:28:23.000Z",
    "language": "en",
    "region": "North America",
    "regionFrom": "story",
-   "place": "Minnesota",
+   "place": "Los Angeles",
    "country": "United States",
-   "lat": 46.3,
-   "lon": -94.3,
-   "topic": "kindness",
+   "lat": 34.05,
+   "lon": -118.24,
+   "topic": "community",
    "checks": [
     {
      "rule": "fresh",
@@ -288,19 +288,19 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"Save\""
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Minnesota\") and what happened (\"Leads\")"
+     "reason": "Names who or where (\"Los Angeles\") and what happened (\"Collects\")"
     }
    ],
-   "addedAt": "2026-12-27T14:33:00.482Z",
+   "addedAt": "2026-12-27T19:44:37.448Z",
    "captions": [
-    "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-    "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”."
+    "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+    "Reported by Good News Network"
    ]
   },
   {
@@ -383,17 +383,17 @@
     }
    ],
    "addedAt": "2026-12-27T14:33:00.482Z",
+   "captions": [
+    "Donos de loja esquecem chave na fechadura, jovens guardam e ganham recompensa; vídeo",
+    "Honestidade é tudo!",
+    "Na noite de Natal, dois jovens passaram por uma loja e viram que os donos tinham esquecido a chave na fechadura."
+   ],
    "translation": {
     "title": "Store owners forget key in lock, young people keep and earn reward",
     "excerpt": "Honesty is all! On Christmas night, two young people went through a shop and saw that the owners had forgotten the key to the lock.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Donos de loja esquecem chave na fechadura, jovens guardam e ganham recompensa; vídeo",
-    "Honestidade é tudo!",
-    "Na noite de Natal, dois jovens passaram por uma loja e viram que os donos tinham esquecido a chave na fechadura."
-   ]
+   }
   },
   {
    "id": "efd9e071eb42",
@@ -475,16 +475,16 @@
     }
    ],
    "addedAt": "2026-12-27T14:33:00.482Z",
+   "captions": [
+    "Cuba aprova remédio nasal contra Alzheimer criado por cientista para ajudar a mãe dela",
+    "O amor de uma filha pela mãe agora traz esperança para famílias de milhares de pessoas com Alzheimer."
+   ],
    "translation": {
     "title": "Cuba approves a scientist-created nasal anti-Alzheimer medicine to help her mother",
     "excerpt": "A daughter's love for her mother now brings hope to the families of thousands of people with Alzheimer's.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Cuba aprova remédio nasal contra Alzheimer criado por cientista para ajudar a mãe dela",
-    "O amor de uma filha pela mãe agora traz esperança para famílias de milhares de pessoas com Alzheimer."
-   ]
+   }
   },
   {
    "id": "74ce2f647695",
@@ -1252,6 +1252,174 @@
    "captions": [
     "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
     "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened."
+   ]
+  },
+  {
+   "id": "cdf5c1b25c29",
+   "slug": "greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught-cdf5c1",
+   "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+   "excerpt": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago.",
+   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+   "source": "Good News Network",
+   "published": "2026-12-27T16:39:05.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Greece",
+   "country": "Greece",
+   "lat": 39,
+   "lon": 22,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-27, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Greece\") and what happened (\"Taught\")"
+    }
+   ],
+   "addedAt": "2026-12-27T19:44:37.448Z",
+   "captions": [
+    "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+    "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago."
+   ]
+  },
+  {
+   "id": "459df510968c",
+   "slug": "couples-back-road-whim-leads-them-to-save-motorists-crashed-in-a-459df5",
+   "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+   "excerpt": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”.",
+   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+   "source": "Good News Network",
+   "published": "2026-12-27T12:21:32.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Minnesota",
+   "country": "United States",
+   "lat": 46.3,
+   "lon": -94.3,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-27, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Save\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Minnesota\") and what happened (\"Leads\")"
+    }
+   ],
+   "addedAt": "2026-12-27T14:33:00.482Z",
+   "captions": [
+    "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+    "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”."
    ]
   },
   {
