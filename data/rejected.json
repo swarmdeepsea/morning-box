@@ -1,6 +1,154 @@
 {
- "generatedAt": "2026-12-27T00:45:14.920Z",
+ "generatedAt": "2026-12-27T14:33:07.894Z",
  "rejected": [
+  {
+   "id": "1f37c95f01ba",
+   "title": "El futuro de los cactus: entre el 29 % y el 54 % de las especies podría perderse en gran parte de Latinoamérica para 2100 | ESTUDIO",
+   "url": "https://es.mongabay.com/2026/12/cactus-especies-podria-perderse-gran-parte-latinoamerica-2100-estudio/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-27T14:18:59.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"perderse\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0f58b21f630a",
+   "title": "9 Viral Moments From 2026 That Restored Our Faith in Humanity",
+   "url": "https://thebetterindia.com/changemakers/viral-moments-of-2026-faith-in-humanity-12937341",
+   "source": "The Better India",
+   "published": "2026-12-27T13:30:37.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "no-bait",
+     "reason": "Bait wording: \"Restored Our Faith\""
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"9 Viral Moments\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "d2036e80d962",
+   "title": "16 cachorros que vivem nas ruas lotam pet shop para tomar água nesse calorão e são acolhidos; vídeo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/27/cachorros-lotam-petshop-agua-fortaleza-calorao",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-27T11:07:57.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "63dc263f6844",
+   "title": "La faena de la pesca ilegal en 2026: siete historias que dejaron en evidencia la falta de control en los océanos de Latinoamérica",
+   "url": "https://es.mongabay.com/2026/12/pesca-ilegal-latinoamerica-2026-siete-historias/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-27T10:20:05.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"ilegal\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "05fd71579c92",
+   "title": "Good News in History, December 27",
+   "url": "https://www.goodnewsnetwork.org/events061227/",
+   "source": "Good News Network",
+   "published": "2026-12-27T08:00:00.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"was killed\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2189580b08b7",
+   "title": "AI race and a new alternative for democracy: A Serbian story",
+   "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/",
+   "source": "Global Voices",
+   "published": "2026-12-27T07:21:26.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "f62c85ad4fdd",
+   "title": "What If the Water We Flush Away Could Help Solve India’s Water Crisis? Expert Explains",
+   "url": "https://thebetterindia.com/changemakers/india-water-crisis-wastewater-recycling-faecal-sludge-management-12942650",
+   "source": "The Better India",
+   "published": "2026-12-27T06:30:38.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"What\""
+    }
+   ]
+  },
+  {
+   "id": "223de9463b24",
+   "title": "When Chikungunya Made Weaving Painful, This TN Weaver Built a Loom You Can Operate With Just One Leg",
+   "url": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
+   "source": "The Better India",
+   "published": "2026-12-27T02:30:37.000Z",
+   "rejectedAt": "2026-12-27T14:33:00.482Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"When\""
+    }
+   ]
+  },
   {
    "id": "9b3fe6882b81",
    "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",

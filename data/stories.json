@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T00:45:14.920Z",
+ "generatedAt": "2026-12-27T14:33:07.894Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 47
+   "inBox": 48
   },
   {
    "name": "The Optimist Daily",
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 30,
+   "error": null,
    "inBox": 2
   },
   {
@@ -108,9 +108,9 @@
   {
    "name": "Nigeria Health Watch",
    "url": "https://nigeriahealthwatch.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -119,7 +119,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 23
+   "inBox": 25
   },
   {
    "name": "Conexão Planeta",
@@ -188,9 +188,9 @@
   {
    "name": "Farmers Review Africa",
    "url": "https://farmersreviewafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -220,33 +220,33 @@
  ],
  "stories": [
   {
-   "id": "c529ca398c41",
-   "slug": "wisconsin-families-earning-100k-or-less-can-send-students-to-c529ca",
-   "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-   "excerpt": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
-   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "id": "459df510968c",
+   "slug": "couples-back-road-whim-leads-them-to-save-motorists-crashed-in-a-459df5",
+   "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+   "excerpt": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”.",
+   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
    "source": "Good News Network",
-   "published": "2026-12-26T20:10:48.000Z",
+   "published": "2026-12-27T12:21:32.000Z",
    "language": "en",
    "region": "North America",
    "regionFrom": "story",
-   "place": "Wisconsin",
+   "place": "Minnesota",
    "country": "United States",
-   "lat": 44.6,
-   "lon": -89.9,
-   "topic": "community",
+   "lat": 46.3,
+   "lon": -94.3,
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
      "label": "Recent",
      "pass": true,
-     "reason": "Published 2026-12-26, within 14 days of being picked"
+     "reason": "Published 2026-12-27, within 14 days of being picked"
     },
     {
      "rule": "source-link",
      "label": "Source page opens",
      "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
     },
     {
      "rule": "not-duplicate",
@@ -288,19 +288,202 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+     "reason": "Headline shows something going right: \"Save\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Wisconsin\") and what happened (\"Earning\")"
+     "reason": "Names who or where (\"Minnesota\") and what happened (\"Leads\")"
     }
    ],
-   "addedAt": "2026-12-26T20:52:03.265Z",
+   "addedAt": "2026-12-27T14:33:00.482Z",
    "captions": [
-    "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-    "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year."
+    "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+    "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”."
+   ]
+  },
+  {
+   "id": "7432b32dcda0",
+   "slug": "donos-de-loja-esquecem-chave-na-fechadura-jovens-guardam-e-ganham-7432b3",
+   "title": "Donos de loja esquecem chave na fechadura, jovens guardam e ganham recompensa; vídeo",
+   "excerpt": "Honestidade é tudo! Na noite de Natal, dois jovens passaram por uma loja e viram que os donos tinham esquecido a chave na fechadura.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/27/donos-loja-esquecem-chave-fechadura-jovens-ganham-presentes",
+   "source": "Só Notícia Boa",
+   "author": "Rinaldo de Oliveira",
+   "published": "2026-12-27T10:04:41.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-27, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"ganham\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Natal\") and what happened (\"ganham\")"
+    }
+   ],
+   "addedAt": "2026-12-27T14:33:00.482Z",
+   "translation": {
+    "title": "Store owners forget key in lock, young people keep and earn reward",
+    "excerpt": "Honesty is all! On Christmas night, two young people went through a shop and saw that the owners had forgotten the key to the lock.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Donos de loja esquecem chave na fechadura, jovens guardam e ganham recompensa; vídeo",
+    "Honestidade é tudo!",
+    "Na noite de Natal, dois jovens passaram por uma loja e viram que os donos tinham esquecido a chave na fechadura."
+   ]
+  },
+  {
+   "id": "efd9e071eb42",
+   "slug": "cuba-aprova-remedio-nasal-contra-alzheimer-criado-por-cientista-para-efd9e0",
+   "title": "Cuba aprova remédio nasal contra Alzheimer criado por cientista para ajudar a mãe dela",
+   "excerpt": "O amor de uma filha pela mãe agora traz esperança para famílias de milhares de pessoas com Alzheimer.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/27/cuba-aprova-remedio-nasal-alzheimer-cientista-mae",
+   "source": "Só Notícia Boa",
+   "author": "Rinaldo de Oliveira",
+   "published": "2026-12-27T09:26:08.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Cuba",
+   "country": "Cuba",
+   "lat": 21.5,
+   "lon": -80,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-27, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"aprova\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Cuba\") and what happened (\"aprova\")"
+    }
+   ],
+   "addedAt": "2026-12-27T14:33:00.482Z",
+   "translation": {
+    "title": "Cuba approves a scientist-created nasal anti-Alzheimer medicine to help her mother",
+    "excerpt": "A daughter's love for her mother now brings hope to the families of thousands of people with Alzheimer's.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Cuba aprova remédio nasal contra Alzheimer criado por cientista para ajudar a mãe dela",
+    "O amor de uma filha pela mãe agora traz esperança para famílias de milhares de pessoas com Alzheimer."
    ]
   },
   {
@@ -1072,34 +1255,33 @@
    ]
   },
   {
-   "id": "978a55287553",
-   "slug": "giant-dung-beetles-help-chimpanzees-regenerate-rainforests-978a55",
-   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-   "excerpt": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor.",
-   "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-   "source": "Mongabay",
-   "author": "Ryan Truscott",
-   "published": "2026-12-25T04:26:48.000Z",
+   "id": "c529ca398c41",
+   "slug": "wisconsin-families-earning-100k-or-less-can-send-students-to-c529ca",
+   "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+   "excerpt": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "source": "Good News Network",
+   "published": "2026-12-26T20:10:48.000Z",
    "language": "en",
-   "region": "Africa",
+   "region": "North America",
    "regionFrom": "story",
-   "place": "Ivory Coast",
-   "country": "Ivory Coast",
-   "lat": 8,
-   "lon": -5,
-   "topic": "nature",
+   "place": "Wisconsin",
+   "country": "United States",
+   "lat": 44.6,
+   "lon": -89.9,
+   "topic": "community",
    "checks": [
     {
      "rule": "fresh",
      "label": "Recent",
      "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
+     "reason": "Published 2026-12-26, within 14 days of being picked"
     },
     {
      "rule": "source-link",
      "label": "Source page opens",
      "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
     },
     {
      "rule": "not-duplicate",
@@ -1141,104 +1323,19 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"help\""
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Ivory Coast\") and what happened (\"help\")"
+     "reason": "Names who or where (\"Wisconsin\") and what happened (\"Earning\")"
     }
    ],
-   "addedAt": "2026-12-25T17:43:36.696Z",
+   "addedAt": "2026-12-26T20:52:03.265Z",
    "captions": [
-    "Giant dung beetles help chimpanzees regenerate rainforests",
-    "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor."
-   ]
-  },
-  {
-   "id": "417ee8d0f48d",
-   "slug": "nerve-implant-restores-bladder-and-bowel-control-in-animals-with-417ee8",
-   "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
-   "excerpt": "",
-   "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
-   "source": "University of Cambridge",
-   "author": "Sarah Collins",
-   "published": "2026-12-24T19:00:00.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "Cambridge",
-   "country": "United Kingdom",
-   "lat": 52.2,
-   "lon": 0.12,
-   "topic": "health",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-24, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-24"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"restores\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Cambridge\") and what happened (\"restores\")"
-    }
-   ],
-   "addedAt": "2026-12-24T21:17:53.266Z",
-   "captions": [
-    "Nerve implant restores bladder and bowel control in animals with spinal injury",
-    "Reported by University of Cambridge"
+    "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+    "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year."
    ]
   },
   {
@@ -1583,6 +1680,91 @@
    ]
   },
   {
+   "id": "978a55287553",
+   "slug": "giant-dung-beetles-help-chimpanzees-regenerate-rainforests-978a55",
+   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+   "excerpt": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor.",
+   "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+   "source": "Mongabay",
+   "author": "Ryan Truscott",
+   "published": "2026-12-25T04:26:48.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "Ivory Coast",
+   "country": "Ivory Coast",
+   "lat": 8,
+   "lon": -5,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"help\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Ivory Coast\") and what happened (\"help\")"
+    }
+   ],
+   "addedAt": "2026-12-25T17:43:36.696Z",
+   "captions": [
+    "Giant dung beetles help chimpanzees regenerate rainforests",
+    "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor."
+   ]
+  },
+  {
    "id": "c3b5fda40cba",
    "slug": "green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-c3b5fd",
    "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
@@ -1665,6 +1847,91 @@
    "captions": [
     "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
     "A new pastime is taking root across the world thanks to a software designer who loves old trees."
+   ]
+  },
+  {
+   "id": "417ee8d0f48d",
+   "slug": "nerve-implant-restores-bladder-and-bowel-control-in-animals-with-417ee8",
+   "title": "Nerve implant restores bladder and bowel control in animals with spinal injury",
+   "excerpt": "",
+   "url": "https://www.cam.ac.uk/research/news/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury",
+   "source": "University of Cambridge",
+   "author": "Sarah Collins",
+   "published": "2026-12-24T19:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Cambridge",
+   "country": "United Kingdom",
+   "lat": 52.2,
+   "lon": 0.12,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-24, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-24"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"restores\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Cambridge\") and what happened (\"restores\")"
+    }
+   ],
+   "addedAt": "2026-12-24T21:17:53.266Z",
+   "captions": [
+    "Nerve implant restores bladder and bowel control in animals with spinal injury",
+    "Reported by University of Cambridge"
    ]
   },
   {
