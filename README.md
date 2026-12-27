@@ -27,7 +27,7 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-27, 19:44 UTC there were **200 stories** from 24 of 27 feeds on the TV, and **636 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-27, 23:50 UTC there were **201 stories** from 24 of 27 feeds on the TV, and **636 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
