@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:25:03.062Z",
+ "generatedAt": "2026-12-28T17:45:51.355Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 51
+   "inBox": 55
   },
   {
    "name": "The Optimist Daily",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 4
+   "inBox": 8
   },
   {
    "name": "Good Good Good",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 40,
    "error": null,
-   "inBox": 6
+   "inBox": 7
   },
   {
    "name": "Happy Eco News",
@@ -47,7 +47,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 14
+   "inBox": 15
   },
   {
    "name": "Reasons to be Cheerful",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 32
+   "inBox": 34
   },
   {
    "name": "Village Square",
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 30,
+   "error": null,
    "inBox": 2
   },
   {
@@ -108,9 +108,9 @@
   {
    "name": "Nigeria Health Watch",
    "url": "https://nigeriahealthwatch.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -119,7 +119,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 25
+   "inBox": 27
   },
   {
    "name": "Conexão Planeta",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 30,
    "error": null,
-   "inBox": 7
+   "inBox": 8
   },
   {
    "name": "Mongabay",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 16
+   "inBox": 17
   },
   {
    "name": "Global Voices",
@@ -188,9 +188,9 @@
   {
    "name": "Farmers Review Africa",
    "url": "https://farmersreviewafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 0
   },
   {
@@ -219,6 +219,1200 @@
   }
  ],
  "stories": [
+  {
+   "id": "6e96b1f4748b",
+   "slug": "volunteering-in-america-surges-to-highest-rate-on-record-according-to-6e96b1",
+   "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+   "excerpt": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history.",
+   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-28T16:30:32.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "United States",
+   "country": "United States",
+   "lat": 38,
+   "lon": -97,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United States\") and what happened (\"Volunteering\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+    "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
+   ]
+  },
+  {
+   "id": "2607b90b763d",
+   "slug": "women-farmers-in-india-revive-threatened-himalayan-medicinal-plants-2607b9",
+   "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+   "excerpt": "",
+   "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+   "source": "Mongabay",
+   "author": "Naina Rao",
+   "published": "2026-12-28T13:51:10.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "India",
+   "country": "India",
+   "lat": 20,
+   "lon": 77,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"revive\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"India\") and what happened (\"revive\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Women farmers in India revive threatened Himalayan medicinal plants",
+    "Reported by Mongabay"
+   ]
+  },
+  {
+   "id": "4866fef31db5",
+   "slug": "el-nivel-del-rio-paraguay-sigue-en-alza-y-supera-los-9-2-metros-en-4866fe",
+   "title": "El nivel del río Paraguay sigue en alza y supera los 9.2 metros en Asunción",
+   "excerpt": "",
+   "url": "https://es.mongabay.com/short-article/2026/12/nivel-rio-paraguay-sigue-en-alza-asuncion/",
+   "source": "Mongabay Latam",
+   "author": "Associated Press",
+   "published": "2026-12-28T13:33:44.000Z",
+   "language": "es",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Paraguay",
+   "country": "Paraguay",
+   "lat": -23,
+   "lon": -58,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"supera\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Paraguay\") and what happened (\"supera\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "El nivel del río Paraguay sigue en alza y supera los 9.2 metros en Asunción",
+    "Reported by Mongabay Latam"
+   ]
+  },
+  {
+   "id": "81894c503ef7",
+   "slug": "he-had-no-money-or-coach-to-learn-chess-now-he-is-helping-10-000-81894c",
+   "title": "He Had No Money or Coach to Learn Chess. Now, He Is Helping 10,000 Children Play the Game",
+   "excerpt": "There was a time when Chandrajeet Singh Rajawat did not know where the next leg of his chess journey would take him, or how he would pay for it. He had a board to get to, and little else.",
+   "url": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
+   "source": "The Better India",
+   "author": "Sriroopa Dutta",
+   "published": "2026-12-28T13:30:38.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "India",
+   "country": "India",
+   "lat": 20,
+   "lon": 77,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"India\") and what happened (\"Helping\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "He Had No Money or Coach to Learn Chess. Now, He Is Helping 10,000 Children Play the Game",
+    "There was a time when Chandrajeet Singh Rajawat did not know where the next leg of his chess journey would take him, or how he would pay for it.",
+    "He had a board to get to, and little else."
+   ]
+  },
+  {
+   "id": "ca37b0b9e39f",
+   "slug": "cat-hitches-ride-to-chicago-in-moving-truck-driver-makes-16-hour-trip-ca37b0",
+   "title": "Cat Hitches Ride to Chicago in Moving Truck. Driver Makes 16-Hour Trip to Bring Her Home",
+   "excerpt": "",
+   "url": "https://www.sunnyskyz.com/good-news/6386/Cat-Hitches-Ride-to-Chicago-in-Moving-Truck-Driver-Makes-16-Hour-Trip-to-Bring-Her-Home",
+   "source": "Sunny Skyz",
+   "published": "2026-12-28T13:00:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Chicago",
+   "country": "United States",
+   "lat": 41.88,
+   "lon": -87.63,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Chicago\") and what happened (\"Moving\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Cat Hitches Ride to Chicago in Moving Truck. Driver Makes 16-Hour Trip to Bring Her Home",
+    "Reported by Sunny Skyz"
+   ]
+  },
+  {
+   "id": "5cfb9a7234d5",
+   "slug": "lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-5cfb9a",
+   "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+   "excerpt": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital.",
+   "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-28T12:30:19.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "London",
+   "country": "United Kingdom",
+   "lat": 51.51,
+   "lon": -0.13,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"London\") and what happened (\"Brought\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+    "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital."
+   ]
+  },
+  {
+   "id": "c7e72912d950",
+   "slug": "heroi-que-salvou-idosas-no-incendio-em-sc-fala-pela-1a-vez-faria-de-c7e729",
+   "title": "Herói que salvou idosas no incêndio em SC fala pela 1ª vez: “faria de novo”",
+   "excerpt": "",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/28/heroi-que-salvou-idosas-incendio-sc",
+   "source": "Só Notícia Boa",
+   "author": "Lorena Fassina",
+   "published": "2026-12-28T10:07:39.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Santa Catarina",
+   "country": "Brazil",
+   "lat": -27.24,
+   "lon": -50.22,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"salvou\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Santa Catarina\") and what happened (\"salvou\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Herói que salvou idosas no incêndio em SC fala pela 1ª vez: “faria de novo”",
+    "Reported by Só Notícia Boa"
+   ]
+  },
+  {
+   "id": "497938ddc2b1",
+   "slug": "irma-finge-queimadura-e-emociona-irmao-com-tatuagem-em-sorocaba-video-497938",
+   "title": "Irmã finge queimadura e emociona irmão com tatuagem em Sorocaba; vídeo",
+   "excerpt": "Com o antebraço enrolado numa bandagem branca, Isa chegou perto do irmão como quem tinha se machucado.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/28/irma-finge-queimadura-tatuagem-irmao-sorocaba",
+   "source": "Só Notícia Boa",
+   "author": "Lorena Fassina",
+   "published": "2026-12-28T08:46:12.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"emociona\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Isa\") and what happened (\"emociona\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "translation": {
+    "title": "Sister pretends to burn and thrills brother with tattoo in Sorocaba",
+    "excerpt": "With his forearm wrapped in a white bandage, Isa came near her brother like he had been hurt.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Irmã finge queimadura e emociona irmão com tatuagem em Sorocaba; vídeo",
+    "Com o antebraço enrolado numa bandagem branca, Isa chegou perto do irmão como quem tinha se machucado."
+   ]
+  },
+  {
+   "id": "a1284f1d711e",
+   "slug": "eu-life-program-funding-for-nature-and-climate-reaches-390-million-a1284f",
+   "title": "EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe",
+   "excerpt": "EU LIFE Program funding for nature and climate reaches €390 million, backing 135 projects that protect wildlife, cut emissions, and boost clean energy across Europe.",
+   "url": "https://happyeconews.com/eu-life-program-funding-for-nature-and-climate/",
+   "source": "Happy Eco News",
+   "author": "Elena Kryvoshei",
+   "published": "2026-12-28T07:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Europe.\") and what happened (\"Funding\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "EU LIFE Program Funding for Nature and Climate Reaches €390 Million Across Europe",
+    "EU LIFE Program funding for nature and climate reaches €390 million, backing 135 projects that protect wildlife, cut emissions, and boost clean energy across Europe."
+   ]
+  },
+  {
+   "id": "7d592b176a54",
+   "slug": "this-pavilion-made-from-10-000-waste-phone-screens-has-a-message-7d592b",
+   "title": "This Pavilion Made From 10,000 Waste Phone Screens Has a Message Every Parent Needs to Hear",
+   "excerpt": "",
+   "url": "https://thebetterindia.com/culture/udan-khatola-discarded-phone-screens-childhood-doomscrolling-12940217",
+   "source": "The Better India",
+   "author": "Avantika Krishna",
+   "published": "2026-12-28T06:46:36.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Goa",
+   "country": "India",
+   "lat": 15.3,
+   "lon": 74.12,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Goa\") and what happened (\"Made\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "This Pavilion Made From 10,000 Waste Phone Screens Has a Message Every Parent Needs to Hear",
+    "Reported by The Better India"
+   ]
+  },
+  {
+   "id": "146e80d7feae",
+   "slug": "how-niger-restored-5-million-hectares-without-planting-a-single-tree-146e80",
+   "title": "How Niger restored 5 million hectares without planting a single tree",
+   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
+   "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:25.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"restored\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Best\") and what happened (\"restored\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "How Niger restored 5 million hectares without planting a single tree",
+    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
+   ]
+  },
+  {
+   "id": "bd2b6a96e2be",
+   "slug": "chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-bd2b6a",
+   "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
+   "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:24.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "China",
+   "country": "China",
+   "lat": 35,
+   "lon": 105,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"China\") and what happened (\"turns\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
+   ]
+  },
+  {
+   "id": "27aac4b1ef93",
+   "slug": "woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes-27aac4",
+   "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+   "excerpt": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack.",
+   "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-28T14:00:08.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Rescued\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Woman\") and what happened (\"Rescued\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+    "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack."
+   ]
+  },
+  {
+   "id": "754ef9b8ac94",
+   "slug": "99-year-old-wwii-navy-veteran-becomes-ucfs-oldest-graduate-754ef9",
+   "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+   "excerpt": "With a new year on the way, many need a reminder that it’s never too late to chase a dream.",
+   "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-28T13:21:11.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Florida",
+   "country": "United States",
+   "lat": 28.6,
+   "lon": -82.4,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Florida\") and what happened (\"Becomes\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+    "With a new year on the way, many need a reminder that it’s never too late to chase a dream."
+   ]
+  },
   {
    "id": "e9b15aaf6de5",
    "slug": "diagnosed-with-adhd-at-28-she-built-a-700-member-community-where-no-e9b15a",
@@ -303,6 +1497,174 @@
     "Diagnosed With ADHD at 28, She Built a 700-Member Community Where No One Feels Alone",
     "Some days, Shivani Modi Maurya could work for 15 hours straight.",
     "On others, even getting started on a simple task felt impossible."
+   ]
+  },
+  {
+   "id": "bd441632c3fe",
+   "slug": "mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-bd4416",
+   "title": "Mexico’s desert ecosystem is healing months after bison reintroduction",
+   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
+   "url": "https://www.optimistdaily.com/2026/12/mexicos-desert-ecosystem-is-healing-months-after-bison-reintroduction-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:17.000Z",
+   "language": "en",
+   "region": "Latin America",
+   "regionFrom": "story",
+   "place": "Mexico",
+   "country": "Mexico",
+   "lat": 23,
+   "lon": -102,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"reintroduction\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mexico\") and what happened (\"healing\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Mexico’s desert ecosystem is healing months after bison reintroduction",
+    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
+   ]
+  },
+  {
+   "id": "5773dc1a6a94",
+   "slug": "the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-5773dc",
+   "title": "The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 (and they’re just getting started)",
+   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
+   "url": "https://www.optimistdaily.com/2026/12/the-ocean-cleanup-removed-a-record-25-million-kilos-of-plastic-in-2025-and-theyre-just-getting-started-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:05.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"removed\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Best\") and what happened (\"removed\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "The Ocean Cleanup removed a record 25 million kilos of plastic in 2025 (and they’re just getting started)",
+    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
    ]
   },
   {
@@ -471,6 +1833,174 @@
    "captions": [
     "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
     "Reported by Good News Network"
+   ]
+  },
+  {
+   "id": "cdf5c1b25c29",
+   "slug": "greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught-cdf5c1",
+   "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+   "excerpt": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago.",
+   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+   "source": "Good News Network",
+   "published": "2026-12-27T16:39:05.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Greece",
+   "country": "Greece",
+   "lat": 39,
+   "lon": 22,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-27, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Greece\") and what happened (\"Taught\")"
+    }
+   ],
+   "addedAt": "2026-12-27T19:44:37.448Z",
+   "captions": [
+    "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+    "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago."
+   ]
+  },
+  {
+   "id": "459df510968c",
+   "slug": "couples-back-road-whim-leads-them-to-save-motorists-crashed-in-a-459df5",
+   "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+   "excerpt": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”.",
+   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+   "source": "Good News Network",
+   "published": "2026-12-27T12:21:32.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Minnesota",
+   "country": "United States",
+   "lat": 46.3,
+   "lon": -94.3,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-27, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-27"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Save\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Minnesota\") and what happened (\"Leads\")"
+    }
+   ],
+   "addedAt": "2026-12-27T14:33:00.482Z",
+   "captions": [
+    "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+    "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”."
    ]
   },
   {
@@ -657,6 +2187,90 @@
    }
   },
   {
+   "id": "c529ca398c41",
+   "slug": "wisconsin-families-earning-100k-or-less-can-send-students-to-c529ca",
+   "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+   "excerpt": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
+   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+   "source": "Good News Network",
+   "published": "2026-12-26T20:10:48.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Wisconsin",
+   "country": "United States",
+   "lat": 44.6,
+   "lon": -89.9,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Wisconsin\") and what happened (\"Earning\")"
+    }
+   ],
+   "addedAt": "2026-12-26T20:52:03.265Z",
+   "captions": [
+    "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+    "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year."
+   ]
+  },
+  {
    "id": "74ce2f647695",
    "slug": "nascem-mais-duas-ararinhas-azuis-no-zoo-de-sp-renovando-esperancas-74ce2f",
    "title": "Nascem mais duas ararinhas-azuis no Zoo de SP, renovando esperanças para recuperação da espécie",
@@ -746,6 +2360,90 @@
     "from": "pt",
     "reviewed": false
    }
+  },
+  {
+   "id": "a71c97ef045f",
+   "slug": "he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-a71c97",
+   "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+   "excerpt": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport.",
+   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+   "source": "Good News Network",
+   "published": "2026-12-26T16:18:55.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "South Africa",
+   "country": "South Africa",
+   "lat": -29,
+   "lon": 24,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-26, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-26"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Winning\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"South Africa\") and what happened (\"Winning\")"
+    }
+   ],
+   "addedAt": "2026-12-26T16:22:33.081Z",
+   "captions": [
+    "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+    "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport."
+   ]
   },
   {
    "id": "d28b670b3799",
@@ -998,597 +2696,6 @@
    "captions": [
     "How One Researcher and 15 Villages Are Protecting Himalayan King Cobras",
     "On December 16 last year, a man working in the bushes in Assam's Kamrup Rural district closed his hand around what he took for an ordinary snake."
-   ]
-  },
-  {
-   "id": "eddc26731131",
-   "slug": "study-detects-two-tsetse-fly-species-in-south-africas-kwazulu-natal-eddc26",
-   "title": "Study detects two tsetse fly species in South Africa’s KwaZulu-Natal Province",
-   "excerpt": "",
-   "url": "https://farmersreviewafrica.com/study-detects-two-tsetse-fly-species-and-diverse-livestock-trypanosomes-in-south-africas-kwazulu-natal-province/",
-   "source": "Farmers Review Africa",
-   "author": "Zablon Oyugi",
-   "published": "2026-12-25T11:00:27.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "South Africa",
-   "country": "South Africa",
-   "lat": -29,
-   "lon": 24,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"detects\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"South Africa\") and what happened (\"detects\")"
-    }
-   ],
-   "addedAt": "2026-12-25T11:01:24.384Z",
-   "captions": [
-    "Study detects two tsetse fly species in South Africa’s KwaZulu-Natal Province",
-    "Reported by Farmers Review Africa"
-   ]
-  },
-  {
-   "id": "5eaab03aa2f0",
-   "slug": "caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-5eaab0",
-   "title": "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
-   "excerpt": "",
-   "url": "https://happyeconews.com/caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-helping-nature-recover/",
-   "source": "Happy Eco News",
-   "author": "Dan Sanderson",
-   "published": "2026-12-25T09:00:00.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Recover\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Cornish\") and what happened (\"Taught\")"
-    }
-   ],
-   "addedAt": "2026-12-25T10:27:23.727Z",
-   "captions": [
-    "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
-    "Reported by Happy Eco News"
-   ]
-  },
-  {
-   "id": "7a20076d0d9b",
-   "slug": "protecting-island-raptors-gets-a-boost-from-a-global-network-of-local-7a2007",
-   "title": "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
-   "excerpt": "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened.",
-   "url": "https://happyeconews.com/protecting-island-raptors-gets-a-boost/",
-   "source": "Happy Eco News",
-   "author": "Cyrene Oraya Reyes",
-   "published": "2026-12-25T07:00:00.000Z",
-   "language": "en",
-   "region": "Global",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-25, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-25"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Protecting\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Network\") and what happened (\"Protecting\")"
-    }
-   ],
-   "addedAt": "2026-12-25T10:27:23.727Z",
-   "captions": [
-    "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
-    "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened."
-   ]
-  },
-  {
-   "id": "cdf5c1b25c29",
-   "slug": "greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught-cdf5c1",
-   "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-   "excerpt": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago.",
-   "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-   "source": "Good News Network",
-   "published": "2026-12-27T16:39:05.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "Greece",
-   "country": "Greece",
-   "lat": 39,
-   "lon": 22,
-   "topic": "science",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-27, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-27"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Greece\") and what happened (\"Taught\")"
-    }
-   ],
-   "addedAt": "2026-12-27T19:44:37.448Z",
-   "captions": [
-    "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-    "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago."
-   ]
-  },
-  {
-   "id": "459df510968c",
-   "slug": "couples-back-road-whim-leads-them-to-save-motorists-crashed-in-a-459df5",
-   "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-   "excerpt": "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”.",
-   "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
-   "source": "Good News Network",
-   "published": "2026-12-27T12:21:32.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Minnesota",
-   "country": "United States",
-   "lat": 46.3,
-   "lon": -94.3,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-27, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-27"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Save\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Minnesota\") and what happened (\"Leads\")"
-    }
-   ],
-   "addedAt": "2026-12-27T14:33:00.482Z",
-   "captions": [
-    "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-    "The day before Christmas Eve, a Minnesota couple went out shopping for their holiday party and, when it was time to drive home, he wondered if she wanted to take “the back roads”."
-   ]
-  },
-  {
-   "id": "c529ca398c41",
-   "slug": "wisconsin-families-earning-100k-or-less-can-send-students-to-c529ca",
-   "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-   "excerpt": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
-   "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
-   "source": "Good News Network",
-   "published": "2026-12-26T20:10:48.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Wisconsin",
-   "country": "United States",
-   "lat": 44.6,
-   "lon": -89.9,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-26, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-26"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Wisconsin\") and what happened (\"Earning\")"
-    }
-   ],
-   "addedAt": "2026-12-26T20:52:03.265Z",
-   "captions": [
-    "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
-    "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year."
-   ]
-  },
-  {
-   "id": "a71c97ef045f",
-   "slug": "he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-a71c97",
-   "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
-   "excerpt": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport.",
-   "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
-   "source": "Good News Network",
-   "published": "2026-12-26T16:18:55.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": "South Africa",
-   "country": "South Africa",
-   "lat": -29,
-   "lon": 24,
-   "topic": "community",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-26, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-26"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Winning\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"South Africa\") and what happened (\"Winning\")"
-    }
-   ],
-   "addedAt": "2026-12-26T16:22:33.081Z",
-   "captions": [
-    "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
-    "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport."
    ]
   },
   {
@@ -2015,6 +3122,261 @@
     "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
     "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree.",
     "McCarthy had been mowing lawns for money, seven days a week."
+   ]
+  },
+  {
+   "id": "eddc26731131",
+   "slug": "study-detects-two-tsetse-fly-species-in-south-africas-kwazulu-natal-eddc26",
+   "title": "Study detects two tsetse fly species in South Africa’s KwaZulu-Natal Province",
+   "excerpt": "",
+   "url": "https://farmersreviewafrica.com/study-detects-two-tsetse-fly-species-and-diverse-livestock-trypanosomes-in-south-africas-kwazulu-natal-province/",
+   "source": "Farmers Review Africa",
+   "author": "Zablon Oyugi",
+   "published": "2026-12-25T11:00:27.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": "South Africa",
+   "country": "South Africa",
+   "lat": -29,
+   "lon": 24,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"detects\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"South Africa\") and what happened (\"detects\")"
+    }
+   ],
+   "addedAt": "2026-12-25T11:01:24.384Z",
+   "captions": [
+    "Study detects two tsetse fly species in South Africa’s KwaZulu-Natal Province",
+    "Reported by Farmers Review Africa"
+   ]
+  },
+  {
+   "id": "5eaab03aa2f0",
+   "slug": "caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-5eaab0",
+   "title": "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
+   "excerpt": "",
+   "url": "https://happyeconews.com/caring-for-ennals-pool-what-a-former-cornish-clay-pit-taught-us-about-helping-nature-recover/",
+   "source": "Happy Eco News",
+   "author": "Dan Sanderson",
+   "published": "2026-12-25T09:00:00.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Recover\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Cornish\") and what happened (\"Taught\")"
+    }
+   ],
+   "addedAt": "2026-12-25T10:27:23.727Z",
+   "captions": [
+    "Caring for Ennals Pool: What a Former Cornish Clay Pit Taught Us About Helping Nature Recover",
+    "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "7a20076d0d9b",
+   "slug": "protecting-island-raptors-gets-a-boost-from-a-global-network-of-local-7a2007",
+   "title": "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
+   "excerpt": "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened.",
+   "url": "https://happyeconews.com/protecting-island-raptors-gets-a-boost/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2026-12-25T07:00:00.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-25, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-25"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Protecting\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Network\") and what happened (\"Protecting\")"
+    }
+   ],
+   "addedAt": "2026-12-25T10:27:23.727Z",
+   "captions": [
+    "Protecting Island Raptors Gets a Boost from a Global Network of Local Experts",
+    "A new global network is protecting island raptors, linking experts who save eagles, hawks, and owls found only on islands, half of which are threatened."
    ]
   },
   {

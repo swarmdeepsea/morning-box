@@ -1,6 +1,526 @@
 {
- "generatedAt": "2026-12-28T06:25:03.062Z",
+ "generatedAt": "2026-12-28T17:45:51.355Z",
  "rejected": [
+  {
+   "id": "6d47fcd0ee1e",
+   "title": "How Rapid Response Teams are reinforcing Ebola response",
+   "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response",
+   "source": "WHO Africa",
+   "published": "2026-12-28T17:06:15.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"How Rapid Response Teams are\""
+    }
+   ]
+  },
+  {
+   "id": "d3d3b6b5041b",
+   "title": "Já considerada extinta, árvore é redescoberta em reserva biológica do Rio de Janeiro",
+   "url": "https://conexaoplaneta.com.br/blog/ja-considerada-extinta-arvore-e-redescoberta-em-reserva-biologica-do-rio-de-janeiro/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-28T16:54:35.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "93913612a390",
+   "title": "Four stories of elephants in 2026 and their conservation challenges",
+   "url": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
+   "source": "Mongabay",
+   "published": "2026-12-28T16:10:56.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"Four stories\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a9e429cdc3ed",
+   "title": "2026 was filled with a whole lot of good news — these were your top stories of the year",
+   "url": "https://www.goodgoodgood.co/articles/top-good-news-stories-2026",
+   "source": "Good Good Good",
+   "published": "2026-12-28T15:44:00.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"top stories\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"your\""
+    }
+   ]
+  },
+  {
+   "id": "f2ce4df5b8cb",
+   "title": "Protected: Measuring the impact of a wilder Europe",
+   "url": "https://rewildingeurope.com/uncategorized/measuring-the-impact-of-a-wilder-europe/",
+   "source": "Rewilding Europe",
+   "published": "2026-12-28T15:20:30.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "df590352d5bb",
+   "title": "El Niño provoca 22 muertes en seis días en Bolivia, 13 de ellas por calor extremo",
+   "url": "https://es.mongabay.com/short-article/2026/12/el-nino-provoca-muertes-bolivia-calor-extremo-lluvias/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T14:51:57.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"muertes\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6e40831e4fd7",
+   "title": "Construção de porto em Santa Catarina destruirá manguezais, importante berçário de aves e peixes",
+   "url": "https://conexaoplaneta.com.br/blog/construcao-de-porto-em-santa-catarina-destruira-manguezais-importante-bercario-de-aves-e-peixes/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-28T14:35:59.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "ce1a94502a5f",
+   "title": "Ecuador: tormentas vinculadas a El Niño causaron 108 muertes y siguen desbordando ríos",
+   "url": "https://es.mongabay.com/short-article/2026/12/ecuador-tormentas-el-nino-causaron-muertes-siguen-desbordando-rios/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T14:30:42.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"muertes\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "699356397b7a",
+   "title": "The short-toed snake eagle’s reptile appetite extends beyond just snakes",
+   "url": "https://india.mongabay.com/2026/12/the-short-toed-snake-eagles-reptile-appetite-extends-beyond-just-snakes/",
+   "source": "Mongabay India",
+   "published": "2026-12-28T14:15:37.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "087e33bec2da",
+   "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+   "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+   "source": "Mongabay",
+   "published": "2026-12-28T13:30:36.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"deforestation\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0c0dbe69039a",
+   "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
+   "url": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/",
+   "source": "Mongabay",
+   "published": "2026-12-28T13:20:28.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "e6fa06b77a63",
+   "title": "México: organizaciones rechazan nueva ley ambiental y piden a Sheinbaum revisar retrocesos",
+   "url": "https://es.mongabay.com/short-article/2026/12/mexico-organizaciones-rechazan-ley-ambiental-piden-sheinbaum-revisar-retrocesos/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T13:19:53.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "afc8ff14837b",
+   "title": "Colombia: la amenaza del Gobierno de sacar a Caquetá y Putumayo de la Amazonía alerta sobre los intereses extractivos en esos departamentos",
+   "url": "https://es.mongabay.com/2026/12/caqueta-putumayo-amazonia-colombia-plan-de-la-espriella-intereses-extractivos/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T13:00:20.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"amenaza\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "5da020165170",
+   "title": "Panamá: así fue el operativo en el que se incautaron 9725 aletas de tiburón y 35 kilos de pepinos de mar",
+   "url": "https://es.mongabay.com/2026/12/panama-operativo-incautaron-aletas-tiburon-pepinos-de-mar/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T12:40:50.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8d9a8effb4e0",
+   "title": "From community stories to anthems for change",
+   "url": "https://villagesquare.in/from-community-stories-to-anthems-for-change-project-mandali/",
+   "source": "Village Square",
+   "published": "2026-12-28T12:18:09.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2879c83377b2",
+   "title": "From Pitch to Paying Customer: Are Africa’s Space Startup Programmes Building Sustainable Businesses?",
+   "url": "https://spaceinafrica.com/2026/12/28/from-pitch-to-paying-customer-are-africas-space-startup-programmes-building-sustainable-businesses/",
+   "source": "Space in Africa",
+   "published": "2026-12-28T12:14:19.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Question, not a specific event: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "c561f276ba99",
+   "title": "Bolivia’s lithium gamble faces fresh questions over technology and community consent",
+   "url": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/",
+   "source": "Mongabay",
+   "published": "2026-12-28T11:37:31.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "e19fe4a1da9b",
+   "title": "Before You Plan Your Best Year Yet, How Is Your Mental Health Doing?",
+   "url": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
+   "source": "The Better India",
+   "published": "2026-12-28T11:30:37.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Question, not a specific event: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "abff99bb78ea",
+   "title": "Traditional Birth Attendants Have Become Unlikely Frontliners Boosting Immunisation in Kenya and Nigeria",
+   "url": "https://nigeriahealthwatch.com/articles/torchlight-africa/traditional-birth-attendants-have-become-unlikely-frontliners-boosting-immunisation-in-kenya-and-nigeria/",
+   "source": "Nigeria Health Watch",
+   "published": "2026-12-28T11:25:46.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "4c316c54a7a0",
+   "title": "20 publicações mais vistas no Instagram do Só Notícia Boa: Retrospectiva 2026",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/28/retrospectiva-2026-mais-vistas-instagram-so-noticia-boa",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-28T11:22:45.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Retrospectiva\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "53695fa3659e",
+   "title": "Bug splats show large-scale insect decline in the UK",
+   "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+   "source": "Mongabay",
+   "published": "2026-12-28T11:16:37.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"decline\""
+    }
+   ]
+  },
+  {
+   "id": "98147197e94e",
+   "title": "Mundo condena ataque a Cuba; China e Rússia exigem paz e fim das operações militares de Trump",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/28/mundo-condena-ataque-cuba-trump",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-28T10:35:25.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"ataque\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "35d32b583688",
+   "title": "Jovem cria bebedouros para animais matarem a sede na seca do Sertão de PE; vídeo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/28/jovem-bebedouros-para-animais-seca-sertao",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-28T09:21:00.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"seca\""
+    }
+   ]
+  },
+  {
+   "id": "caaf22789e9b",
+   "title": "Na mira da indústria, colheita de babaçu resiste a desafios no Maranhão",
+   "url": "https://brasil.mongabay.com/2026/12/na-mira-da-industria-colheita-de-babacu-resiste-a-desafios-no-maranhao/",
+   "source": "Mongabay Brasil",
+   "published": "2026-12-28T09:00:02.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "d2a5a3036584",
+   "title": "Why Insects Matter to All Vertebrate Life, According to a New Review",
+   "url": "https://happyeconews.com/why-insects-matter-to-all-vertebrate-life/",
+   "source": "Happy Eco News",
+   "published": "2026-12-28T09:00:00.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Why\""
+    }
+   ]
+  },
+  {
+   "id": "94928c9bde7f",
+   "title": "Alinhamento de planetas rende foto linda da Lua com Júpiter",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/28/alinhamento-de-planetas-rende-foto-linda-da-lua-com-jupiter",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-28T08:58:04.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8a15f6c1fedf",
+   "title": "Is This Snowfall Good News for Kashmir’s Farmers?",
+   "url": "https://thebetterindia.com/farming/kashmir-snowfall-farmers-crops-12956351",
+   "source": "The Better India",
+   "published": "2026-12-28T08:31:01.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Is\""
+    }
+   ]
+  },
+  {
+   "id": "9c99a7ea5c8e",
+   "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
+   "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/",
+   "source": "Global Voices",
+   "published": "2026-12-28T08:21:20.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"rape\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "964ee13c3a9c",
+   "title": "Good News in History, December 28",
+   "url": "https://www.goodnewsnetwork.org/events061228/",
+   "source": "Good News Network",
+   "published": "2026-12-28T08:00:00.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "c02ac22fa1fa",
+   "title": "Before You Throw It Away, See How These 7 Household Items Can Help Your Garden",
+   "url": "https://thebetterindia.com/web-stories/sustainability/reuse-household-items-gardening-12944025",
+   "source": "The Better India",
+   "published": "2026-12-28T07:15:42.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"These 7\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"You\""
+    }
+   ]
+  },
   {
    "id": "77947d2fa23b",
    "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
@@ -12,6 +532,20 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "0f2b73872898",
+   "title": "The Great Bubble Barrier: bubble curtains are intercepting 86 percent of river plastic",
+   "url": "https://www.optimistdaily.com/2026/12/the-great-bubble-barrier-bubble-curtains-are-intercepting-86-percent-of-river-plastic-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:29.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -2148,6 +2682,24 @@
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"extinction\""
+    }
+   ]
+  },
+  {
+   "id": "e3ae88d8dd76",
+   "title": "Central African Republic steps up Ebola preparedness",
+   "url": "https://www.afro.who.int/countries/central-african-republic/news/central-african-republic-steps-ebola-preparedness",
+   "source": "WHO Africa",
+   "published": "2026-12-22T15:06:23.000Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -5931,8 +6483,12 @@
    "url": "https://india.mongabay.com/2026/12/coastal-aquifers-face-seawater-intrusion-risk/",
    "source": "Mongabay India",
    "published": "2026-12-14T17:39:48.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"risk\""
@@ -5991,8 +6547,12 @@
    "url": "https://www.sanbi.org/news/bringing-people-biodiversity-and-mining-together-for-a-more-sustainable-future/",
    "source": "SANBI",
    "published": "2026-12-14T14:26:10.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -6005,8 +6565,12 @@
    "url": "https://rewildingeurope.com/news/rewilding-europe-launches-pioneering-guide-to-measure-rewildings-social-impact/",
    "source": "Rewilding Europe",
    "published": "2026-12-14T13:58:13.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "no-advert",
      "reason": "The outlet is writing about itself"
@@ -6037,8 +6601,12 @@
    "url": "https://india.mongabay.com/2026/12/rising-temperatures-and-erratic-rainfall-put-indias-tea-industry-under-pressure/",
    "source": "Mongabay India",
    "published": "2026-12-14T12:05:03.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"under pressure\""
@@ -6055,8 +6623,12 @@
    "url": "https://www.ukri.org/news/a-very-science-christmas-wonder-is-where-discovery-begins/",
    "source": "UK Research and Innovation",
    "published": "2026-12-14T09:00:16.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -6069,8 +6641,12 @@
    "url": "https://brasil.mongabay.com/2026/12/como-o-cacau-vem-se-expandindo-na-amazonia-sem-derrubar-a-floresta/",
    "source": "Mongabay Brasil",
    "published": "2026-12-14T09:00:13.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
@@ -6083,8 +6659,12 @@
    "url": "https://www.ukri.org/news/independent-review-of-specialist-research-providers-announced/",
    "source": "UK Research and Innovation",
    "published": "2026-12-14T09:00:09.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -6129,8 +6709,12 @@
    "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-14T08:00:38.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-28T17:45:42.274Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Explainer or question, not a specific event: \"Why\""
