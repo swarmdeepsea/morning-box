@@ -27,7 +27,7 @@ No paid service, API key or large language model runs in this process.
 <!-- counts:start -->
 ## The rules
 
-At the refresh of 2026-12-27, 23:50 UTC there were **201 stories** from 24 of 27 feeds on the TV, and **636 items** turned away. One item can fail several rules.
+At the refresh of 2026-12-28, 06:25 UTC there were **202 stories** from 24 of 27 feeds on the TV, and **637 items** turned away. One item can fail several rules.
 
 | Rule | In plain words | Turned away |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ At the refresh of 2026-12-27, 23:50 UTC there were **201 stories** from 24 of 27
 | Not a promotion | Not a press release, a product pitch or a business profile. Naming an organisation is fine when it got something done. | 25 |
 | One story, not a list | One story, not a list, podcast or newsletter. | 62 |
 | Not about harm | Not mainly about death, war, crime or abuse. | 40 |
-| Something went right | The headline says that something went right. | 321 |
+| Something went right | The headline says that something went right. | 322 |
 | A real event | It says who or where, and what happened. No opinion or plans in general. | 384 |
 
 7 more reports of the same events are listed under those stories.
