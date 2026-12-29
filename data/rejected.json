@@ -1,6 +1,48 @@
 {
- "generatedAt": "2026-12-28T17:45:51.355Z",
+ "generatedAt": "2026-12-29T01:52:18.058Z",
  "rejected": [
+  {
+   "id": "022c9d10375f",
+   "title": "Cidade italiana pode se tornar primeira da Europa a reconhecer direitos das abelhas",
+   "url": "https://conexaoplaneta.com.br/blog/cidade-italiana-pode-se-tornar-primeira-da-europa-a-reconhecer-direitos-das-abelhas/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-28T21:59:14.000Z",
+   "rejectedAt": "2026-12-29T01:52:05.954Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "9fe601c56bf2",
+   "title": "Rana voladora recién descubierta planea entre los árboles y tiene un singular método de reproducción",
+   "url": "https://es.mongabay.com/short-article/2026/12/rana-voladora-descubierta-planea-arboles-singular-metodo-reproduccion/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T21:45:29.000Z",
+   "rejectedAt": "2026-12-29T01:52:05.954Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "b75bf87cacb3",
+   "title": "El estiércol de los chimpancés encuentra un aliado en los escarabajos peloteros gigantes para regenerar el bosque en Costa de Marfil",
+   "url": "https://es.mongabay.com/short-article/2026/12/estiercol-chimpances-escarabajos-peloteros-gigantes-regenerar-bosque-costa-de-marfil/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T19:54:31.000Z",
+   "rejectedAt": "2026-12-29T01:52:05.954Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
   {
    "id": "6d47fcd0ee1e",
    "title": "How Rapid Response Teams are reinforcing Ebola response",
@@ -354,6 +396,28 @@
    ]
   },
   {
+   "id": "2c16451983a2",
+   "title": "Las amenazas que sufrió la Amazonía en 2026: crimen organizado, minería ilegal, deforestación y sequías",
+   "url": "https://es.mongabay.com/2026/12/amenazas-amazonia-2026-crimen-organizado-mineria-ilegal-deforestacion-sequias/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T11:17:37.000Z",
+   "rejectedAt": "2026-12-29T01:52:05.954Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"crimen\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"amenazas\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
    "id": "53695fa3659e",
    "title": "Bug splats show large-scale insect decline in the UK",
    "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
@@ -379,6 +443,24 @@
      "rule": "no-harm",
      "reason": "Looks to be mainly about death, war, crime or abuse: \"ataque\""
     },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "670037b5ad5e",
+   "title": "Conservation storytelling: lessons from the field",
+   "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+   "source": "Mongabay",
+   "published": "2026-12-28T10:20:19.000Z",
+   "rejectedAt": "2026-12-29T01:52:05.954Z",
+   "reasons": [
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:45:51.355Z",
+ "generatedAt": "2026-12-29T01:52:18.058Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 55
+   "inBox": 56
   },
   {
    "name": "The Optimist Daily",
@@ -23,7 +23,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "inBox": 11
+   "inBox": 12
   },
   {
    "name": "Nice News",
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 17
+   "inBox": 18
   },
   {
    "name": "Global Voices",
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 0
   },
   {
@@ -220,34 +220,34 @@
  ],
  "stories": [
   {
-   "id": "6e96b1f4748b",
-   "slug": "volunteering-in-america-surges-to-highest-rate-on-record-according-to-6e96b1",
-   "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-   "excerpt": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history.",
-   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-28T16:30:32.000Z",
+   "id": "e0bab2d3ec94",
+   "slug": "from-ex-poachers-to-fishers-local-communities-led-southeast-asias-e0bab2",
+   "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+   "excerpt": "",
+   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "source": "Mongabay",
+   "author": "Carolyn Cowan",
+   "published": "2026-12-29T01:41:18.000Z",
    "language": "en",
-   "region": "North America",
+   "region": "Asia",
    "regionFrom": "story",
-   "place": "United States",
-   "country": "United States",
-   "lat": 38,
-   "lon": -97,
-   "topic": "kindness",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
    "checks": [
     {
      "rule": "fresh",
      "label": "Recent",
      "pass": true,
-     "reason": "Published 2026-12-28, within 14 days of being picked"
+     "reason": "Published 2026-12-29, within 14 days of being picked"
     },
     {
      "rule": "source-link",
      "label": "Source page opens",
      "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
     },
     {
      "rule": "not-duplicate",
@@ -289,19 +289,188 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+     "reason": "Headline shows something going right: \"wins\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"United States\") and what happened (\"Volunteering\")"
+     "reason": "Names who or where (\"fishers\") and what happened (\"led\")"
     }
    ],
-   "addedAt": "2026-12-28T17:45:42.274Z",
+   "addedAt": "2026-12-29T01:52:05.954Z",
    "captions": [
-    "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-    "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
+    "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+    "Reported by Mongabay"
+   ]
+  },
+  {
+   "id": "7a450c605e0e",
+   "slug": "a-beloved-chinatown-noodle-house-closed-its-doors-ahead-of-its-100-7a450c",
+   "title": "A beloved Chinatown noodle house closed its doors ahead of its 100-year anniversary. It was revived as a mahjong club",
+   "excerpt": "In San Luis Obispo’s Chinatown in California, Mee Heng Low was a beloved noodle house in the community for nearly a century.",
+   "url": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club",
+   "source": "Good Good Good",
+   "published": "2026-12-28T22:03:00.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "California",
+   "country": "United States",
+   "lat": 37,
+   "lon": -120,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"revived\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"California\") and what happened (\"revived\")"
+    }
+   ],
+   "addedAt": "2026-12-29T01:52:05.954Z",
+   "captions": [
+    "A beloved Chinatown noodle house closed its doors ahead of its 100-year anniversary. It was revived as a mahjong club",
+    "In San Luis Obispo’s Chinatown in California, Mee Heng Low was a beloved noodle house in the community for nearly a century."
+   ]
+  },
+  {
+   "id": "0e536b8a2d79",
+   "slug": "new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90-0e536b",
+   "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+   "excerpt": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%.",
+   "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-28T20:30:32.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Cuts\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"CT\") and what happened (\"Design\")"
+    }
+   ],
+   "addedAt": "2026-12-29T01:52:05.954Z",
+   "captions": [
+    "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+    "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%."
    ]
   },
   {
@@ -894,16 +1063,16 @@
     }
    ],
    "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "Irmã finge queimadura e emociona irmão com tatuagem em Sorocaba; vídeo",
+    "Com o antebraço enrolado numa bandagem branca, Isa chegou perto do irmão como quem tinha se machucado."
+   ],
    "translation": {
     "title": "Sister pretends to burn and thrills brother with tattoo in Sorocaba",
     "excerpt": "With his forearm wrapped in a white bandage, Isa came near her brother like he had been hurt.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Irmã finge queimadura e emociona irmão com tatuagem em Sorocaba; vídeo",
-    "Com o antebraço enrolado numa bandagem branca, Isa chegou perto do irmão como quem tinha se machucado."
-   ]
+   }
   },
   {
    "id": "a1284f1d711e",
@@ -1076,105 +1245,22 @@
    ]
   },
   {
-   "id": "146e80d7feae",
-   "slug": "how-niger-restored-5-million-hectares-without-planting-a-single-tree-146e80",
-   "title": "How Niger restored 5 million hectares without planting a single tree",
-   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-   "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
-   "source": "The Optimist Daily",
-   "published": "2026-12-28T00:00:25.000Z",
+   "id": "6e96b1f4748b",
+   "slug": "volunteering-in-america-surges-to-highest-rate-on-record-according-to-6e96b1",
+   "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+   "excerpt": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history.",
+   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-28T16:30:32.000Z",
    "language": "en",
-   "region": "Global",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-28, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-28"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"restored\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Best\") and what happened (\"restored\")"
-    }
-   ],
-   "addedAt": "2026-12-28T17:45:42.274Z",
-   "captions": [
-    "How Niger restored 5 million hectares without planting a single tree",
-    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
-   ]
-  },
-  {
-   "id": "bd2b6a96e2be",
-   "slug": "chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-bd2b6a",
-   "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
-   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
-   "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
-   "source": "The Optimist Daily",
-   "published": "2026-12-28T00:00:24.000Z",
-   "language": "en",
-   "region": "Asia",
+   "region": "North America",
    "regionFrom": "story",
-   "place": "China",
-   "country": "China",
-   "lat": 35,
-   "lon": 105,
-   "topic": "nature",
+   "place": "United States",
+   "country": "United States",
+   "lat": 38,
+   "lon": -97,
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
@@ -1234,13 +1320,13 @@
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"China\") and what happened (\"turns\")"
+     "reason": "Names who or where (\"United States\") and what happened (\"Volunteering\")"
     }
    ],
    "addedAt": "2026-12-28T17:45:42.274Z",
    "captions": [
-    "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
-    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
+    "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+    "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
    ]
   },
   {
@@ -1497,6 +1583,174 @@
     "Diagnosed With ADHD at 28, She Built a 700-Member Community Where No One Feels Alone",
     "Some days, Shivani Modi Maurya could work for 15 hours straight.",
     "On others, even getting started on a simple task felt impossible."
+   ]
+  },
+  {
+   "id": "146e80d7feae",
+   "slug": "how-niger-restored-5-million-hectares-without-planting-a-single-tree-146e80",
+   "title": "How Niger restored 5 million hectares without planting a single tree",
+   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
+   "url": "https://www.optimistdaily.com/2026/12/how-niger-restored-5-million-hectares-without-planting-a-single-tree-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:25.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"restored\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Best\") and what happened (\"restored\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "How Niger restored 5 million hectares without planting a single tree",
+    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
+   ]
+  },
+  {
+   "id": "bd2b6a96e2be",
+   "slug": "chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-bd2b6a",
+   "title": "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+   "excerpt": "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet.",
+   "url": "https://www.optimistdaily.com/2026/12/chinas-great-green-wall-turns-taklamakan-desert-into-a-growing-carbon-sink-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-28T00:00:24.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "China",
+   "country": "China",
+   "lat": 35,
+   "lon": 105,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-28, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-28"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"China\") and what happened (\"turns\")"
+    }
+   ],
+   "addedAt": "2026-12-28T17:45:42.274Z",
+   "captions": [
+    "China’s Great Green Wall turns Taklamakan desert into a growing carbon sink",
+    "Welcome to the Best of 2026, starting with the stories our readers came back to again and again this year: the ones about the planet."
    ]
   },
   {
