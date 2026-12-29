@@ -1,6 +1,320 @@
 {
- "generatedAt": "2026-12-29T09:31:57.894Z",
+ "generatedAt": "2026-12-29T17:58:46.410Z",
  "rejected": [
+  {
+   "id": "1d0ee151341c",
+   "title": "Food, faith and waste lead to Darjeeling’s monkey troubles",
+   "url": "https://india.mongabay.com/2026/12/food-faith-and-waste-lead-to-darjeelings-monkey-troubles/",
+   "source": "Mongabay India",
+   "published": "2026-12-29T19:04:32.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "53f1aceca66b",
+   "title": "Darjeeling’s struggle to coexist with monkeys",
+   "url": "https://india.mongabay.com/video/2026/12/darjeelings-struggle-to-coexist-with-monkeys/",
+   "source": "Mongabay India",
+   "published": "2026-12-29T19:03:36.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"struggle\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a4de2ee69dd9",
+   "title": "The EUDR is set to commence. Here’s what it will do.",
+   "url": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
+   "source": "Mongabay",
+   "published": "2026-12-29T17:55:17.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Here’s what\""
+    }
+   ]
+  },
+  {
+   "id": "c885df197832",
+   "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
+   "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
+   "source": "Mongabay",
+   "published": "2026-12-29T17:25:59.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "f9f37901d092",
+   "title": "Centenas de aves com óleo são resgatadas na Califórnia, vítimas de naufrágio de décadas atrás",
+   "url": "https://conexaoplaneta.com.br/blog/centenas-de-aves-com-oleo-sao-resgatadas-na-costa-da-california-vitimas-de-naufragio-de-decadas-atras/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-29T16:53:00.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "1ebc430d8536",
+   "title": "As Argentina deepens Paraná waterway, fishers fear losing their livelihoods",
+   "url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/",
+   "source": "Mongabay",
+   "published": "2026-12-29T16:44:17.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"fear\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "bcc894419552",
+   "title": "US firm’s copper ambitions put Zambian farmers in the path of a major new mine",
+   "url": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/",
+   "source": "Mongabay",
+   "published": "2026-12-29T15:15:12.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "54a465f818eb",
+   "title": "El Niño a pleno vapor: país tem quase 1 mil municípios em alerta para calor extremo",
+   "url": "https://conexaoplaneta.com.br/blog/el-nino-a-pleno-vapor-pais-tem-quase-1-mil-municipios-em-alerta-para-calor-extremo/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-29T14:56:20.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"alerta\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "f9a4bc311ce5",
+   "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+   "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+   "source": "Mongabay",
+   "published": "2026-12-29T14:27:34.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"deforestation\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "ce7db36813a5",
+   "title": "Mega da Virada: veja o que os números sorteados nos últimos anos têm em comum",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/29/mega-da-virada-numeros-sorteados-curiosidades",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-29T13:57:37.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"Mega da Virada\""
+    }
+   ]
+  },
+  {
+   "id": "b3bd7b4655c8",
+   "title": "Los bosques tropicales en 2026: balance de un año",
+   "url": "https://es.mongabay.com/2026/12/bosques-tropicales-2026-balance/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T13:31:17.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "28cde790b8b6",
+   "title": "Cambodia’s fishing cats are in critical condition but ‘not all hope is lost’",
+   "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/",
+   "source": "Mongabay",
+   "published": "2026-12-29T13:08:51.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6e4090ad26c9",
+   "title": "Mujeres que leen el territorio: el conocimiento tacana ayuda a gestionar riesgos climáticos en la Amazonía de Bolivia",
+   "url": "https://es.mongabay.com/2026/12/mujeres-conocimiento-tacana-gestionar-riesgos-climaticos-amazonia-bolivia/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T12:42:04.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "df196cf210f0",
+   "title": "El cambio climático agudiza los eventos meteorológicos extremos en un año marcado por El Niño y olas de calor | ESTUDIO",
+   "url": "https://es.mongabay.com/2026/12/cambio-climatico-agudiza-eventos-meteorologicos-extremos-el-nino-olas-calor-estudio/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T12:30:08.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "4eafc839421a",
+   "title": "Brazil’s offshore wind push raises concerns for traditional fishing communities",
+   "url": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/",
+   "source": "Mongabay",
+   "published": "2026-12-29T12:06:25.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"concerns\""
+    }
+   ]
+  },
+  {
+   "id": "db46e64171ef",
+   "title": "Historias de conservación de la naturaleza que marcaron el 2026 en Latinoamérica: proteger bosques y océanos, salvar especies y mitigar el cambio climático",
+   "url": "https://es.mongabay.com/2026/12/historias-conservacion-naturaleza-marcaron-2026-latinoamerica/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T11:37:43.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "ade68e5b1a9e",
+   "title": "For 5000+ Children in Jharkhand, Bihar & Odisha, Going to the Anganwadi Is Now the Best Part of Their Day",
+   "url": "https://thebetterindia.com/changemakers/anganwadi-education-rural-india-nayi-disha-12939955",
+   "source": "The Better India",
+   "published": "2026-12-29T11:30:38.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "b32cdbac8b46",
+   "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+   "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+   "source": "Mongabay",
+   "published": "2026-12-29T10:58:53.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"how climate change is\""
+    }
+   ]
+  },
+  {
+   "id": "8067ce8aa97c",
+   "title": "From cholera response to stronger health care across Nigeria",
+   "url": "https://www.afro.who.int/countries/nigeria/news/cholera-response-stronger-health-care-across-nigeria",
+   "source": "WHO Africa",
+   "published": "2026-12-29T10:49:15.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "f735139a4e13",
    "title": "India tightens animal import rules under CITES, but questions over past acquisitions remain",
@@ -60,6 +374,24 @@
    ]
   },
   {
+   "id": "e3a47e2a5f45",
+   "title": "Biópsia líquida prevê avanço do câncer 9 meses antes; estudo brasileiro",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/29/biopsia-liquida-preve-avanco-cancer-9-meses-antes",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-29T08:48:08.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
    "id": "ad0a122c7cb4",
    "title": "In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections",
    "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
@@ -96,6 +428,24 @@
    ]
   },
   {
+   "id": "92b8258738d3",
+   "title": "Concurso do Banco Central abre 150 vagas com salários de R$ 8,3 mil a R$ 20 mil",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/29/concurso-banco-central-150-vagas-salarios-20-mil",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-29T08:22:15.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"Concurso\""
+    }
+   ]
+  },
+  {
    "id": "5ee3ff67a5a7",
    "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
    "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
@@ -120,6 +470,56 @@
     {
      "rule": "no-roundup",
      "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "13e05fc66db8",
+   "title": "Novo exame de fezes detecta 90% dos casos de câncer colorretal: fim da colonoscopia",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/29/exame-fezes-cancer-colorretal-90-colonoscopia",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-29T07:50:49.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "94803b5b41ca",
+   "title": "Esposa leva ceia de Natal para marido que trabalhava no ônibus e vídeo viraliza",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/29/esposa-ceia-natal-onibus-marido-motorista",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-29T07:42:20.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"marido\""
+    }
+   ]
+  },
+  {
+   "id": "fb22463694bb",
+   "title": "Bebê sol dos Teletubbies tem hoje 31 anos e a própria filha assiste à mãe na TV",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/29/bebe-sol-teletubbies-hoje-31-anos-filha",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-29T07:12:10.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
     },
     {
      "rule": "concrete",
@@ -360,6 +760,20 @@
     {
      "rule": "concrete",
      "reason": "Talks to the reader, not a specific event: \"your\""
+    }
+   ]
+  },
+  {
+   "id": "6d6ed3b1beee",
+   "title": "Measuring the impact of a wilder Europe",
+   "url": "https://rewildingeurope.com/blog/measuring-the-impact-of-a-wilder-europe/",
+   "source": "Rewilding Europe",
+   "published": "2026-12-28T15:20:30.000Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -6557,8 +6971,12 @@
    "url": "https://india.mongabay.com/2026/12/a-tigers-capture-exposes-fault-lines-in-wildlife-conservation-and-communication/",
    "source": "Mongabay India",
    "published": "2026-12-15T15:11:59.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"exposes\""
@@ -6571,8 +6989,12 @@
    "url": "https://brasil.mongabay.com/2026/12/raoni-metuktire-o-lider-kayapo-que-levou-a-luta-da-amazonia-ao-mundo/",
    "source": "Mongabay Brasil",
    "published": "2026-12-15T14:49:03.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -6635,8 +7057,12 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/ignoradas-por-estudo-anterior-especies-invasoras-ameacam-30-dos-hotspots-de-vertebrados/",
    "source": "Mongabay Brasil",
    "published": "2026-12-15T10:34:51.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-29T17:58:37.490Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"invasoras\""
