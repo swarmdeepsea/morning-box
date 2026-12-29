@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T17:58:46.410Z",
+ "generatedAt": "2026-12-29T23:35:33.491Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 58
+   "inBox": 60
   },
   {
    "name": "The Optimist Daily",
@@ -143,7 +143,7 @@
    "ok": true,
    "items": 30,
    "error": null,
-   "inBox": 8
+   "inBox": 9
   },
   {
    "name": "Mongabay",
@@ -159,7 +159,7 @@
    "ok": true,
    "items": 15,
    "error": null,
-   "inBox": 1
+   "inBox": 2
   },
   {
    "name": "University of Cambridge",
@@ -220,14 +220,14 @@
  ],
  "stories": [
   {
-   "id": "3c50e9449647",
-   "slug": "new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-3c50e9",
-   "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-   "excerpt": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago.",
-   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-29T14:00:45.000Z",
+   "id": "e42635425e7d",
+   "slug": "how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change-e42635",
+   "title": "How romance author Kit Rocha turned a fandom into a force for change",
+   "excerpt": "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”",
+   "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/",
+   "source": "Global Voices",
+   "author": "Malka Older",
+   "published": "2026-12-29T20:21:35.000Z",
    "language": "en",
    "region": "Global",
    "regionFrom": "source",
@@ -235,6 +235,261 @@
    "country": null,
    "lat": null,
    "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"turned a fandom into\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"What\") and what happened (\"turned\")"
+    }
+   ],
+   "addedAt": "2026-12-29T23:35:23.509Z",
+   "captions": [
+    "How romance author Kit Rocha turned a fandom into a force for change",
+    "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”"
+   ]
+  },
+  {
+   "id": "bee3c75ff5c0",
+   "slug": "man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-bee3c7",
+   "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+   "excerpt": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966.",
+   "url": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-29T19:32:17.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Vietnam",
+   "country": "Vietnam",
+   "lat": 16,
+   "lon": 106,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Vietnam\") and what happened (\"Thank\")"
+    }
+   ],
+   "addedAt": "2026-12-29T23:35:23.509Z",
+   "captions": [
+    "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+    "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966."
+   ]
+  },
+  {
+   "id": "a392ef6eae9b",
+   "slug": "caminante-del-barro-la-arana-recien-descubierta-que-se-camufla-toda-a392ef",
+   "title": "Caminante del barro: la araña recién descubierta que se camufla toda su vida con una gruesa capa de tierra",
+   "excerpt": "En Tailanda, investigadores describieron por primera vez una nueva especie de araña caminante del barro, que se cubre con una gruesa capa de tierra para camuflarse, según un estudio reciente.",
+   "url": "https://es.mongabay.com/short-article/2026/12/caminante-del-barro-arana-recien-descubierta-se-camufla-toda-vida-tierra/",
+   "source": "Mongabay Latam",
+   "author": "Naina Rao",
+   "published": "2026-12-29T19:23:00.000Z",
+   "language": "es",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"descubierta\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Tailanda\") and what happened (\"una\")"
+    }
+   ],
+   "addedAt": "2026-12-29T23:35:23.509Z",
+   "captions": [
+    "Caminante del barro: la araña recién descubierta que se camufla toda su vida con una gruesa capa de tierra",
+    "En Tailanda, investigadores describieron por primera vez una nueva especie de araña caminante del barro, que se cubre con una gruesa capa de tierra para camuflarse, según un estudio reciente."
+   ]
+  },
+  {
+   "id": "174113e1494f",
+   "slug": "san-francisco-giants-outfielder-turns-2026-hits-into-support-for-174113",
+   "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+   "excerpt": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond.",
+   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2026-12-29T19:00:55.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "San Francisco",
+   "country": "United States",
+   "lat": 37.77,
+   "lon": -122.42,
    "topic": "kindness",
    "checks": [
     {
@@ -289,19 +544,19 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"Saved\""
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"India\") and what happened (\"Saved\")"
+     "reason": "Names who or where (\"San Francisco\") and what happened (\"Turns\")"
     }
    ],
-   "addedAt": "2026-12-29T17:58:37.490Z",
+   "addedAt": "2026-12-29T23:35:23.509Z",
    "captions": [
-    "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-    "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago."
+    "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+    "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond."
    ]
   },
   {
@@ -559,91 +814,6 @@
    ]
   },
   {
-   "id": "0e10b0476d08",
-   "slug": "they-helped-save-hundreds-of-lives-on-sinking-ferry-and-were-last-to-0e10b0",
-   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-   "excerpt": "",
-   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-29T12:30:13.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-29, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-29"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Helped\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Philippine\") and what happened (\"Helped\")"
-    }
-   ],
-   "addedAt": "2026-12-29T17:58:37.490Z",
-   "captions": [
-    "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-    "Reported by Good News Network"
-   ]
-  },
-  {
    "id": "d8024db5a592",
    "slug": "snow-leopard-conservation-in-sikkim-thrives-on-science-and-local-d8024d",
    "title": "Snow leopard conservation in Sikkim thrives on science and local governance",
@@ -893,16 +1063,16 @@
     }
    ],
    "addedAt": "2026-12-29T17:58:37.490Z",
+   "captions": [
+    "Brasil aprova mais uma insulina semanal para diabéticos; reduz risco de hipoglicemia",
+    "Notícia boa para quem tem diabetes e precisa tomar insulina diariamente."
+   ],
    "translation": {
     "title": "Brazil approves one more weekly insulin for diabetics; reduces the risk of hypoglycaemia",
     "excerpt": "Good news for those with diabetes and need to take insulin daily.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Brasil aprova mais uma insulina semanal para diabéticos; reduz risco de hipoglicemia",
-    "Notícia boa para quem tem diabetes e precisa tomar insulina diariamente."
-   ]
+   }
   },
   {
    "id": "a77c7be8e5dd",
@@ -1075,14 +1245,14 @@
    ]
   },
   {
-   "id": "dd16f41d8bd8",
-   "slug": "the-earth-prize-2027-invites-teenagers-worldwide-to-solve-dd16f4",
-   "title": "The Earth Prize 2027 Invites Teenagers Worldwide to Solve Environmental Problems",
-   "excerpt": "Registration for The Earth Prize 2027 closes January 10. Students aged 13 to 19 can compete for over US$100,000 with solutions to environmental problems.",
-   "url": "https://happyeconews.com/the-earth-prize-2027-invites-teenagers-worldwide/",
-   "source": "Happy Eco News",
-   "author": "Cyrene Oraya Reyes",
-   "published": "2026-12-29T01:52:39.000Z",
+   "id": "3c50e9449647",
+   "slug": "new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-3c50e9",
+   "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+   "excerpt": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago.",
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-29T14:00:45.000Z",
    "language": "en",
    "region": "Global",
    "regionFrom": "source",
@@ -1090,7 +1260,7 @@
    "country": null,
    "lat": null,
    "lon": null,
-   "topic": "community",
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
@@ -1144,31 +1314,30 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"Solve\""
+     "reason": "Headline shows something going right: \"Saved\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Teenagers\") and what happened (\"Solve\")"
+     "reason": "Names who or where (\"India\") and what happened (\"Saved\")"
     }
    ],
-   "addedAt": "2026-12-29T09:31:51.658Z",
+   "addedAt": "2026-12-29T17:58:37.490Z",
    "captions": [
-    "The Earth Prize 2027 Invites Teenagers Worldwide to Solve Environmental Problems",
-    "Registration for The Earth Prize 2027 closes January 10.",
-    "Students aged 13 to 19 can compete for over US$100,000 with solutions to environmental problems."
+    "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+    "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago."
    ]
   },
   {
-   "id": "e0bab2d3ec94",
-   "slug": "from-ex-poachers-to-fishers-local-communities-led-southeast-asias-e0bab2",
-   "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+   "id": "0e10b0476d08",
+   "slug": "they-helped-save-hundreds-of-lives-on-sinking-ferry-and-were-last-to-0e10b0",
+   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
    "excerpt": "",
-   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
-   "source": "Mongabay",
-   "author": "Carolyn Cowan",
-   "published": "2026-12-29T01:41:18.000Z",
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-29T12:30:13.000Z",
    "language": "en",
    "region": "Asia",
    "regionFrom": "story",
@@ -1176,7 +1345,7 @@
    "country": null,
    "lat": null,
    "lon": null,
-   "topic": "nature",
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
@@ -1230,19 +1399,19 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"wins\""
+     "reason": "Headline shows something going right: \"Helped\""
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"fishers\") and what happened (\"led\")"
+     "reason": "Names who or where (\"Philippine\") and what happened (\"Helped\")"
     }
    ],
-   "addedAt": "2026-12-29T01:52:05.954Z",
+   "addedAt": "2026-12-29T17:58:37.490Z",
    "captions": [
-    "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
-    "Reported by Mongabay"
+    "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+    "Reported by Good News Network"
    ]
   },
   {
@@ -1413,6 +1582,177 @@
    "captions": [
     "Ex-Banker Turns 172 Barren Acres Into a Science Classroom Full of Birds, Butterflies & Forest Walks",
     "There was a time when the land at Gudivanka had little to offer the eye."
+   ]
+  },
+  {
+   "id": "dd16f41d8bd8",
+   "slug": "the-earth-prize-2027-invites-teenagers-worldwide-to-solve-dd16f4",
+   "title": "The Earth Prize 2027 Invites Teenagers Worldwide to Solve Environmental Problems",
+   "excerpt": "Registration for The Earth Prize 2027 closes January 10. Students aged 13 to 19 can compete for over US$100,000 with solutions to environmental problems.",
+   "url": "https://happyeconews.com/the-earth-prize-2027-invites-teenagers-worldwide/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2026-12-29T01:52:39.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Solve\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Teenagers\") and what happened (\"Solve\")"
+    }
+   ],
+   "addedAt": "2026-12-29T09:31:51.658Z",
+   "captions": [
+    "The Earth Prize 2027 Invites Teenagers Worldwide to Solve Environmental Problems",
+    "Registration for The Earth Prize 2027 closes January 10.",
+    "Students aged 13 to 19 can compete for over US$100,000 with solutions to environmental problems."
+   ]
+  },
+  {
+   "id": "e0bab2d3ec94",
+   "slug": "from-ex-poachers-to-fishers-local-communities-led-southeast-asias-e0bab2",
+   "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+   "excerpt": "",
+   "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+   "source": "Mongabay",
+   "author": "Carolyn Cowan",
+   "published": "2026-12-29T01:41:18.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"wins\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"fishers\") and what happened (\"led\")"
+    }
+   ],
+   "addedAt": "2026-12-29T01:52:05.954Z",
+   "captions": [
+    "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+    "Reported by Mongabay"
    ]
   },
   {

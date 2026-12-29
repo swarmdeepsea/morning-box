@@ -1,6 +1,88 @@
 {
- "generatedAt": "2026-12-29T17:58:46.410Z",
+ "generatedAt": "2026-12-29T23:35:33.491Z",
  "rejected": [
+  {
+   "id": "44e786cd92ae",
+   "title": "Una red de escucha con inteligencia artificial busca revelar cómo la fauna del Pantanal se afecta con el cambio climático",
+   "url": "https://es.mongabay.com/short-article/2026/12/red-escucha-inteligencia-artificial-revelar-fauna-pantanal-afecta-cambio-climatico/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T23:20:13.000Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "cb5705902f5e",
+   "title": "Vegano na vida real, ator de “Emily in Paris” leva ativismo para milhões de seguidores da série",
+   "url": "https://conexaoplaneta.com.br/blog/vegano-na-vida-real-ator-de-emily-in-paris-leva-ativismo-para-milhoes-de-seguidores-da-serie/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-29T22:48:08.000Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "973e7d828756",
+   "title": "The reality of living with OCD, and why we should talk about it more",
+   "url": "https://www.goodgoodgood.co/articles/obsessive-compulsive-disorder-finding-relief-intrusive-thoughts",
+   "source": "Good Good Good",
+   "published": "2026-12-29T20:41:00.000Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"should\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "d4d4fed7f838",
+   "title": "Over 120K people have spread joy through the world’s largest happiness project",
+   "url": "https://www.goodgoodgood.co/articles/big-joy-project-citizen-science-project",
+   "source": "Good Good Good",
+   "published": "2026-12-29T20:21:00.000Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8f31a493bde7",
+   "title": "In memoriam: vidas dedicadas a la naturaleza que se fueron en 2026",
+   "url": "https://es.mongabay.com/2026/12/lideres-ambientales-fallecidos-asesinados-2026-latinoamerica/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T19:17:01.000Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"In memoriam\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "1d0ee151341c",
    "title": "Food, faith and waste lead to Darjeeling’s monkey troubles",
@@ -6935,8 +7017,12 @@
    "url": "https://india.mongabay.com/video/2026/12/the-hidden-disease-risks-of-the-exotic-parrot-trade/",
    "source": "Mongabay India",
    "published": "2026-12-15T19:10:15.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"risks\""
@@ -6953,8 +7039,12 @@
    "url": "https://brasil.mongabay.com/short-article/2026/12/como-o-el-nino-pode-afetar-sua-regiao-plataforma-oferece-projecoes-climaticas/",
    "source": "Mongabay Brasil",
    "published": "2026-12-15T19:09:59.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-29T23:35:23.509Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
