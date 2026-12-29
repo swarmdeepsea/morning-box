@@ -1,6 +1,254 @@
 {
- "generatedAt": "2026-12-29T01:52:18.058Z",
+ "generatedAt": "2026-12-29T09:31:57.894Z",
  "rejected": [
+  {
+   "id": "f735139a4e13",
+   "title": "India tightens animal import rules under CITES, but questions over past acquisitions remain",
+   "url": "https://india.mongabay.com/2026/12/india-tightens-animal-import-rules-under-cites-but-questions-over-past-acquisitions-remain/",
+   "source": "Mongabay India",
+   "published": "2026-12-29T09:14:53.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "943db8da84f9",
+   "title": "Mongabay’s most-read Southeast Asia stories of 2026",
+   "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-29T09:12:42.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"most-read\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7b455186f4fb",
+   "title": "Free Online Courses for Conservation Professionals Train Thousands Across Africa and Elsewhere",
+   "url": "https://happyeconews.com/free-online-courses-for-conservation-professionals/",
+   "source": "Happy Eco News",
+   "published": "2026-12-29T09:00:00.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "ad0a122c7cb4",
+   "title": "In Nigeria’s repressed civic space, online organizing offers both refuge and risk ahead of elections",
+   "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/",
+   "source": "Global Voices",
+   "published": "2026-12-29T08:46:36.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"risk\""
+    }
+   ]
+  },
+  {
+   "id": "9086488ccfd2",
+   "title": "Watch Mongabay’s top videos of 2026",
+   "url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-29T08:30:31.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "5ee3ff67a5a7",
+   "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
+   "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
+   "source": "The Better India",
+   "published": "2026-12-29T08:16:49.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "2550f29d3c39",
+   "title": "Good News in History, December 29",
+   "url": "https://www.goodnewsnetwork.org/events061229/",
+   "source": "Good News Network",
+   "published": "2026-12-29T08:00:00.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "846e87bf53d9",
+   "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+   "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+   "source": "Mongabay",
+   "published": "2026-12-29T06:17:55.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6a10beb42ca6",
+   "title": "Climate change amplified most extreme weather events studied in 2026",
+   "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-29T05:12:19.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2efb002eff2d",
+   "title": "Mongabay mercury contamination series wins top Brazilian journalism award",
+   "url": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/",
+   "source": "Mongabay",
+   "published": "2026-12-29T04:59:48.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    }
+   ]
+  },
+  {
+   "id": "cea3c04f2e1b",
+   "title": "Bali community leaders renew opposition to planned offshore LNG terminal",
+   "url": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal/",
+   "source": "Mongabay",
+   "published": "2026-12-29T03:42:27.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"opposition\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "b2d1e490fb79",
+   "title": "Study in Rwanda and Tanzania develops a ‘more equitable’ way to count trees",
+   "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+   "source": "Mongabay",
+   "published": "2026-12-29T02:53:44.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "41c9e0e4a8ae",
+   "title": "Mongabay’s 10 most-read stories of 2026",
+   "url": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-29T00:02:21.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"most-read\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "63bc0c33151d",
+   "title": "Cancer-fighting bacteria: how engineered microbes could “eat” tumors from the inside out",
+   "url": "https://www.optimistdaily.com/2026/12/cancer-fighting-bacteria-how-engineered-microbes-could-eat-tumors-from-the-inside-out-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-29T00:00:01.000Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "022c9d10375f",
    "title": "Cidade italiana pode se tornar primeira da Europa a reconhecer direitos das abelhas",
@@ -6469,8 +6717,12 @@
    "url": "https://reasonstobecheerful.world/turning-garbage-into-soap/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-15T08:00:47.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-29T09:31:51.658Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Speculation, not a specific event: \"Today’s Cooking Oil Could Become\""
