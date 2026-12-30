@@ -1,6 +1,256 @@
 {
- "generatedAt": "2026-12-29T23:35:33.491Z",
+ "generatedAt": "2026-12-30T06:20:15.486Z",
  "rejected": [
+  {
+   "id": "3a6c36454ee0",
+   "title": "The deer that can outweigh a lion",
+   "url": "https://india.mongabay.com/short-article/2026/12/the-deer-that-can-outweigh-a-lion/",
+   "source": "Mongabay India",
+   "published": "2026-12-30T11:38:43.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "5b655f94ac13",
+   "title": "Coal mine blast raises questions about safety and mine allocation",
+   "url": "https://india.mongabay.com/2026/12/coal-mine-blast-raises-questions-over-worker-safety-and-mine-allocation/",
+   "source": "Mongabay India",
+   "published": "2026-12-30T10:46:32.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "3fcf3ebe0e5c",
+   "title": "Why ‘storm’ is Japan’s kanji of the year",
+   "url": "https://news.mongabay.com/short-article/2026/12/why-storm-is-japans-kanji-of-the-year/",
+   "source": "Mongabay",
+   "published": "2026-12-30T06:10:55.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Why\""
+    }
+   ]
+  },
+  {
+   "id": "e3cc3459559f",
+   "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+   "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+   "source": "Mongabay",
+   "published": "2026-12-30T06:10:50.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "771921ed1127",
+   "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+   "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
+   "source": "Mongabay",
+   "published": "2026-12-30T06:10:41.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"threatened\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7e73254e96a7",
+   "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+   "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+   "source": "Mongabay",
+   "published": "2026-12-30T06:10:31.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "cdcc9e8c6c4b",
+   "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+   "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
+   "source": "Mongabay",
+   "published": "2026-12-30T06:00:07.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"invasion\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"warned\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "5a696420565d",
+   "title": "When Did Your Child Last See a Sparrow? This Tamil Nadu Man Is Helping 80+ Schools Change That",
+   "url": "https://thebetterindia.com/web-stories/sustainability/house-sparrow-conservation-schools-india-koodugal-trust-12960938",
+   "source": "The Better India",
+   "published": "2026-12-30T05:54:07.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"When\""
+    }
+   ]
+  },
+  {
+   "id": "7d0da6fc9f60",
+   "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+   "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+   "source": "Mongabay",
+   "published": "2026-12-30T05:32:17.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "e6c232cac060",
+   "title": "An Australian lizard finds allies in Indigenous rangers",
+   "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+   "source": "Mongabay",
+   "published": "2026-12-30T04:59:45.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "0af74819cdfd",
+   "title": "Giving our journalism a life beyond publication",
+   "url": "https://news.mongabay.com/short-article/2026/12/giving-our-journalism-a-life-beyond-publication/",
+   "source": "Mongabay",
+   "published": "2026-12-30T04:28:04.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "4d6ceb0b50eb",
+   "title": "EU antideforestation law goes into effect — finally",
+   "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/",
+   "source": "Mongabay",
+   "published": "2026-12-30T04:12:21.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "27d0d81dba42",
+   "title": "Buying a Saree? Weavers Share 6 Simple Checks to Tell a Handloom From a Powerloom Copy",
+   "url": "https://thebetterindia.com/culture/how-to-identify-handloom-saree-vs-powerloom-keyphrase-how-to-identify-handloom-saree-12940279",
+   "source": "The Better India",
+   "published": "2026-12-30T02:53:53.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "ef31a07ce40e",
+   "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+   "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+   "source": "Mongabay",
+   "published": "2026-12-30T01:01:23.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"threatens\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7fd47b397bd1",
+   "title": "Com nova reintrodução, população de siheks na natureza sobe para 14 indivíduos",
+   "url": "https://conexaoplaneta.com.br/blog/com-nova-reintroducao-populacao-de-siheks-na-natureza-sobe-para-14-individuos/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-30T00:05:18.000Z",
+   "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "44e786cd92ae",
    "title": "Una red de escucha con inteligencia artificial busca revelar cómo la fauna del Pantanal se afecta con el cambio climático",
