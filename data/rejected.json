@@ -1,6 +1,116 @@
 {
- "generatedAt": "2026-12-30T06:20:15.486Z",
+ "generatedAt": "2026-12-30T15:06:20.533Z",
  "rejected": [
+  {
+   "id": "7e5f5fcb0375",
+   "title": "Açaí, cacau e floresta em pé: estudo revela benefícios do cultivo diversificado na Amazônia",
+   "url": "https://conexaoplaneta.com.br/blog/acai-cacau-e-floresta-em-pe-estudo-revela-beneficios-do-cultivo-diversificado-na-amazonia/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-30T14:58:14.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "daed47782ae5",
+   "title": "Ecuador: la finca que busca conservar la Amazonía con ciencia, educación ambiental y sistemas productivos",
+   "url": "https://es.mongabay.com/2026/12/ecuador-finca-busca-conservar-amazonia-ciencia-educacion-ambiental-sistemas-productivos/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-30T14:36:27.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "ad8738f7d7fa",
+   "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+   "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+   "source": "Good News Network",
+   "published": "2026-12-30T14:00:39.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"Deforestation\""
+    }
+   ]
+  },
+  {
+   "id": "3eeb423cb267",
+   "title": "2026 in Review: What Changed for Nigerians Seeking Healthcare?",
+   "url": "https://nigeriahealthwatch.com/articles/thought-leadership/2026-in-review-what-changed-for-nigerians-seeking-healthcare/",
+   "source": "Nigeria Health Watch",
+   "published": "2026-12-30T13:52:38.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Question, not a specific event: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "f6399ae2d111",
+   "title": "How to Grow Anjeer at Home in Pots & Gardens",
+   "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
+   "source": "The Better India",
+   "published": "2026-12-30T13:27:26.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, not a specific event: \"How to\""
+    }
+   ]
+  },
+  {
+   "id": "e2146dfbd094",
+   "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
+   "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
+   "source": "The Better India",
+   "published": "2026-12-30T13:01:51.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Guide to\""
+    }
+   ]
+  },
+  {
+   "id": "caf27c0a31ef",
+   "title": "Starlink Overtakes Spectranet as Nigeria’s Largest ISP",
+   "url": "https://spaceinafrica.com/2026/12/30/starlink-overtakes-spectranet-as-nigerias-largest-isp/",
+   "source": "Space in Africa",
+   "published": "2026-12-30T11:38:44.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "3a6c36454ee0",
    "title": "The deer that can outweigh a lion",
@@ -30,6 +140,184 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "bdbd057123b5",
+   "title": "Empréstimo pelo Pix terá novas regras em 2027 para evitar endividamento; veja o que muda",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/emprestimo-pix-novas-regras-2027",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-30T10:01:58.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "b00384ce9b76",
+   "title": "The backs behind these Naga stripes",
+   "url": "https://villagesquare.in/the-backs-behind-these-naga-stripes/",
+   "source": "Village Square",
+   "published": "2026-12-30T09:50:56.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "95faa740b9db",
+   "title": "Brasil termina 2026 com menor desemprego da história e renda recorde",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/desemprego-brasil-menor-nivel-historia",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-30T09:50:17.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "d874c1e3d1ec",
+   "title": "Réveillon 2027 inclusivo: 10 cidades sem rojões terão drones ou fogos de baixo ruído na virada",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/reveillon-2027-cidades-sem-rojoes-drones-fogos-baixo-ruido",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-30T09:37:01.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0a0e1c4bdd47",
+   "title": "Em busca de palmito, macacos-prego matam juçaras na Mata Atlântica",
+   "url": "https://brasil.mongabay.com/2026/12/em-busca-de-palmito-macacos-prego-matam-jucaras-na-mata-atlantica/",
+   "source": "Mongabay Brasil",
+   "published": "2026-12-30T09:00:49.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "685365ce315a",
+   "title": "Sustainable Additive Bias: Why Consumers Reward Green Extras Over Waste Cuts and How Companies Can Fix It",
+   "url": "https://happyeconews.com/sustainable-additive-bias/",
+   "source": "Happy Eco News",
+   "published": "2026-12-30T09:00:00.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer, not a specific event: \"How Companies Can\""
+    }
+   ]
+  },
+  {
+   "id": "fb09ffbcd71d",
+   "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
+   "url": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
+   "source": "Mongabay",
+   "published": "2026-12-30T08:43:35.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "218c9b661152",
+   "title": "Piecing Taiwan into the world, one puzzle at a time",
+   "url": "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/",
+   "source": "Global Voices",
+   "published": "2026-12-30T08:27:05.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "744e46850701",
+   "title": "Avô brasileiro viaja 9 mil km em segredo para surpreender netinha na Espanha; vídeo",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/avo-viaja-espanha-netinha",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-30T08:26:57.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "7fb276100552",
+   "title": "Good News in History, December 30",
+   "url": "https://www.goodnewsnetwork.org/events061230/",
+   "source": "Good News Network",
+   "published": "2026-12-30T08:00:00.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "8b3d0d3bb8e4",
+   "title": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
+   "url": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
+   "source": "Mongabay",
+   "published": "2026-12-30T07:00:18.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"Polluted\""
     }
    ]
   },
@@ -245,6 +533,20 @@
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
     },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "68edc135804d",
+   "title": "Meet the Bioloon: the biodegradable balloon aiming for shelves by 2028",
+   "url": "https://www.optimistdaily.com/2026/12/meet-the-bioloon-the-biodegradable-balloon-aiming-for-shelves-by-2028-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-30T00:00:29.000Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
+   "reasons": [
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
@@ -7071,8 +7373,12 @@
    "url": "https://www.ukri.org/news/shaping-the-feast-of-christmas-future/",
    "source": "UK Research and Innovation",
    "published": "2026-12-16T15:02:32.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -7089,8 +7395,12 @@
    "url": "https://reasonstobecheerful.world/what-were-reading-fog-catchers-serbia/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-16T14:47:20.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "no-roundup",
      "reason": "Roundup or regular column: \"What We’re Reading\""
@@ -7121,8 +7431,12 @@
    "url": "https://www.sunnyskyz.com/good-news/6378/MacKenzie-Scott-Donates-Record-1-Billion-to-Feeding-America",
    "source": "Sunny Skyz",
    "published": "2026-12-16T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Does not name who did it or where"
@@ -7135,8 +7449,12 @@
    "url": "https://www.ukri.org/news/global-experts-publish-roadmap-for-space-weather-resilience/",
    "source": "UK Research and Innovation",
    "published": "2026-12-16T12:35:32.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -7153,8 +7471,12 @@
    "url": "https://brasil.mongabay.com/2026/12/meta-deve-frear-garimpo-ostentacao-nas-redes-sociais-alertam-especialistas/",
    "source": "Mongabay Brasil",
    "published": "2026-12-16T09:00:51.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T15:06:12.206Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "no-harm",
      "reason": "Looks to be mainly about death, war, crime or abuse: \"garimpo\""

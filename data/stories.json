@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:20:15.486Z",
+ "generatedAt": "2026-12-30T15:06:20.533Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 60
+   "inBox": 61
   },
   {
    "name": "The Optimist Daily",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 12
+   "inBox": 15
   },
   {
    "name": "Good Good Good",
@@ -39,7 +39,7 @@
    "ok": true,
    "items": 40,
    "error": null,
-   "inBox": 8
+   "inBox": 9
   },
   {
    "name": "Happy Eco News",
@@ -47,7 +47,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 17
+   "inBox": 19
   },
   {
    "name": "Reasons to be Cheerful",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 38
+   "inBox": 40
   },
   {
    "name": "Village Square",
@@ -119,7 +119,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 29
+   "inBox": 31
   },
   {
    "name": "Conexão Planeta",
@@ -175,7 +175,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 2
+   "inBox": 3
   },
   {
    "name": "WHO Africa",
@@ -219,6 +219,950 @@
   }
  ],
  "stories": [
+  {
+   "id": "b05d98e3b606",
+   "slug": "ladakh-photographer-captured-an-unlikely-friendship-between-two-wild-b05d98",
+   "title": "Ladakh Photographer Captured an Unlikely Friendship Between Two Wild Species",
+   "excerpt": "In Drass, a photograph of a bear and a pack of dogs opens a window into how villages are learning to live alongside Drenmo.",
+   "url": "https://thebetterindia.com/wildlife/himalayan-brown-bear-dogs-ladakh-karamjeet-singh-12965215",
+   "source": "The Better India",
+   "author": "Sriroopa Dutta",
+   "published": "2026-12-30T14:16:13.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Ladakh",
+   "country": "India",
+   "lat": 34.15,
+   "lon": 77.58,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Ladakh\") and what happened (\"Captured\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Ladakh Photographer Captured an Unlikely Friendship Between Two Wild Species",
+    "In Drass, a photograph of a bear and a pack of dogs opens a window into how villages are learning to live alongside Drenmo."
+   ]
+  },
+  {
+   "id": "ac1859896e61",
+   "slug": "man-spots-drowning-fisherman-as-boat-circles-unmanned-then-makes-ac1859",
+   "title": "Man Spots Drowning Fisherman as Boat Circles Unmanned, Then Makes Daring Rescue",
+   "excerpt": "",
+   "url": "https://www.sunnyskyz.com/good-news/6388/Man-Spots-Drowning-Fisherman-as-Boat-Circles-Unmanned-Then-Makes-Daring-Rescue",
+   "source": "Sunny Skyz",
+   "published": "2026-12-30T13:00:00.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Spots\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Man\") and what happened (\"Spots\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Man Spots Drowning Fisherman as Boat Circles Unmanned, Then Makes Daring Rescue",
+    "Reported by Sunny Skyz"
+   ]
+  },
+  {
+   "id": "68ba1a9392e8",
+   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
+   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-30T12:30:15.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Missouri",
+   "country": "United States",
+   "lat": 38.4,
+   "lon": -92.5,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
+   ]
+  },
+  {
+   "id": "3db576e07283",
+   "slug": "petlove-lanca-musica-gratuita-para-acalmar-caes-e-gatos-durante-fogos-3db576",
+   "title": "Petlove lança música gratuita para acalmar cães e gatos durante fogos do Réveillon; ouça",
+   "excerpt": "Uma música gratuita foi lançada para acalmar cães e gatos que sofrem com o barulho dos fogos de artifício durante o Réveillon.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/musica-acalmar-caes-gatos-fogos-reveillon",
+   "source": "Só Notícia Boa",
+   "author": "Lorena Fassina",
+   "published": "2026-12-30T11:37:56.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"lança\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Réveillon.\") and what happened (\"lança\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "translation": {
+    "title": "Petlove throws free music to calm dogs and cats during the fires of the Reveillon; listen",
+    "excerpt": "A free song was released to calm dogs and cats who suffer from the noise of fireworks during the Reveillon.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Petlove lança música gratuita para acalmar cães e gatos durante fogos do Réveillon; ouça",
+    "Uma música gratuita foi lançada para acalmar cães e gatos que sofrem com o barulho dos fogos de artifício durante o Réveillon."
+   ]
+  },
+  {
+   "id": "d8b283bc2f81",
+   "slug": "drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million-d8b283",
+   "title": "Drones to the rescue: UK dual use projects receive £15.8 million",
+   "excerpt": "New drone capabilities with dual military and civil applications have been supported by the UK’s innovation agency, Innovate UK.",
+   "url": "https://www.ukri.org/news/drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million/",
+   "source": "UK Research and Innovation",
+   "published": "2026-12-30T09:00:50.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "United Kingdom",
+   "country": "United Kingdom",
+   "lat": 54,
+   "lon": -2,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"rescue\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United Kingdom\") and what happened (\"rescue\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Drones to the rescue: UK dual use projects receive £15.8 million",
+    "New drone capabilities with dual military and civil applications have been supported by the UK’s innovation agency, Innovate UK."
+   ]
+  },
+  {
+   "id": "ed8ba63af644",
+   "slug": "a-family-game-opens-a-window-onto-tabascos-inland-mangroves-ed8ba6",
+   "title": "A Family Game Opens a Window onto Tabasco’s Inland Mangroves",
+   "excerpt": "",
+   "url": "https://happyeconews.com/a-family-game-opens-a-window-onto-tabascos-inland-mangroves/",
+   "source": "Happy Eco News",
+   "author": "Jorge Uribe Maza",
+   "published": "2026-12-30T09:00:00.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Family\") and what happened (\"Opens\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "A Family Game Opens a Window onto Tabasco’s Inland Mangroves",
+    "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "140632661085",
+   "slug": "avioes-lancam-agua-contra-incendios-no-para-quase-300-ja-foram-140632",
+   "title": "Aviões lançam água contra incêndios no Pará; quase 300 já foram extintos",
+   "excerpt": "Reforço na luta para salvar a floresta, aliviar a péssima qualidade do ar e o sofrimento dos moradores de Santarém, no Pará.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/avioes-agua-incendios-para",
+   "source": "Só Notícia Boa",
+   "author": "Rinaldo de Oliveira",
+   "published": "2026-12-30T08:55:15.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"lançam\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Santarém\") and what happened (\"lançam\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "translation": {
+    "title": "Planes throw water against fires in Pará; almost 300 have already been extinguished",
+    "excerpt": "Strengthening the struggle to save the forest, to alleviate the terrible quality of the air and the suffering of the inhabitants of Santarém, in Pará.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Aviões lançam água contra incêndios no Pará; quase 300 já foram extintos",
+    "Reforço na luta para salvar a floresta, aliviar a péssima qualidade do ar e o sofrimento dos moradores de Santarém, no Pará."
+   ]
+  },
+  {
+   "id": "d9d77983d6dc",
+   "slug": "varanasi-gardener-shows-how-to-grow-spinach-coriander-at-home-with-rs-d9d779",
+   "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
+   "excerpt": "You do not need a large garden or a backyard to grow your own vegetables. Even a few containers on a balcony or windowsill can give you a consistent supply of fresh greens.",
+   "url": "https://thebetterindia.com/gardening/grow-winter-vegetables-at-home-container-gardening-tips-abhinav-yadav-instagram-12960579",
+   "source": "The Better India",
+   "author": "Raajwrita Dutta",
+   "published": "2026-12-30T07:00:38.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Uttar Pradesh",
+   "country": "India",
+   "lat": 26.85,
+   "lon": 80.95,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Uttar Pradesh\") and what happened (\"Shows\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
+    "You do not need a large garden or a backyard to grow your own vegetables.",
+    "Even a few containers on a balcony or windowsill can give you a consistent supply of fresh greens."
+   ]
+  },
+  {
+   "id": "a1b5f3afd9f9",
+   "slug": "koala-food-trees-will-soon-be-grown-by-carers-who-drive-hundreds-of-a1b5f3",
+   "title": "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
+   "excerpt": "",
+   "url": "https://happyeconews.com/koala-food-trees/",
+   "source": "Happy Eco News",
+   "author": "Mariz Guiniawan",
+   "published": "2026-12-30T07:00:00.000Z",
+   "language": "en",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mosswood\") and what happened (\"Will\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
+    "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "6b3b6e620772",
+   "slug": "investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-6b3b6e",
+   "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+   "excerpt": "For many in 2026, doing good and making money stopped looking like a trade-off.",
+   "url": "https://www.optimistdaily.com/2026/12/investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-says-un-report-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-30T00:00:53.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Best\") and what happened (\"Investing\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
+    "For many in 2026, doing good and making money stopped looking like a trade-off."
+   ]
+  },
+  {
+   "id": "65bde10602c2",
+   "slug": "wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-65bde1",
+   "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+   "excerpt": "For many in 2026, doing good and making money stopped looking like a trade-off.",
+   "url": "https://www.optimistdaily.com/2026/12/wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-netherlands-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-30T00:00:45.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Netherlands",
+   "country": "Netherlands",
+   "lat": 52.5,
+   "lon": 5.75,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Netherlands\") and what happened (\"turns\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+    "For many in 2026, doing good and making money stopped looking like a trade-off."
+   ]
+  },
   {
    "id": "e42635425e7d",
    "slug": "how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change-e42635",
@@ -302,6 +1246,90 @@
    "captions": [
     "How romance author Kit Rocha turned a fandom into a force for change",
     "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”"
+   ]
+  },
+  {
+   "id": "f666d5e702c2",
+   "slug": "how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-f666d5",
+   "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+   "excerpt": "For many in 2026, doing good and making money stopped looking like a trade-off.",
+   "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-30T00:00:11.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"protect\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Best\") and what happened (\"paying\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+    "For many in 2026, doing good and making money stopped looking like a trade-off."
    ]
   },
   {
@@ -560,6 +1588,99 @@
    ]
   },
   {
+   "id": "3c50e9449647",
+   "slug": "new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-3c50e9",
+   "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+   "excerpt": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago.",
+   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-29T14:00:45.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Saved\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"India\") and what happened (\"Saved\")"
+    }
+   ],
+   "addedAt": "2026-12-29T17:58:37.490Z",
+   "captions": [
+    "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+    "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago."
+   ],
+   "alsoReportedBy": [
+    {
+     "source": "Só Notícia Boa",
+     "title": "Nova incubadora 96% mais barata ajuda a salvar milhares de bebês prematuros em 37 países",
+     "url": "https://www.sonoticiaboa.com.br/2026/12/30/incubadora-baixo-custo-bebes-prematuros",
+     "language": "pt"
+    }
+   ]
+  },
+  {
    "id": "6b3defd54062",
    "slug": "south-africa-and-india-launch-low-cost-near-space-access-for-african-6b3def",
    "title": "South Africa and India Launch Low-Cost Near-Space Access for African Science",
@@ -811,6 +1932,91 @@
    "captions": [
     "Police Officer Goes Above and Beyond to Help Elderly Woman With Dementia Get Her Groceries",
     "Reported by Sunny Skyz"
+   ]
+  },
+  {
+   "id": "0e10b0476d08",
+   "slug": "they-helped-save-hundreds-of-lives-on-sinking-ferry-and-were-last-to-0e10b0",
+   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+   "excerpt": "",
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-29T12:30:13.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-29, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-29"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Helped\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Philippine\") and what happened (\"Helped\")"
+    }
+   ],
+   "addedAt": "2026-12-29T17:58:37.490Z",
+   "captions": [
+    "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+    "Reported by Good News Network"
    ]
   },
   {
@@ -1242,176 +2448,6 @@
    "captions": [
     "How One Story About a Crumbling School Opened Doors to Turn 1000 More Schools Into Spaces Kids Love",
     "A District Magistrate in Bihar and several IAS officers were among those who reached out to Maitreyi Jichkar after The Better India published a story about a crumbling government school in Nagpur."
-   ]
-  },
-  {
-   "id": "3c50e9449647",
-   "slug": "new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-3c50e9",
-   "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-   "excerpt": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago.",
-   "url": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-29T14:00:45.000Z",
-   "language": "en",
-   "region": "Global",
-   "regionFrom": "source",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-29, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-29"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Saved\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"India\") and what happened (\"Saved\")"
-    }
-   ],
-   "addedAt": "2026-12-29T17:58:37.490Z",
-   "captions": [
-    "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
-    "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago."
-   ]
-  },
-  {
-   "id": "0e10b0476d08",
-   "slug": "they-helped-save-hundreds-of-lives-on-sinking-ferry-and-were-last-to-0e10b0",
-   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-   "excerpt": "",
-   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-29T12:30:13.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-29, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-29"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"Helped\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Philippine\") and what happened (\"Helped\")"
-    }
-   ],
-   "addedAt": "2026-12-29T17:58:37.490Z",
-   "captions": [
-    "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-    "Reported by Good News Network"
    ]
   },
   {
@@ -4313,6 +5349,14 @@
    "captions": [
     "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
     "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year."
+   ],
+   "alsoReportedBy": [
+    {
+     "source": "The Optimist Daily",
+     "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+     "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+     "language": "en"
+    }
    ]
   },
   {
@@ -21050,6 +22094,175 @@
   }
  ],
  "grouped": [
+  {
+   "id": "7a9d807e467e",
+   "slug": "nova-incubadora-96-mais-barata-ajuda-a-salvar-milhares-de-bebes-7a9d80",
+   "title": "Nova incubadora 96% mais barata ajuda a salvar milhares de bebês prematuros em 37 países",
+   "excerpt": "Milhares de bebês prematuros ganharam uma chance maior de sobreviver graças a uma incubadora portátil de baixo custo, desenvolvida na Espanha.",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/30/incubadora-baixo-custo-bebes-prematuros",
+   "source": "Só Notícia Boa",
+   "author": "Lorena Fassina",
+   "published": "2026-12-30T11:13:17.000Z",
+   "language": "pt",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Spain",
+   "country": "Spain",
+   "lat": 40,
+   "lon": -4,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"salvar\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Spain\") and what happened (\"ajuda\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "translation": {
+    "title": "New 96% cheaper incubator helps save thousands of premature babies in 37 countries",
+    "excerpt": "Thousands of premature babies have gained a greater chance of surviving thanks to a low-cost portable incubator developed in Spain.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "groupedInto": "3c50e9449647"
+  },
+  {
+   "id": "fe8be14ac702",
+   "slug": "yale-will-offer-free-tuition-to-families-earning-under-200-000-fe8be1",
+   "title": "Yale will offer free tuition to families earning under $200,000 starting in 2026",
+   "excerpt": "For many in 2026, doing good and making money stopped looking like a trade-off.",
+   "url": "https://www.optimistdaily.com/2026/12/yale-will-offer-free-tuition-to-families-earning-under-200000-starting-in-2026-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-30T00:00:14.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"families\") and what happened (\"will\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "groupedInto": "c529ca398c41"
+  },
   {
    "id": "5a5151c2b606",
    "slug": "three-kentucky-inmates-rush-into-burning-home-to-save-grandmother-and-5a5151",
