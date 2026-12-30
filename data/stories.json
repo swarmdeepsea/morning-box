@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:06:20.533Z",
+ "generatedAt": "2026-12-30T21:21:23.522Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 61
+   "inBox": 63
   },
   {
    "name": "The Optimist Daily",
@@ -20,9 +20,9 @@
   {
    "name": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/rss.xml",
-   "ok": true,
-   "items": 100,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ETIMEDOUT",
    "inBox": 12
   },
   {
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 7
+   "inBox": 8
   },
   {
    "name": "Mongabay Brasil",
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": true,
-   "items": 15,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 2
   },
   {
@@ -219,6 +219,267 @@
   }
  ],
  "stories": [
+  {
+   "id": "92cb23659221",
+   "slug": "moving-the-mormon-temple-and-building-a-brand-new-island-our-five-92cb23",
+   "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+   "excerpt": "",
+   "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-30T20:00:07.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "science",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"North\") and what happened (\"Moving\")"
+    }
+   ],
+   "addedAt": "2026-12-30T21:21:10.373Z",
+   "captions": [
+    "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+    "Reported by Good News Network"
+   ]
+  },
+  {
+   "id": "732fb85653ee",
+   "slug": "ave-do-canada-e-a-primeira-a-ser-declarada-extinta-em-100-anos-732fb8",
+   "title": "Ave do Canadá é a primeira a ser declarada extinta em 100 anos",
+   "excerpt": "Avistado com abundância no passado, o maçarico-esquimó (Numenius borealis) começou a apresentar declínio de sua população no início do século XX.",
+   "url": "https://conexaoplaneta.com.br/blog/ave-do-canada-e-a-primeira-a-ser-declarada-extinta-em-100-anos/",
+   "source": "Conexão Planeta",
+   "author": "Suzana Camargo",
+   "published": "2026-12-30T17:08:08.000Z",
+   "language": "pt",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Canada",
+   "country": "Canada",
+   "lat": 60,
+   "lon": -95,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"primeira\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Canada\") and what happened (\"é\")"
+    }
+   ],
+   "addedAt": "2026-12-30T21:21:10.373Z",
+   "translation": {
+    "title": "Canada's Bird is the first to be declared extinct in 100 years",
+    "excerpt": "",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Ave do Canadá é a primeira a ser declarada extinta em 100 anos",
+    "Avistado com abundância no passado, o maçarico-esquimó (Numenius borealis) começou a apresentar declínio de sua população no início do século XX."
+   ]
+  },
+  {
+   "id": "edd85450d212",
+   "slug": "rewilding-program-reintroduces-rare-caracal-wildcat-to-the-saudi-edd854",
+   "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+   "excerpt": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s.",
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-30T16:30:14.000Z",
+   "language": "en",
+   "region": "Middle East",
+   "regionFrom": "story",
+   "place": "Saudi Arabia",
+   "country": "Saudi Arabia",
+   "lat": 25,
+   "lon": 45,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Reintroduces\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Saudi Arabia\") and what happened (\"Reintroduces\")"
+    }
+   ],
+   "addedAt": "2026-12-30T21:21:10.373Z",
+   "captions": [
+    "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+    "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s."
+   ]
+  },
   {
    "id": "b05d98e3b606",
    "slug": "ladakh-photographer-captured-an-unlikely-friendship-between-two-wild-b05d98",
@@ -389,91 +650,6 @@
    ]
   },
   {
-   "id": "68ba1a9392e8",
-   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
-   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
-   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-30T12:30:15.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Missouri",
-   "country": "United States",
-   "lat": 38.4,
-   "lon": -92.5,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
-   ]
-  },
-  {
    "id": "3db576e07283",
    "slug": "petlove-lanca-musica-gratuita-para-acalmar-caes-e-gatos-durante-fogos-3db576",
    "title": "Petlove lança música gratuita para acalmar cães e gatos durante fogos do Réveillon; ouça",
@@ -553,16 +729,16 @@
     }
    ],
    "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Petlove lança música gratuita para acalmar cães e gatos durante fogos do Réveillon; ouça",
+    "Uma música gratuita foi lançada para acalmar cães e gatos que sofrem com o barulho dos fogos de artifício durante o Réveillon."
+   ],
    "translation": {
     "title": "Petlove throws free music to calm dogs and cats during the fires of the Reveillon; listen",
     "excerpt": "A free song was released to calm dogs and cats who suffer from the noise of fireworks during the Reveillon.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Petlove lança música gratuita para acalmar cães e gatos durante fogos do Réveillon; ouça",
-    "Uma música gratuita foi lançada para acalmar cães e gatos que sofrem com o barulho dos fogos de artifício durante o Réveillon."
-   ]
+   }
   },
   {
    "id": "d8b283bc2f81",
@@ -813,16 +989,16 @@
     }
    ],
    "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Aviões lançam água contra incêndios no Pará; quase 300 já foram extintos",
+    "Reforço na luta para salvar a floresta, aliviar a péssima qualidade do ar e o sofrimento dos moradores de Santarém, no Pará."
+   ],
    "translation": {
     "title": "Planes throw water against fires in Pará; almost 300 have already been extinguished",
     "excerpt": "Strengthening the struggle to save the forest, to alleviate the terrible quality of the air and the suffering of the inhabitants of Santarém, in Pará.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Aviões lançam água contra incêndios no Pará; quase 300 já foram extintos",
-    "Reforço na luta para salvar a floresta, aliviar a péssima qualidade do ar e o sofrimento dos moradores de Santarém, no Pará."
-   ]
+   }
   },
   {
    "id": "d9d77983d6dc",
@@ -1080,6 +1256,91 @@
    ]
   },
   {
+   "id": "68ba1a9392e8",
+   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
+   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-30T12:30:15.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Missouri",
+   "country": "United States",
+   "lat": 38.4,
+   "lon": -92.5,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
+   ]
+  },
+  {
    "id": "65bde10602c2",
    "slug": "wastebar-turns-cigarette-butt-waste-into-food-currency-in-the-65bde1",
    "title": "WasteBar turns cigarette butt waste into food currency in the Netherlands",
@@ -1160,6 +1421,90 @@
    "addedAt": "2026-12-30T15:06:12.206Z",
    "captions": [
     "WasteBar turns cigarette butt waste into food currency in the Netherlands",
+    "For many in 2026, doing good and making money stopped looking like a trade-off."
+   ]
+  },
+  {
+   "id": "f666d5e702c2",
+   "slug": "how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-f666d5",
+   "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
+   "excerpt": "For many in 2026, doing good and making money stopped looking like a trade-off.",
+   "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-30T00:00:11.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"protect\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Best\") and what happened (\"paying\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
     "For many in 2026, doing good and making money stopped looking like a trade-off."
    ]
   },
@@ -1246,90 +1591,6 @@
    "captions": [
     "How romance author Kit Rocha turned a fandom into a force for change",
     "“When I’m trying to assess how effective my activism is, I ask myself a simple question: What action can someone take after reading this post, and will those actions make things better or worse?”"
-   ]
-  },
-  {
-   "id": "f666d5e702c2",
-   "slug": "how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-f666d5",
-   "title": "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
-   "excerpt": "For many in 2026, doing good and making money stopped looking like a trade-off.",
-   "url": "https://www.optimistdaily.com/2026/12/how-paying-people-to-protect-a-rainforest-is-rewriting-colonial-history-on-a-tiny-african-island-2/",
-   "source": "The Optimist Daily",
-   "published": "2026-12-30T00:00:11.000Z",
-   "language": "en",
-   "region": "Africa",
-   "regionFrom": "story",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"protect\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Best\") and what happened (\"paying\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "How paying people to protect a rainforest is rewriting colonial history on a tiny African island",
-    "For many in 2026, doing good and making money stopped looking like a trade-off."
    ]
   },
   {
@@ -22174,13 +22435,13 @@
     }
    ],
    "addedAt": "2026-12-30T15:06:12.206Z",
+   "groupedInto": "3c50e9449647",
    "translation": {
     "title": "New 96% cheaper incubator helps save thousands of premature babies in 37 countries",
     "excerpt": "Thousands of premature babies have gained a greater chance of surviving thanks to a low-cost portable incubator developed in Spain.",
     "from": "pt",
     "reviewed": false
-   },
-   "groupedInto": "3c50e9449647"
+   }
   },
   {
    "id": "fe8be14ac702",

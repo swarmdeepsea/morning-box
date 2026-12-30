@@ -1,6 +1,98 @@
 {
- "generatedAt": "2026-12-30T15:06:20.533Z",
+ "generatedAt": "2026-12-30T21:21:23.522Z",
  "rejected": [
+  {
+   "id": "5a86dd2288d8",
+   "title": "2026 na vida selvagem: imagens marcantes de registros espetaculares, descobertas e nascimentos",
+   "url": "https://conexaoplaneta.com.br/blog/2026-na-vida-selvagem-imagens-marcantes-de-registros-espetaculares-descobertas-e-nascimentos/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-30T21:03:36.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "efacec7ffe24",
+   "title": "What birds teach us about Colombia’s dry forest recovery after fire",
+   "url": "https://news.mongabay.com/2026/12/what-birds-teach-us-about-colombias-dry-forest-recovery-after-fire/",
+   "source": "Mongabay",
+   "published": "2026-12-30T20:46:45.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"What\""
+    }
+   ]
+  },
+  {
+   "id": "ef37f27cf00e",
+   "title": "Senegal Validates Plans for NINKI-NANKA Earth Observation Satellite Constellation",
+   "url": "https://spaceinafrica.com/2026/12/30/senegal-validates-plans-for-ninki-nanka-earth-observation-satellite-constellation/",
+   "source": "Space in Africa",
+   "published": "2026-12-30T19:23:45.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "dde113a3750b",
+   "title": "Bosques sagrados: albergan gran biodiversidad, pero muchos se están achicando",
+   "url": "https://es.mongabay.com/short-article/2026/12/bosques-sagrados-albergan-gran-biodiversidad-muchos-estan-achicando/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-30T19:00:32.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "4f159052787f",
+   "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+   "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+   "source": "Mongabay",
+   "published": "2026-12-30T17:56:23.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"drought\""
+    }
+   ]
+  },
+  {
+   "id": "00ace01c7094",
+   "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "source": "Good News Network",
+   "published": "2026-12-30T16:46:42.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "7e5f5fcb0375",
    "title": "Açaí, cacau e floresta em pé: estudo revela benefícios do cultivo diversificado na Amazônia",
@@ -94,6 +186,24 @@
    ]
   },
   {
+   "id": "a4eb4d9f1396",
+   "title": "Convivir con el fracking en Argentina: a un año del derrame cerca del lago Mari Menuco, el gobierno de Neuquén sigue sin dar información",
+   "url": "https://es.mongabay.com/2026/12/fracking-argentina-derrame-lago-mari-menuco-gobierno-neuquen-sin-informacion/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-30T12:14:24.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"derrame\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
    "id": "caf27c0a31ef",
    "title": "Starlink Overtakes Spectranet as Nigeria’s Largest ISP",
    "url": "https://spaceinafrica.com/2026/12/30/starlink-overtakes-spectranet-as-nigerias-largest-isp/",
@@ -118,6 +228,24 @@
    "source": "Mongabay India",
    "published": "2026-12-30T11:38:43.000Z",
    "rejectedAt": "2026-12-30T06:20:08.289Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a81e29dd4bbf",
+   "title": "Orcas que devoran tiburones y pingüinos que recorren miles de kilómetros: seis sorprendentes hallazgos sobre fauna en 2026",
+   "url": "https://es.mongabay.com/2026/12/orcas-devoran-tiburones-pinguinos-recorren-miles-kilometros-seis-sorprendentes-hallazgos-fauna-2026/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-30T11:37:01.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
    "reasons": [
     {
      "rule": "good-outcome",
@@ -607,6 +735,24 @@
    "published": "2026-12-29T20:21:00.000Z",
    "rejectedAt": "2026-12-29T23:35:23.509Z",
    "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a9ee1344adc7",
+   "title": "Las mujeres que viven de las algas",
+   "url": "https://es.mongabay.com/video/2026/12/las-mujeres-que-viven-de-las-algas/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-29T19:56:29.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
@@ -1326,6 +1472,32 @@
    ]
   },
   {
+   "id": "389460ad9e3c",
+   "title": "Balance ambiental de Latinoamérica 2026: retrocesos en la protección de la naturaleza, avance del extractivismo y violencia contra defensores",
+   "url": "https://es.mongabay.com/podcast/2026/12/balance-ambiental-de-latinoamerica-2026-retrocesos-en-la-proteccion-de-la-naturaleza-avance-del-extractivismo-y-violencia-contra-defensores/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T19:43:15.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Balance ambiental\""
+    },
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"violencia\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
    "id": "6d47fcd0ee1e",
    "title": "How Rapid Response Teams are reinforcing Ebola response",
    "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response",
@@ -1354,6 +1526,24 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "2a3fbb45f0a8",
+   "title": "Amazonía sin cauce: minería, ganadería y deforestación dejaron a comunidades sin agua para beber",
+   "url": "https://es.mongabay.com/video/2026/12/amazonia-sin-cauce-mineria-ganaderia-y-deforestacion-dejaron-a-comunidades-sin-agua-para-beber/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-28T16:24:47.000Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"deforestación\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
     }
    ]
   },
@@ -7319,8 +7509,12 @@
    "url": "https://www.ukri.org/news/sir-warren-east-appointed-to-ukri-board/",
    "source": "UK Research and Innovation",
    "published": "2026-12-16T15:49:48.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "no-promo",
      "reason": "Reads like a press release, organisation news: \"appointed\""
@@ -7341,8 +7535,12 @@
    "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
    "source": "Mongabay India",
    "published": "2026-12-16T15:18:04.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-30T21:21:10.373Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-16, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
