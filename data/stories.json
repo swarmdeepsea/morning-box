@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:40:05.387Z",
+ "generatedAt": "2026-12-31T10:50:29.384Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -15,7 +15,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 15
+   "inBox": 17
   },
   {
    "name": "Good Good Good",
@@ -60,9 +60,9 @@
   {
    "name": "Rewilding Europe",
    "url": "https://rewildingeurope.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ENOTFOUND",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 1
   },
   {
@@ -151,7 +151,7 @@
    "ok": true,
    "items": 32,
    "error": null,
-   "inBox": 18
+   "inBox": 19
   },
   {
    "name": "Global Voices",
@@ -219,6 +219,91 @@
   }
  ],
  "stories": [
+  {
+   "id": "3dac794d00ad",
+   "slug": "maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-3dac79",
+   "title": "Maasai women are cleaning up a Kenyan river, but the biggest threats lie beyond their reach",
+   "excerpt": "Among the trash that Indigenous Maasai women pulled from the Sekenani River in 2020 were sacks of used diapers, abandoned clothes and, sometimes, dead dogs.",
+   "url": "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/",
+   "source": "Mongabay",
+   "author": "Lucas Kasosi",
+   "published": "2026-12-31T07:00:56.000Z",
+   "language": "en",
+   "region": "Africa",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-31, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-31"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"cleaning\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"women\") and what happened (\"cleaning\")"
+    }
+   ],
+   "addedAt": "2026-12-31T10:50:23.153Z",
+   "captions": [
+    "Maasai women are cleaning up a Kenyan river, but the biggest threats lie beyond their reach",
+    "Among the trash that Indigenous Maasai women pulled from the Sekenani River in 2020 were sacks of used diapers, abandoned clothes and, sometimes, dead dogs."
+   ]
+  },
   {
    "id": "55dfcce3df7a",
    "slug": "how-a-kutch-artisan-turned-traditional-soof-embroidery-into-a-rs-12-55dfcc",
@@ -305,6 +390,174 @@
    ]
   },
   {
+   "id": "d266043f4ef9",
+   "slug": "from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-d26604",
+   "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+   "excerpt": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
+   "url": "https://www.optimistdaily.com/2026/12/from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-reset-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-31T00:00:54.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "North Carolina",
+   "country": "United States",
+   "lat": 35.6,
+   "lon": -79.4,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-31, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-31"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"North Carolina\") and what happened (\"reset\")"
+    }
+   ],
+   "addedAt": "2026-12-31T10:50:23.153Z",
+   "captions": [
+    "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
+    "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it."
+   ]
+  },
+  {
+   "id": "2543af7b9061",
+   "slug": "scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-2543af",
+   "title": "Scotland becomes first UK nation to mandate swift bricks in all new homes",
+   "excerpt": "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it.",
+   "url": "https://www.optimistdaily.com/2026/12/scotland-becomes-first-uk-nation-to-mandate-swift-bricks-in-all-new-homes-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-31T00:00:48.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "Scotland",
+   "country": "United Kingdom",
+   "lat": 56.49,
+   "lon": -4.2,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-31, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-31"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Scotland\") and what happened (\"becomes\")"
+    }
+   ],
+   "addedAt": "2026-12-31T10:50:23.153Z",
+   "captions": [
+    "Scotland becomes first UK nation to mandate swift bricks in all new homes",
+    "Around the world, 2026 was a year when people pushed hard for change and, in many places, got it."
+   ]
+  },
+  {
    "id": "e08b5e42499a",
    "slug": "nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-e08b5e",
    "title": "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
@@ -384,17 +637,17 @@
     }
    ],
    "addedAt": "2026-12-31T02:39:58.875Z",
+   "captions": [
+    "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
+    "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira.",
+    "Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca."
+   ],
    "translation": {
     "title": "New species of ephemeral of the Serra da Canastra is named after Milton Nascimento",
     "excerpt": "A beautiful tribute was made by mining researchers to one of the greatest artists of Brazilian culture. A new species of ephemeral was named after the scientist Massartella bituca.",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
-    "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira.",
-    "Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca."
-   ]
+   }
   },
   {
    "id": "92cb23659221",
@@ -1002,6 +1255,91 @@
    ]
   },
   {
+   "id": "68ba1a9392e8",
+   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
+   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-30T12:30:15.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Missouri",
+   "country": "United States",
+   "lat": 38.4,
+   "lon": -92.5,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
+   ]
+  },
+  {
    "id": "ed8ba63af644",
    "slug": "a-family-game-opens-a-window-onto-tabascos-inland-mangroves-ed8ba6",
    "title": "A Family Game Opens a Window onto Tabasco’s Inland Mangroves",
@@ -1178,176 +1516,6 @@
    }
   },
   {
-   "id": "a1b5f3afd9f9",
-   "slug": "koala-food-trees-will-soon-be-grown-by-carers-who-drive-hundreds-of-a1b5f3",
-   "title": "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
-   "excerpt": "",
-   "url": "https://happyeconews.com/koala-food-trees/",
-   "source": "Happy Eco News",
-   "author": "Mariz Guiniawan",
-   "published": "2026-12-30T07:00:00.000Z",
-   "language": "en",
-   "region": "Oceania",
-   "regionFrom": "story",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Mosswood\") and what happened (\"Will\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
-    "Reported by Happy Eco News"
-   ]
-  },
-  {
-   "id": "68ba1a9392e8",
-   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
-   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
-   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-30T12:30:15.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Missouri",
-   "country": "United States",
-   "lat": 38.4,
-   "lon": -92.5,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
-   ]
-  },
-  {
    "id": "d9d77983d6dc",
    "slug": "varanasi-gardener-shows-how-to-grow-spinach-coriander-at-home-with-rs-d9d779",
    "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
@@ -1431,6 +1599,91 @@
     "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
     "You do not need a large garden or a backyard to grow your own vegetables.",
     "Even a few containers on a balcony or windowsill can give you a consistent supply of fresh greens."
+   ]
+  },
+  {
+   "id": "a1b5f3afd9f9",
+   "slug": "koala-food-trees-will-soon-be-grown-by-carers-who-drive-hundreds-of-a1b5f3",
+   "title": "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
+   "excerpt": "",
+   "url": "https://happyeconews.com/koala-food-trees/",
+   "source": "Happy Eco News",
+   "author": "Mariz Guiniawan",
+   "published": "2026-12-30T07:00:00.000Z",
+   "language": "en",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mosswood\") and what happened (\"Will\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
+    "Reported by Happy Eco News"
    ]
   },
   {

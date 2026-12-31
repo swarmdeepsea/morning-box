@@ -1,6 +1,290 @@
 {
- "generatedAt": "2026-12-31T02:40:05.387Z",
+ "generatedAt": "2026-12-31T10:50:29.384Z",
  "rejected": [
+  {
+   "id": "7bc5863735ab",
+   "title": "Between mineral riches and denied rights, Adivasis protest",
+   "url": "https://india.mongabay.com/2026/12/between-mineral-riches-and-denied-rights-adivasis-protest/",
+   "source": "Mongabay India",
+   "published": "2026-12-31T12:07:06.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"protest\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6fe78a64e41a",
+   "title": "A new jungle cat captured on camera spotlights melanism in wildcats",
+   "url": "https://india.mongabay.com/2026/12/a-new-jungle-cat-captured-on-camera-spotlights-melanism-in-wildcats/",
+   "source": "Mongabay India",
+   "published": "2026-12-31T11:08:28.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "00d1e76d1a89",
+   "title": "15 Nature Experiences Across 5 Cities to Make Your First Weekend of 2027 Special",
+   "url": "https://thebetterindia.com/conservation/nature/new-year-2027-nature-experiences-india-12970374",
+   "source": "The Better India",
+   "published": "2026-12-31T10:41:50.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"Your\""
+    }
+   ]
+  },
+  {
+   "id": "507c764a6f5c",
+   "title": "La estrategia de Dominga: financiar organizaciones que marchan a favor del proyecto minero",
+   "url": "https://es.mongabay.com/video/2026/12/la-estrategia-de-dominga-financiar-organizaciones-que-marchan-a-favor-del-proyecto-minero/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-31T10:22:22.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "3c57e16c0fc4",
+   "title": "How Bar-Headed Geese Fly Over the Himalayas With So Little Oxygen",
+   "url": "https://thebetterindia.com/wildlife/bar-headed-goose-himalayan-migration-india-12967631",
+   "source": "The Better India",
+   "published": "2026-12-31T10:12:45.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "f3ddc926a6f1",
+   "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
+   "url": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
+   "source": "Mongabay",
+   "published": "2026-12-31T09:23:05.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "33034414c57c",
+   "title": "The Year in Cheer",
+   "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+   "source": "Reasons to be Cheerful",
+   "published": "2026-12-31T08:00:58.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "333225015bd2",
+   "title": "Good News in History, December 31",
+   "url": "https://www.goodnewsnetwork.org/events061231/",
+   "source": "Good News Network",
+   "published": "2026-12-31T08:00:00.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "dd3e2f3d1855",
+   "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
+   "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
+   "source": "Mongabay",
+   "published": "2026-12-31T07:46:24.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"extinct\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2d15f890a5a4",
+   "title": "Show de Roger Waters será transmitido pela TV Brasil; cantor já chegou ao país",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/31/show-roger-waters-tv-brasil",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-31T07:22:52.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "8e4a401b5d37",
+   "title": "The local costs of mining in 2026",
+   "url": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-31T07:06:58.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "fd7a10296e26",
+   "title": "Bamboo as a Low-Carbon Transportation Fuel Offers a Cleaner, Affordable Option",
+   "url": "https://happyeconews.com/bamboo-as-a-low-carbon-transportation-fuel/",
+   "source": "Happy Eco News",
+   "published": "2026-12-31T07:00:00.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "db6114fd9af1",
+   "title": "He’s 100 & Still Practising Law: Meet the Guinness World Record Holder With a Rare Honour",
+   "url": "https://thebetterindia.com/senior-citizens/pbalasubramanian-menon-100-year-old-lawyer-guinness-record-12965106",
+   "source": "The Better India",
+   "published": "2026-12-31T06:30:38.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "f5b6a67cafc5",
+   "title": "An uneasy calm inside the Cuban city of Matanzas after US attack",
+   "url": "https://globalvoices.org/2026/12/31/an-uneasy-calm-inside-the-cuban-city-of-matanzas-after-us-attack/",
+   "source": "Global Voices",
+   "published": "2026-12-31T06:09:33.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"attack\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"inside the\""
+    }
+   ]
+  },
+  {
+   "id": "06b92dea6a33",
+   "title": "Satellites are getting better at telling forests from plantations",
+   "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
+   "source": "Mongabay",
+   "published": "2026-12-31T05:54:35.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "fa57800db43c",
+   "title": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
+   "url": "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/",
+   "source": "Mongabay",
+   "published": "2026-12-31T05:37:52.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "e584e6df27fe",
+   "title": "The year in insects: New species described and emerging conservation challenges",
+   "url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+   "source": "Mongabay",
+   "published": "2026-12-31T04:29:16.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "fd828ebe59d4",
+   "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+   "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+   "source": "Mongabay",
+   "published": "2026-12-31T03:00:21.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
   {
    "id": "1ef41dc2580c",
    "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
@@ -26,6 +310,52 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6352fbf14823",
+   "title": "Period tax scrapped in Pakistan: what the ruling means for women",
+   "url": "https://www.optimistdaily.com/2026/12/period-tax-scrapped-in-pakistan-what-the-ruling-means-for-women-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-31T00:00:43.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "79229c2ea757",
+   "title": "Baltimore reimagines what 911 can do, with $400 million to back it up",
+   "url": "https://www.optimistdaily.com/2026/12/baltimore-reimagines-what-911-can-do-with-400-million-to-back-it-up-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-31T00:00:34.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "63e541dbe3c2",
+   "title": "Climate attribution science just changed the rules for fossil fuel lawsuits",
+   "url": "https://www.optimistdaily.com/2026/12/climate-attribution-science-just-changed-the-rules-for-fossil-fuel-lawsuits-2/",
+   "source": "The Optimist Daily",
+   "published": "2026-12-31T00:00:18.000Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"lawsuits\""
     },
     {
      "rule": "concrete",
@@ -1367,15 +1697,15 @@
   },
   {
    "id": "5ee3ff67a5a7",
-   "title": "A Sky of Orange, Pink and Purple: Discover Mussoorie’s Rare Winterline",
+   "title": "Have You Seen the Rare Winter Sunset That Makes Mussoorie Look Like the Swiss Alps?",
    "url": "https://thebetterindia.com/culture/winterline-phenomenon-sunsets-travel-mussoorie-india-12959625",
    "source": "The Better India",
    "published": "2026-12-29T08:16:49.000Z",
-   "rejectedAt": "2026-12-29T09:31:51.658Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
    "reasons": [
     {
      "rule": "concrete",
-     "reason": "Does not name who did it or where"
+     "reason": "Question, not a specific event: \"?\""
     }
    ]
   },
@@ -7391,8 +7721,12 @@
    "url": "https://nigeriahealthwatch.com/articles/thought-leadership/curated-conversations-oby-ezekwesili-on-why-health-must-be-part-of-nigerias-2027-elections-agenda/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-17T10:24:40.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"Must\""
@@ -7423,8 +7757,12 @@
    "url": "https://brasil.mongabay.com/2026/12/declinio-da-pesca-ornamental-expoe-disputa-pelos-igarapes-do-rio-negro/",
    "source": "Mongabay Brasil",
    "published": "2026-12-17T09:00:38.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"Declínio\""
@@ -7441,8 +7779,12 @@
    "url": "https://rewildingeurope.com/news/a-new-school-for-a-wilder-europe/",
    "source": "Rewilding Europe",
    "published": "2026-12-17T09:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
@@ -7455,8 +7797,12 @@
    "url": "https://reasonstobecheerful.world/finally-learning-to-listen-to-nature-soundscapes/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-17T08:00:32.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Talks to the reader, not a specific event: \"We’re\""
@@ -7529,8 +7875,12 @@
    "url": "https://www.asianscientist.com/2026/12/general/yeast-and-light-offer-a-new-route-to-hydrogen-storage/",
    "source": "Asian Scientist",
    "published": "2026-12-17T02:52:38.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T10:50:23.153Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Does not name who did it or where"
