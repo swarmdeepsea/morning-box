@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:21:23.522Z",
+ "generatedAt": "2026-12-31T02:40:05.387Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -20,9 +20,9 @@
   {
    "name": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/rss.xml",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 100,
+   "error": null,
    "inBox": 12
   },
   {
@@ -60,9 +60,9 @@
   {
    "name": "Rewilding Europe",
    "url": "https://rewildingeurope.com/feed/",
-   "ok": true,
-   "items": 10,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "ENOTFOUND",
    "inBox": 1
   },
   {
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 40
+   "inBox": 41
   },
   {
    "name": "Village Square",
@@ -127,7 +127,7 @@
    "ok": true,
    "items": 10,
    "error": null,
-   "inBox": 8
+   "inBox": 9
   },
   {
    "name": "Mongabay Brasil",
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "Timed out after 10 s",
+   "ok": true,
+   "items": 15,
+   "error": null,
    "inBox": 2
   },
   {
@@ -219,6 +219,183 @@
   }
  ],
  "stories": [
+  {
+   "id": "55dfcce3df7a",
+   "slug": "how-a-kutch-artisan-turned-traditional-soof-embroidery-into-a-rs-12-55dfcc",
+   "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+   "excerpt": "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar’s education came to an abrupt end after Class 7.",
+   "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
+   "source": "The Better India",
+   "author": "Partho Burman",
+   "published": "2026-12-31T02:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Gujarat",
+   "country": "India",
+   "lat": 22.26,
+   "lon": 71.19,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-31, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-31"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Gujarat\") and what happened (\"Turned\")"
+    }
+   ],
+   "addedAt": "2026-12-31T02:39:58.875Z",
+   "captions": [
+    "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+    "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar’s education came to an abrupt end after Class 7."
+   ]
+  },
+  {
+   "id": "e08b5e42499a",
+   "slug": "nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-e08b5e",
+   "title": "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
+   "excerpt": "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira. Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca.",
+   "url": "https://conexaoplaneta.com.br/blog/nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-homenagem-a-milton-nascimento/",
+   "source": "Conexão Planeta",
+   "author": "Suzana Camargo",
+   "published": "2026-12-30T22:24:40.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-31 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Nova espécie\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Massartella\") and what happened (\"é\")"
+    }
+   ],
+   "addedAt": "2026-12-31T02:39:58.875Z",
+   "translation": {
+    "title": "New species of ephemeral of the Serra da Canastra is named after Milton Nascimento",
+    "excerpt": "A beautiful tribute was made by mining researchers to one of the greatest artists of Brazilian culture. A new species of ephemeral was named after the scientist Massartella bituca.",
+    "from": "pt",
+    "reviewed": false
+   },
+   "captions": [
+    "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
+    "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira.",
+    "Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca."
+   ]
+  },
   {
    "id": "92cb23659221",
    "slug": "moving-the-mormon-temple-and-building-a-brand-new-island-our-five-92cb23",
@@ -384,16 +561,16 @@
     }
    ],
    "addedAt": "2026-12-30T21:21:10.373Z",
+   "captions": [
+    "Ave do Canadá é a primeira a ser declarada extinta em 100 anos",
+    "Avistado com abundância no passado, o maçarico-esquimó (Numenius borealis) começou a apresentar declínio de sua população no início do século XX."
+   ],
    "translation": {
     "title": "Canada's Bird is the first to be declared extinct in 100 years",
     "excerpt": "",
     "from": "pt",
     "reviewed": false
-   },
-   "captions": [
-    "Ave do Canadá é a primeira a ser declarada extinta em 100 anos",
-    "Avistado com abundância no passado, o maçarico-esquimó (Numenius borealis) começou a apresentar declínio de sua população no início do século XX."
-   ]
+   }
   },
   {
    "id": "edd85450d212",
@@ -1001,6 +1178,176 @@
    }
   },
   {
+   "id": "a1b5f3afd9f9",
+   "slug": "koala-food-trees-will-soon-be-grown-by-carers-who-drive-hundreds-of-a1b5f3",
+   "title": "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
+   "excerpt": "",
+   "url": "https://happyeconews.com/koala-food-trees/",
+   "source": "Happy Eco News",
+   "author": "Mariz Guiniawan",
+   "published": "2026-12-30T07:00:00.000Z",
+   "language": "en",
+   "region": "Oceania",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Mosswood\") and what happened (\"Will\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
+    "Reported by Happy Eco News"
+   ]
+  },
+  {
+   "id": "68ba1a9392e8",
+   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
+   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2026-12-30T12:30:15.000Z",
+   "language": "en",
+   "region": "North America",
+   "regionFrom": "story",
+   "place": "Missouri",
+   "country": "United States",
+   "lat": 38.4,
+   "lon": -92.5,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
+   ]
+  },
+  {
    "id": "d9d77983d6dc",
    "slug": "varanasi-gardener-shows-how-to-grow-spinach-coriander-at-home-with-rs-d9d779",
    "title": "Varanasi Gardener Shows How To Grow Spinach & Coriander at Home With Rs 10 Seeds & a Few Pots",
@@ -1087,91 +1434,6 @@
    ]
   },
   {
-   "id": "a1b5f3afd9f9",
-   "slug": "koala-food-trees-will-soon-be-grown-by-carers-who-drive-hundreds-of-a1b5f3",
-   "title": "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
-   "excerpt": "",
-   "url": "https://happyeconews.com/koala-food-trees/",
-   "source": "Happy Eco News",
-   "author": "Mariz Guiniawan",
-   "published": "2026-12-30T07:00:00.000Z",
-   "language": "en",
-   "region": "Oceania",
-   "regionFrom": "story",
-   "place": null,
-   "country": null,
-   "lat": null,
-   "lon": null,
-   "topic": "nature",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Mosswood\") and what happened (\"Will\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "Koala Food Trees Will Soon Be Grown by Carers Who Drive Hundreds of Kilometers for Leaves",
-    "Reported by Happy Eco News"
-   ]
-  },
-  {
    "id": "6b3b6e620772",
    "slug": "investing-in-planetary-health-could-unlock-20-trillion-a-year-by-2070-6b3b6e",
    "title": "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
@@ -1253,91 +1515,6 @@
    "captions": [
     "Investing in planetary health could unlock $20 trillion a year by 2070, says UN report",
     "For many in 2026, doing good and making money stopped looking like a trade-off."
-   ]
-  },
-  {
-   "id": "68ba1a9392e8",
-   "slug": "food-drive-started-at-abandoned-port-a-potty-celebrates-ten-years-of-68ba1a",
-   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-   "excerpt": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need.",
-   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2026-12-30T12:30:15.000Z",
-   "language": "en",
-   "region": "North America",
-   "regionFrom": "story",
-   "place": "Missouri",
-   "country": "United States",
-   "lat": 38.4,
-   "lon": -92.5,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Missouri\") and what happened (\"Drive\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-    "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
    ]
   },
   {

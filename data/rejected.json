@@ -1,6 +1,132 @@
 {
- "generatedAt": "2026-12-30T21:21:23.522Z",
+ "generatedAt": "2026-12-31T02:40:05.387Z",
  "rejected": [
+  {
+   "id": "1ef41dc2580c",
+   "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+   "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+   "source": "Mongabay",
+   "published": "2026-12-31T01:30:52.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "e885c3791a1c",
+   "title": "Apesar de grande mobilização por Marina Silva, Lula escolhe Jorge Viana para o Meio Ambiente",
+   "url": "https://conexaoplaneta.com.br/blog/apesar-de-grande-mobilizacao-por-marina-silva-lula-escolhe-jorge-viana-para-o-meio-ambiente/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-31T01:14:21.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "ad4970a64d9b",
+   "title": "Instead of fireworks, ‘sensory-friendly’ New Year’s celebrations offer bubble drops and hand-tossed confetti",
+   "url": "https://www.goodgoodgood.co/articles/new-years-eve-autism-certified",
+   "source": "Good Good Good",
+   "published": "2026-12-30T22:46:00.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Does not name who did it or where"
+    }
+   ]
+  },
+  {
+   "id": "849c905b08f7",
+   "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+   "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-30T22:00:18.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"crises\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "a76488d95fa1",
+   "title": "Top 10 Editor’s picks of the Mongabay Newscast for 2026",
+   "url": "https://news.mongabay.com/2026/12/top-10-editors-picks-of-the-mongabay-newscast-for-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-30T21:56:33.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"Top 10\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "3c7ecbce9b14",
+   "title": "La protección de los océanos avanzó en 2026, pero la meta «30×30» sigue lejos, dicen expertos",
+   "url": "https://es.mongabay.com/short-article/2026/12/proteccion-oceanos-avanzo-2026-meta-30x30-sigue-lejos/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-30T21:43:47.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6010153ef4db",
+   "title": "Falan: un destino natural con dos ranas endémicas ahora es codiciado por la minería de plata en Colombia",
+   "url": "https://es.mongabay.com/2026/12/falan-destino-natural-ranas-endemicas-mineria-plata-colombia/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-30T21:40:43.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "5a86dd2288d8",
    "title": "2026 na vida selvagem: imagens marcantes de registros espetaculares, descobertas e nascimentos",
@@ -26,6 +152,20 @@
     {
      "rule": "concrete",
      "reason": "Explainer or question, not a specific event: \"What\""
+    }
+   ]
+  },
+  {
+   "id": "7b30c38f1b42",
+   "title": "A community fighting over lithium mining in Portugal is using social media to gain new allies",
+   "url": "https://globalvoices.org/2026/12/30/a-community-fighting-over-lithium-mining-in-portugal-is-using-social-media-to-gain-new-allies/",
+   "source": "Global Voices",
+   "published": "2026-12-30T20:13:00.000Z",
+   "rejectedAt": "2026-12-31T02:39:58.875Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
     }
    ]
   },
