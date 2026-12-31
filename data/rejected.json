@@ -1,6 +1,102 @@
 {
- "generatedAt": "2026-12-31T10:50:29.384Z",
+ "generatedAt": "2026-12-31T18:43:28.810Z",
  "rejected": [
+  {
+   "id": "d8e53d9c9c0b",
+   "title": "10 videos para entender qué pasó con el medioambiente en Latinoamérica en 2026: El Niño, tiburones, megaproyectos y más",
+   "url": "https://es.mongabay.com/2026/12/10-videos-entender-medioambiente-latinoamerica-2026/",
+   "source": "Mongabay Latam",
+   "published": "2026-12-31T15:59:14.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "c3774b73c86a",
+   "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+   "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+   "source": "Mongabay",
+   "published": "2026-12-31T15:54:23.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"conflict\""
+    }
+   ]
+  },
+  {
+   "id": "a593d2fd9a00",
+   "title": "“Não posso concordar com a explicação do Presidente Lula de que estou cansada”, rebate Marina Silva",
+   "url": "https://conexaoplaneta.com.br/blog/nao-posso-concordar-com-a-explicacao-do-presidente-lula-de-que-estou-cansada-rebate-marina-silva/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-31T15:11:38.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "b5795ddd775c",
+   "title": "The Capital Paradox: Southern Africa Finances Half Its NewSpace Domestically. Eastern Africa Finances just 3%",
+   "url": "https://spaceinafrica.com/2026/12/31/the-capital-paradox-southern-africa-finances-half-its-newspace-domestically-eastern-africa-finances-just-3/",
+   "source": "Space in Africa",
+   "published": "2026-12-31T15:08:43.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "6e55d38858ce",
+   "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+   "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+   "source": "Good News Network",
+   "published": "2026-12-31T14:00:15.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"Analysis\""
+    }
+   ]
+  },
+  {
+   "id": "bac86e15fd10",
+   "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+   "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+   "source": "Mongabay",
+   "published": "2026-12-31T12:28:31.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
   {
    "id": "7bc5863735ab",
    "title": "Between mineral riches and denied rights, Adivasis protest",
@@ -12,6 +108,38 @@
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"protest\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "f193b9fb494f",
+   "title": "This Himachal Dad’s Chat With His Son About Women’s Clothes Is the Talk Every Boy Needs",
+   "url": "https://thebetterindia.com/parenting/dad-son-discussion-about-women-awkward-questions-from-parents-content-creator-anuj-paul-12968490",
+   "source": "The Better India",
+   "published": "2026-12-31T11:30:38.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "c5dcb18cfd18",
+   "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
+   "url": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
+   "source": "Mongabay",
+   "published": "2026-12-31T11:23:42.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"at risk\""
     },
     {
      "rule": "concrete",
@@ -118,6 +246,24 @@
     {
      "rule": "no-roundup",
      "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "4bb79e405f09",
+   "title": "Feliz Ano Novo 2027: 20 mensagens de esperança e amor para compartilhar",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/31/feliz-ano-novo-2027-mensagens",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-31T07:54:04.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
     },
     {
      "rule": "concrete",
@@ -7465,8 +7611,12 @@
    "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project",
    "source": "Good Good Good",
    "published": "2026-12-17T18:07:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Advice, opinion or background, not a specific event: \"step-by-step\""
@@ -7511,8 +7661,12 @@
    "url": "https://india.mongabay.com/short-article/2026/12/dozens-of-workers-die-in-west-bengal-coal-mine-explosion/",
    "source": "Mongabay India",
    "published": "2026-12-17T16:17:59.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "no-harm",
      "reason": "Looks to be mainly about death, war, crime or abuse: \"die\""
@@ -7615,8 +7769,12 @@
    "url": "https://india.mongabay.com/2026/12/not-in-my-backyard-say-maharashtra-villagers-to-chemical-plant/",
    "source": "Mongabay India",
    "published": "2026-12-17T13:18:09.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"Not in my backyard\""
@@ -8424,6 +8582,28 @@
    ]
   },
   {
+   "id": "43bb01eb0cec",
+   "title": "Salário mínimo de 2027 deve subir para R$ 1.743; veja quando receber",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/15/salario-minimo-2027-novo-valor-pagamento",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-15T09:42:04.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-15, more than 14 days before it was checked"
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"deve\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
    "id": "011eae984339",
    "title": "Morning, Afternoon or Evening: When Should You Go for a Walk to Avoid Peak Air Pollution This Winter?",
    "url": "https://thebetterindia.com/health-care/best-time-walk-winter-air-pollution-aqi-12911199",
@@ -8724,6 +8904,28 @@
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "85a2f186d56f",
+   "title": "CNH em 2027: veja como tirar habilitação mais barata e renovar a carteira",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/14/cnh-2027-habilitacao-mais-barata-renovacao",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-14T09:07:40.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-14, more than 14 days before it was checked"
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Advice, opinion or background, not a specific event: \"veja como\""
     }
    ]
   },
@@ -9183,6 +9385,32 @@
    "published": "2026-12-11T11:38:57.000Z",
    "rejectedAt": "2026-12-22T14:31:45.898Z",
    "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "1f4c7c87ad54",
+   "title": "Previsões para 2027: astrologia, numerologia e horóscopo chinês dizem que será um ano melhor",
+   "url": "https://www.sonoticiaboa.com.br/2026/12/11/previsoes-2027-astrologia-numerologia-horoscopo-chines",
+   "source": "Só Notícia Boa",
+   "published": "2026-12-11T10:39:35.000Z",
+   "rejectedAt": "2026-12-31T18:43:14.848Z",
+   "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-11, more than 14 days before it was checked"
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Horoscope: \"astrologia\""
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
