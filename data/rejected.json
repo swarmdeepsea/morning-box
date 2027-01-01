@@ -1,6 +1,46 @@
 {
- "generatedAt": "2027-01-01T16:44:56.375Z",
+ "generatedAt": "2027-01-01T22:44:35.538Z",
  "rejected": [
+  {
+   "id": "b9aba10a9f04",
+   "title": "South African journalist Paula Slier discusses gender-based harassment and online abuse",
+   "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse/",
+   "source": "Global Voices",
+   "published": "2027-01-01T20:51:15.000Z",
+   "rejectedAt": "2027-01-01T22:44:29.541Z",
+   "reasons": [
+    {
+     "rule": "no-harm",
+     "reason": "Looks to be mainly about death, war, crime or abuse: \"harassment\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "16af1ce63252",
+   "title": "Quem ganhou a Mega da Virada: aposta de R$ 6 em Maceió leva R$ 129 milhões; veja quanto rende",
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/quem-ganhou-mega-da-virada-maceio",
+   "source": "Só Notícia Boa",
+   "published": "2027-01-01T13:47:30.000Z",
+   "rejectedAt": "2027-01-01T22:44:29.541Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"Mega da Virada\""
+    }
+   ]
+  },
   {
    "id": "69898c893a87",
    "title": "Feriados de 2027: teremos até 6 feriadões para viajar, passear e descansar; planeje suas folgas",
@@ -7093,8 +7133,12 @@
    "url": "https://www.goodgoodgood.co/articles/estrangement-chosen-family-guest-essay",
    "source": "Good Good Good",
    "published": "2026-12-18T21:26:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T22:44:29.541Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"

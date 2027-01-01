@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T16:44:56.375Z",
+ "generatedAt": "2027-01-01T22:44:35.538Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -7,7 +7,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 68
+   "inBox": 70
   },
   {
    "name": "The Optimist Daily",
@@ -23,7 +23,7 @@
    "ok": true,
    "items": 100,
    "error": null,
-   "inBox": 12
+   "inBox": 13
   },
   {
    "name": "Nice News",
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "Timed out after 10 s",
+   "ok": true,
+   "items": 15,
+   "error": null,
    "inBox": 2
   },
   {
@@ -219,6 +219,175 @@
   }
  ],
  "stories": [
+  {
+   "id": "aed6647410f3",
+   "slug": "these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-aed664",
+   "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+   "excerpt": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year.",
+   "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2027-01-01T19:30:23.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "England",
+   "country": "United Kingdom",
+   "lat": 52.36,
+   "lon": -1.17,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2027-01-01, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2027-01-01"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"England\") and what happened (\"Breeding\")"
+    }
+   ],
+   "addedAt": "2027-01-01T22:44:29.541Z",
+   "captions": [
+    "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+    "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year."
+   ]
+  },
+  {
+   "id": "494b2a5cd855",
+   "slug": "gofundme-released-its-year-in-help-report-celebrating-84-million-494b2a",
+   "title": "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+   "excerpt": "The report comes a few months after GoFundMe celebrated $50 billion raised for individuals and nonprofits.",
+   "url": "https://www.goodgoodgood.co/articles/gofundme-fundraisers-year-end-report-2026",
+   "source": "Good Good Good",
+   "published": "2027-01-01T19:25:00.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2027-01-01, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2027-01-01"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Help\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"GoFundMe\") and what happened (\"released\")"
+    }
+   ],
+   "addedAt": "2027-01-01T22:44:29.541Z",
+   "captions": [
+    "GoFundMe released its ‘Year in Help’ report, celebrating 84 million donations to people and nonprofits",
+    "The report comes a few months after GoFundMe celebrated $50 billion raised for individuals and nonprofits."
+   ]
+  },
   {
    "id": "52cdad422d4c",
    "slug": "gauraka-model-clinic-renovation-restores-community-confidence-52cdad",
@@ -555,91 +724,6 @@
    "captions": [
     "Turning Rs 45000 Into Rs 3 Crore: How 2 Friends Are Using Bamboo to Fight Plastic Waste",
     "Five years ago, Bamboo Anna was little more than an idea shared by two friends in Banswara, Rajasthan."
-   ]
-  },
-  {
-   "id": "509f9c558b82",
-   "slug": "middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-509f9c",
-   "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
-   "excerpt": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall.",
-   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-   "source": "Good News Network",
-   "author": "Andy Corbley",
-   "published": "2027-01-01T12:00:17.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "England",
-   "country": "United Kingdom",
-   "lat": 52.36,
-   "lon": -1.17,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2027-01-01, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2027-01-01"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"England\") and what happened (\"Completes\")"
-    }
-   ],
-   "addedAt": "2027-01-01T16:44:42.854Z",
-   "captions": [
-    "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
-    "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall."
    ]
   },
   {
@@ -1151,34 +1235,34 @@
    ]
   },
   {
-   "id": "e08b5e42499a",
-   "slug": "nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-e08b5e",
-   "title": "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
-   "excerpt": "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira. Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca.",
-   "url": "https://conexaoplaneta.com.br/blog/nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-homenagem-a-milton-nascimento/",
-   "source": "Conexão Planeta",
-   "author": "Suzana Camargo",
-   "published": "2026-12-30T22:24:40.000Z",
-   "language": "pt",
-   "region": "Latin America",
+   "id": "87232373174d",
+   "slug": "evanescence-raises-more-than-500-000-for-charity-with-its-2026-tour-872323",
+   "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+   "excerpt": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies.",
+   "url": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+   "source": "Good News Network",
+   "author": "Daniel Kuhn",
+   "published": "2027-01-01T17:30:40.000Z",
+   "language": "en",
+   "region": "Global",
    "regionFrom": "source",
    "place": null,
    "country": null,
    "lat": null,
    "lon": null,
-   "topic": "nature",
+   "topic": "kindness",
    "checks": [
     {
      "rule": "fresh",
      "label": "Recent",
      "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
+     "reason": "Published 2027-01-01, within 14 days of being picked"
     },
     {
      "rule": "source-link",
      "label": "Source page opens",
      "pass": true,
-     "reason": "Source site answered on 2026-12-31 but blocks automated checks (HTTP 403)"
+     "reason": "Source page opened (HTTP 200) on 2027-01-01"
     },
     {
      "rule": "not-duplicate",
@@ -1220,27 +1304,105 @@
      "rule": "good-outcome",
      "label": "Something went right",
      "pass": true,
-     "reason": "Headline shows something going right: \"Nova espécie\""
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
     },
     {
      "rule": "concrete",
      "label": "A real event",
      "pass": true,
-     "reason": "Names who or where (\"Massartella\") and what happened (\"é\")"
+     "reason": "Names who or where (\"Charity\") and what happened (\"Raises\")"
     }
    ],
-   "addedAt": "2026-12-31T02:39:58.875Z",
+   "addedAt": "2027-01-01T22:44:29.541Z",
    "captions": [
-    "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
-    "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira.",
-    "Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca."
+    "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+    "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies."
+   ]
+  },
+  {
+   "id": "509f9c558b82",
+   "slug": "middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-509f9c",
+   "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+   "excerpt": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall.",
+   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+   "source": "Good News Network",
+   "author": "Andy Corbley",
+   "published": "2027-01-01T12:00:17.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "England",
+   "country": "United Kingdom",
+   "lat": 52.36,
+   "lon": -1.17,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2027-01-01, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2027-01-01"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"England\") and what happened (\"Completes\")"
+    }
    ],
-   "translation": {
-    "title": "New species of ephemeral of the Serra da Canastra is named after Milton Nascimento",
-    "excerpt": "A beautiful tribute was made by mining researchers to one of the greatest artists of Brazilian culture. A new species of ephemeral was named after the scientist Massartella bituca.",
-    "from": "pt",
-    "reviewed": false
-   }
+   "addedAt": "2027-01-01T16:44:42.854Z",
+   "captions": [
+    "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+    "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall."
+   ]
   },
   {
    "id": "6cc84fd94c07",
@@ -1496,6 +1658,98 @@
     "The Year People Showed Up: 10 Stories of Kindness From 2026",
     "In 2026, people showed up for others in a packed convention center, on a snowy highway and outside prison gates."
    ]
+  },
+  {
+   "id": "e08b5e42499a",
+   "slug": "nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-e08b5e",
+   "title": "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
+   "excerpt": "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira. Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca.",
+   "url": "https://conexaoplaneta.com.br/blog/nova-especie-de-efemera-da-serra-da-canastra-e-batizada-de-bituca-em-homenagem-a-milton-nascimento/",
+   "source": "Conexão Planeta",
+   "author": "Suzana Camargo",
+   "published": "2026-12-30T22:24:40.000Z",
+   "language": "pt",
+   "region": "Latin America",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "nature",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source site answered on 2026-12-31 but blocks automated checks (HTTP 403)"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Nova espécie\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Massartella\") and what happened (\"é\")"
+    }
+   ],
+   "addedAt": "2026-12-31T02:39:58.875Z",
+   "captions": [
+    "Nova espécie de efêmera da Serra da Canastra é batizada de “bituca”, em homenagem a Milton Nascimento",
+    "Uma homenagem linda foi feita por pesquisadores mineiros para um dos maiores artistas da cultura brasileira.",
+    "Uma nova espécie de efêmera foi batizada com o nome científico de Massartella bituca."
+   ],
+   "translation": {
+    "title": "New species of ephemeral of the Serra da Canastra is named after Milton Nascimento",
+    "excerpt": "A beautiful tribute was made by mining researchers to one of the greatest artists of Brazilian culture. A new species of ephemeral was named after the scientist Massartella bituca.",
+    "from": "pt",
+    "reviewed": false
+   }
   },
   {
    "id": "92cb23659221",
