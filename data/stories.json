@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:32:05.761Z",
+ "generatedAt": "2027-01-01T08:15:45.470Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -20,9 +20,9 @@
   {
    "name": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/rss.xml",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 100,
+   "error": null,
    "inBox": 12
   },
   {
@@ -47,7 +47,7 @@
    "ok": true,
    "items": 20,
    "error": null,
-   "inBox": 19
+   "inBox": 20
   },
   {
    "name": "Reasons to be Cheerful",
@@ -219,6 +219,91 @@
   }
  ],
  "stories": [
+  {
+   "id": "98ae46a7b602",
+   "slug": "progress-at-cop31-despite-no-deal-from-methane-cuts-to-cooler-cities-98ae46",
+   "title": "Progress at COP31 Despite No Deal: From Methane Cuts to Cooler Cities",
+   "excerpt": "COP31 in Antalya ended without a final agreement, but progress at COP31 includes over US$480 million for methane, a cooling roadmap, and a pledge on energy-efficient buildings.",
+   "url": "https://happyeconews.com/progress-at-cop31-despite-no-deal/",
+   "source": "Happy Eco News",
+   "author": "Cyrene Oraya Reyes",
+   "published": "2027-01-01T07:00:00.000Z",
+   "language": "en",
+   "region": "Global",
+   "regionFrom": "source",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "community",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2027-01-01, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2027-01-01"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"Despite\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Antalya\") and what happened (\"Cuts\")"
+    }
+   ],
+   "addedAt": "2027-01-01T08:15:40.374Z",
+   "captions": [
+    "Progress at COP31 Despite No Deal: From Methane Cuts to Cooler Cities",
+    "COP31 in Antalya ended without a final agreement, but progress at COP31 includes over US$480 million for methane, a cooling roadmap, and a pledge on energy-efficient buildings."
+   ]
+  },
   {
    "id": "6cc84fd94c07",
    "slug": "private-landowners-in-south-africas-flower-kingdom-volunteer-their-6cc84f",
@@ -1171,90 +1256,6 @@
    }
   },
   {
-   "id": "d8b283bc2f81",
-   "slug": "drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million-d8b283",
-   "title": "Drones to the rescue: UK dual use projects receive £15.8 million",
-   "excerpt": "New drone capabilities with dual military and civil applications have been supported by the UK’s innovation agency, Innovate UK.",
-   "url": "https://www.ukri.org/news/drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million/",
-   "source": "UK Research and Innovation",
-   "published": "2026-12-30T09:00:50.000Z",
-   "language": "en",
-   "region": "Europe",
-   "regionFrom": "story",
-   "place": "United Kingdom",
-   "country": "United Kingdom",
-   "lat": 54,
-   "lon": -2,
-   "topic": "kindness",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-30, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-30"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "Headline shows something going right: \"rescue\""
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"United Kingdom\") and what happened (\"rescue\")"
-    }
-   ],
-   "addedAt": "2026-12-30T15:06:12.206Z",
-   "captions": [
-    "Drones to the rescue: UK dual use projects receive £15.8 million",
-    "New drone capabilities with dual military and civil applications have been supported by the UK’s innovation agency, Innovate UK."
-   ]
-  },
-  {
    "id": "8e59a2507350",
    "slug": "the-year-people-showed-up-10-stories-of-kindness-from-2026-8e59a2",
    "title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
@@ -1592,6 +1593,90 @@
    "captions": [
     "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
     "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need."
+   ]
+  },
+  {
+   "id": "d8b283bc2f81",
+   "slug": "drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million-d8b283",
+   "title": "Drones to the rescue: UK dual use projects receive £15.8 million",
+   "excerpt": "New drone capabilities with dual military and civil applications have been supported by the UK’s innovation agency, Innovate UK.",
+   "url": "https://www.ukri.org/news/drones-to-the-rescue-uk-dual-use-projects-receive-15-8-million/",
+   "source": "UK Research and Innovation",
+   "published": "2026-12-30T09:00:50.000Z",
+   "language": "en",
+   "region": "Europe",
+   "regionFrom": "story",
+   "place": "United Kingdom",
+   "country": "United Kingdom",
+   "lat": 54,
+   "lon": -2,
+   "topic": "kindness",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-30, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-30"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "Headline shows something going right: \"rescue\""
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"United Kingdom\") and what happened (\"rescue\")"
+    }
+   ],
+   "addedAt": "2026-12-30T15:06:12.206Z",
+   "captions": [
+    "Drones to the rescue: UK dual use projects receive £15.8 million",
+    "New drone capabilities with dual military and civil applications have been supported by the UK’s innovation agency, Innovate UK."
    ]
   },
   {

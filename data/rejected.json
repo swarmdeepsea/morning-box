@@ -1,6 +1,236 @@
 {
- "generatedAt": "2027-01-01T00:32:05.761Z",
+ "generatedAt": "2027-01-01T08:15:45.470Z",
  "rejected": [
+  {
+   "id": "e857bf012056",
+   "title": "Elusive bird Hodgson’s frogmouth recorded after 75 years",
+   "url": "https://india.mongabay.com/2027/01/elusive-bird-hodgsons-frogmouth-recorded-after-75-years/",
+   "source": "Mongabay India",
+   "published": "2027-01-01T10:00:10.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "b8e4e717df3a",
+   "title": "Women in North Macedonia demand justice as femicides expose institutional failures",
+   "url": "https://globalvoices.org/2027/01/01/women-in-north-macedonia-demand-justice-as-femicides-expose-institutional-failures/",
+   "source": "Global Voices",
+   "published": "2027-01-01T08:04:41.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"expose\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0ff33e9aef8f",
+   "title": "Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan Perera",
+   "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera/",
+   "source": "Mongabay",
+   "published": "2027-01-01T08:02:59.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Why\""
+    }
+   ]
+  },
+  {
+   "id": "35b6459d097e",
+   "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
+   "url": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+   "source": "Mongabay",
+   "published": "2027-01-01T08:00:59.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "d43c044536dd",
+   "title": "What Does It Take to Protect Nature? 5 Conservationists Share Their Message for Gen Alpha",
+   "url": "https://thebetterindia.com/conservation/nature/indian-conservationists-lessons-gen-alpha-2027-12970907",
+   "source": "The Better India",
+   "published": "2027-01-01T08:00:37.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"What\""
+    }
+   ]
+  },
+  {
+   "id": "ed0ac83dda0c",
+   "title": "Why Teens Are Becoming Doulas",
+   "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+   "source": "Reasons to be Cheerful",
+   "published": "2027-01-01T08:00:33.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Why\""
+    }
+   ]
+  },
+  {
+   "id": "a2a51d2cc449",
+   "title": "Good News in History, January 1",
+   "url": "https://www.goodnewsnetwork.org/events070101/",
+   "source": "Good News Network",
+   "published": "2027-01-01T08:00:00.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"Good News in History\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "89ecb04cc1ec",
+   "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+   "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+   "source": "Mongabay",
+   "published": "2027-01-01T07:50:59.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"5 wildlife sightings that\""
+    }
+   ]
+  },
+  {
+   "id": "9132f4933a9e",
+   "title": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+   "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
+   "source": "Mongabay",
+   "published": "2027-01-01T06:41:31.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"threatened\""
+    }
+   ]
+  },
+  {
+   "id": "1ba9cffd5083",
+   "title": "As 2027 Begins, Revisit 5 Historic Events in India That Took Place on 1 January Across 200+ Years",
+   "url": "https://thebetterindia.com/culture/1-january-indian-history-events-12943936",
+   "source": "The Better India",
+   "published": "2027-01-01T06:00:37.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"5 Historic Events in India That\""
+    }
+   ]
+  },
+  {
+   "id": "440816cd405c",
+   "title": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+   "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+   "source": "Mongabay",
+   "published": "2027-01-01T05:28:17.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "900b2df273d3",
+   "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+   "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+   "source": "Mongabay",
+   "published": "2027-01-01T03:03:51.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0392b0d1b07b",
+   "title": "Why Does India Celebrate New Year on 1 January When It Has Its Own Traditional Calendars?",
+   "url": "https://thebetterindia.com/culture/why-india-celebrates-january-1-new-year-history-gregorian-calendar-12943329",
+   "source": "The Better India",
+   "published": "2027-01-01T02:30:37.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Why\""
+    }
+   ]
+  },
+  {
+   "id": "d5d6dec41021",
+   "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+   "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+   "source": "Mongabay",
+   "published": "2027-01-01T01:56:32.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "77ec0fb9b029",
+   "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+   "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+   "source": "Mongabay",
+   "published": "2027-01-01T01:37:52.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
   {
    "id": "6a58b70b553c",
    "title": "Mongabay’s most-read Australia stories of 2026",
@@ -24,6 +254,20 @@
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0f7e8b6518d6",
+   "title": "Feeling Stuck? How to Change Your Life When You’re at a Standstill",
+   "url": "https://nicenews.com/humanity/how-change-your-life-when-feeling-stuck/",
+   "source": "Nice News",
+   "published": "2027-01-01T00:00:00.000Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Advice, not a specific event: \"How to Change Your Life When You\""
     }
    ]
   },
@@ -7423,8 +7667,12 @@
    "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
    "source": "Reasons to be Cheerful",
    "published": "2026-12-18T08:00:27.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T08:15:40.374Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
