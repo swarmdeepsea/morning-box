@@ -1,6 +1,102 @@
 {
- "generatedAt": "2027-01-01T08:15:45.470Z",
+ "generatedAt": "2027-01-01T16:44:56.375Z",
  "rejected": [
+  {
+   "id": "69898c893a87",
+   "title": "Feriados de 2027: teremos até 6 feriadões para viajar, passear e descansar; planeje suas folgas",
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/feriados-2027-feriadoes-planejar-viagens-descanso",
+   "source": "Só Notícia Boa",
+   "published": "2027-01-01T13:23:30.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "5e3d326f9ab8",
+   "title": "Cesta básica terá imposto zero em 2027; veja os alimentos beneficiados e quando começa",
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/cesta-basica-sem-impostos-2027-alimentos",
+   "source": "Só Notícia Boa",
+   "published": "2027-01-01T12:55:13.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"imposto\""
+    }
+   ]
+  },
+  {
+   "id": "49506778b1e1",
+   "title": "Novo salário mínimo de R$ 1.743 vale a partir de hoje, inclusive para aposentados",
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/novo-salario-minimo-2027-hoje-valor-reajuste-aposentados",
+   "source": "Só Notícia Boa",
+   "published": "2027-01-01T12:32:26.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "01b598b957ef",
+   "title": "Mega da Virada: 7 apostas ganham R$ 905 milhões; veja as cidades e os bolões",
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/mega-da-virada-ganhadores-cidades-boloes-2027",
+   "source": "Só Notícia Boa",
+   "published": "2027-01-01T12:00:40.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"Mega da Virada\""
+    }
+   ]
+  },
+  {
+   "id": "5fdf7f0d9635",
+   "title": "Réveillon 2027: veja o ranking das 6 cidades que receberam mais público na virada",
+   "url": "https://www.sonoticiaboa.com.br/2027/01/01/reveillon-2027-ranking-cidades-maior-publico",
+   "source": "Só Notícia Boa",
+   "published": "2027-01-01T11:32:26.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "41a73c5f6e7e",
+   "title": "Would You Go Birdwatching With Former Hunters? 27 Meaningful Travel Ideas in India for 2027",
+   "url": "https://thebetterindia.com/sustainability/sustainable-tourism-destinations-india-2027-12970873",
+   "source": "The Better India",
+   "published": "2027-01-01T10:00:37.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"You\""
+    }
+   ]
+  },
   {
    "id": "e857bf012056",
    "title": "Elusive bird Hodgson’s frogmouth recorded after 75 years",
@@ -12,6 +108,24 @@
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    }
+   ]
+  },
+  {
+   "id": "e89a928b0654",
+   "title": "Why the Philippines Should Declare a National Climate Emergency in 2027",
+   "url": "https://happyeconews.com/why-the-philippines-should-declare-a-national-climate-emergency-in-2027/",
+   "source": "Happy Eco News",
+   "published": "2027-01-01T09:00:00.000Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "Headline is about a problem, with nothing solved: \"Should\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Explainer or question, not a specific event: \"Why\""
     }
    ]
   },
@@ -7179,8 +7293,12 @@
    "url": "https://www.afro.who.int/countries/uganda/news/uganda-advances-tobacco-control-through-sustainable-farming-livelihoods-masindi",
    "source": "WHO Africa",
    "published": "2026-12-18T16:22:24.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
@@ -7211,8 +7329,12 @@
    "url": "https://india.mongabay.com/2026/12/sulphate-pollution-from-coal-plants-can-travel-hundreds-of-kilometres-study-finds/",
    "source": "Mongabay India",
    "published": "2026-12-18T14:40:16.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"pollution\""
@@ -7351,8 +7473,12 @@
    "url": "https://www.cam.ac.uk/research/news/evidence-stacks-up-researchers-detail-some-of-the-universes-first-stars",
    "source": "University of Cambridge",
    "published": "2026-12-18T13:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Headline does not say what somebody did"
@@ -7365,8 +7491,12 @@
    "url": "https://india.mongabay.com/2026/12/improved-weather-monitoring-could-help-mitigate-cloudburst-damage/",
    "source": "Mongabay India",
    "published": "2026-12-18T12:49:48.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "concrete",
      "reason": "Speculation, not a specific event: \"Improved weather monitoring could help\""
@@ -7561,8 +7691,12 @@
    "url": "https://nigeriahealthwatch.com/articles/thought-leadership/what-health-diplomacy-means-for-the-survival-of-a-mother-and-her-baby/",
    "source": "Nigeria Health Watch",
    "published": "2026-12-18T09:44:59.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T16:44:42.854Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-18, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
