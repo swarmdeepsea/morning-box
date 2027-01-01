@@ -1,6 +1,64 @@
 {
- "generatedAt": "2026-12-31T18:43:28.810Z",
+ "generatedAt": "2027-01-01T00:32:05.761Z",
  "rejected": [
+  {
+   "id": "6a58b70b553c",
+   "title": "Mongabay’s most-read Australia stories of 2026",
+   "url": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026/",
+   "source": "Mongabay",
+   "published": "2027-01-01T00:30:06.000Z",
+   "rejectedAt": "2027-01-01T00:32:00.964Z",
+   "reasons": [
+    {
+     "rule": "no-advert",
+     "reason": "The outlet is writing about itself"
+    },
+    {
+     "rule": "no-roundup",
+     "reason": "Roundup or regular column: \"most-read\""
+    },
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "2e3904b065db",
+   "title": "Os brasileiros premiados, em 2026, pelo trabalho pela causa ambiental e proteção dos animais",
+   "url": "https://conexaoplaneta.com.br/blog/os-brasileiros-premiados-em-2026-pelo-trabalho-pela-causa-ambiental-e-protecao-dos-animais/",
+   "source": "Conexão Planeta",
+   "published": "2026-12-31T22:22:11.000Z",
+   "rejectedAt": "2027-01-01T00:32:00.964Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "9ad87fea5146",
+   "title": "Preserving the past, shaping the future: Narendra Raj Prasai’s journey through Nepali literature",
+   "url": "https://globalvoices.org/2026/12/31/preserving-the-past-shaping-the-future-narendra-raj-prasais-journey-through-nepali-literature/",
+   "source": "Global Voices",
+   "published": "2026-12-31T20:36:11.000Z",
+   "rejectedAt": "2027-01-01T00:32:00.964Z",
+   "reasons": [
+    {
+     "rule": "good-outcome",
+     "reason": "This source also carries ordinary news, and the headline shows no clear good outcome"
+    },
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
   {
    "id": "d8e53d9c9c0b",
    "title": "10 videos para entender qué pasó con el medioambiente en Latinoamérica en 2026: El Niño, tiburones, megaproyectos y más",
@@ -7529,8 +7587,12 @@
    "url": "https://nicenews.com/environment/northern-lights-photographer-2026-winners/",
    "source": "Nice News",
    "published": "2026-12-17T23:00:00.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-01T00:32:00.964Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-17, more than 14 days before it was checked"
+    },
     {
      "rule": "no-roundup",
      "reason": "Roundup or regular column: \"Pictures of\""
