@@ -1,6 +1,48 @@
 {
- "generatedAt": "2027-01-01T22:44:35.538Z",
+ "generatedAt": "2027-01-02T03:28:31.923Z",
  "rejected": [
+  {
+   "id": "00166202cbde",
+   "title": "‘She Doesn’t Need a Fuller Shelf. She Needs Me To Shut the Laptop’: 4 Parents on What They’ll Do Differently in 2027",
+   "url": "https://thebetterindia.com/parenting/parenting-lessons-resolutions-2027-new-year-12970738",
+   "source": "The Better India",
+   "published": "2027-01-02T02:30:37.000Z",
+   "rejectedAt": "2027-01-02T03:28:28.328Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Headline does not say what somebody did"
+    }
+   ]
+  },
+  {
+   "id": "0d9319a45dd7",
+   "title": "From the “Eclipse of the Century” to New Girl Scout Cookies, 9 Things to Look Forward to in 2027",
+   "url": "https://nicenews.com/culture/things-to-look-forward-to-2027/",
+   "source": "Nice News",
+   "published": "2027-01-01T23:30:00.000Z",
+   "rejectedAt": "2027-01-02T03:28:28.328Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Listicle: \"9 Things to\""
+    }
+   ]
+  },
+  {
+   "id": "efa1518de256",
+   "title": "New 2027 Postage Stamps Include “Colorful Blooms” and “Mythical Creatures”: See the Lineup",
+   "url": "https://nicenews.com/culture/new-postage-stamps-coming-out-2027/",
+   "source": "Nice News",
+   "published": "2027-01-01T23:00:00.000Z",
+   "rejectedAt": "2027-01-02T03:28:28.328Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Service notice or celebrity item, not a specific event: \"Lineup\""
+    }
+   ]
+  },
   {
    "id": "b9aba10a9f04",
    "title": "South African journalist Paula Slier discusses gender-based harassment and online abuse",
