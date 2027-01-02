@@ -1,6 +1,38 @@
 {
- "generatedAt": "2027-01-02T03:28:31.923Z",
+ "generatedAt": "2027-01-02T11:27:56.728Z",
  "rejected": [
+  {
+   "id": "0ccfe754b4fe",
+   "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+   "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-1-2-2027/",
+   "source": "Good News Network",
+   "published": "2027-01-02T11:00:02.000Z",
+   "rejectedAt": "2027-01-02T11:27:43.072Z",
+   "reasons": [
+    {
+     "rule": "no-roundup",
+     "reason": "Horoscope: \"Horoscope\""
+    },
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"Your\""
+    }
+   ]
+  },
+  {
+   "id": "392fee844685",
+   "title": "Bengal Has Its Own ‘Little Europe’: 4 Riverside Towns Near Kolkata for Your January Long Weekends",
+   "url": "https://thebetterindia.com/travel/little-europe-west-bengal-heritage-towns-near-kolkata-january-long-weekend-12971396",
+   "source": "The Better India",
+   "published": "2027-01-02T10:18:47.000Z",
+   "rejectedAt": "2027-01-02T11:27:43.072Z",
+   "reasons": [
+    {
+     "rule": "concrete",
+     "reason": "Talks to the reader, not a specific event: \"Your\""
+    }
+   ]
+  },
   {
    "id": "00166202cbde",
    "title": "‘She Doesn’t Need a Fuller Shelf. She Needs Me To Shut the Laptop’: 4 Parents on What They’ll Do Differently in 2027",
@@ -6953,8 +6985,12 @@
    "url": "https://www.asianscientist.com/2026/12/environment/the-junk-food-effect-why-urban-waters-may-be-bad-for-fish/",
    "source": "Asian Scientist",
    "published": "2026-12-19T11:15:40.000Z",
-   "rejectedAt": "2026-12-22T14:31:45.898Z",
+   "rejectedAt": "2027-01-02T11:27:43.072Z",
    "reasons": [
+    {
+     "rule": "fresh",
+     "reason": "Published 2026-12-19, more than 14 days before it was checked"
+    },
     {
      "rule": "good-outcome",
      "reason": "Headline is about a problem, with nothing solved: \"Junk-Food Effect\""

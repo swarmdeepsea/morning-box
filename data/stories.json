@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:28:31.923Z",
+ "generatedAt": "2027-01-02T11:27:56.728Z",
  "feeds": [
   {
    "name": "Good News Network",
@@ -71,7 +71,7 @@
    "ok": true,
    "items": 50,
    "error": null,
-   "inBox": 42
+   "inBox": 43
   },
   {
    "name": "Village Square",
@@ -92,9 +92,9 @@
   {
    "name": "Asian Scientist",
    "url": "https://www.asianscientist.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 30,
+   "error": null,
    "inBox": 2
   },
   {
@@ -108,9 +108,9 @@
   {
    "name": "Nigeria Health Watch",
    "url": "https://nigeriahealthwatch.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 4
   },
   {
@@ -156,9 +156,9 @@
   {
    "name": "Global Voices",
    "url": "https://globalvoices.org/feed/",
-   "ok": true,
-   "items": 15,
-   "error": null,
+   "ok": false,
+   "items": 0,
+   "error": "Timed out after 10 s",
    "inBox": 2
   },
   {
@@ -188,9 +188,9 @@
   {
    "name": "Farmers Review Africa",
    "url": "https://farmersreviewafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "ETIMEDOUT",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 3
   },
   {
@@ -204,9 +204,9 @@
   {
    "name": "Space in Africa",
    "url": "https://spaceinafrica.com/feed/",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP 415",
+   "ok": true,
+   "items": 10,
+   "error": null,
    "inBox": 1
   },
   {
@@ -219,6 +219,91 @@
   }
  ],
  "stories": [
+  {
+   "id": "7d8e772f7fba",
+   "slug": "more-vitamin-c-than-oranges-4-reasons-to-eat-guavas-how-to-grow-them-7d8e77",
+   "title": "More Vitamin C Than Oranges: 4 Reasons to Eat Guavas & How to Grow Them at Home",
+   "excerpt": "Walk through any market in December, and you will spot guavas stacked in crates, green and gold, their sweet smell reaching you before you reach the stall.",
+   "url": "https://thebetterindia.com/gardening/guava-benefits-winter-how-to-grow-at-home-12940618",
+   "source": "The Better India",
+   "author": "Raajwrita Dutta",
+   "published": "2027-01-02T05:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": null,
+   "country": null,
+   "lat": null,
+   "lon": null,
+   "topic": "health",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2027-01-02, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2027-01-02"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Indian\") and what happened (\"Grow\")"
+    }
+   ],
+   "addedAt": "2027-01-02T11:27:43.072Z",
+   "captions": [
+    "More Vitamin C Than Oranges: 4 Reasons to Eat Guavas & How to Grow Them at Home",
+    "Walk through any market in December, and you will spot guavas stacked in crates, green and gold, their sweet smell reaching you before you reach the stall."
+   ]
+  },
   {
    "id": "aed6647410f3",
    "slug": "these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-aed664",
@@ -982,91 +1067,6 @@
    ]
   },
   {
-   "id": "55dfcce3df7a",
-   "slug": "how-a-kutch-artisan-turned-traditional-soof-embroidery-into-a-rs-12-55dfcc",
-   "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
-   "excerpt": "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar’s education came to an abrupt end after Class 7.",
-   "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
-   "source": "The Better India",
-   "author": "Partho Burman",
-   "published": "2026-12-31T02:30:37.000Z",
-   "language": "en",
-   "region": "Asia",
-   "regionFrom": "story",
-   "place": "Gujarat",
-   "country": "India",
-   "lat": 22.26,
-   "lon": 71.19,
-   "topic": "culture",
-   "checks": [
-    {
-     "rule": "fresh",
-     "label": "Recent",
-     "pass": true,
-     "reason": "Published 2026-12-31, within 14 days of being picked"
-    },
-    {
-     "rule": "source-link",
-     "label": "Source page opens",
-     "pass": true,
-     "reason": "Source page opened (HTTP 200) on 2026-12-31"
-    },
-    {
-     "rule": "not-duplicate",
-     "label": "Not a repeat",
-     "pass": true,
-     "reason": "No other story has the same link or headline"
-    },
-    {
-     "rule": "no-bait",
-     "label": "No bait",
-     "pass": true,
-     "reason": "Headline is free of bait wording and shouting"
-    },
-    {
-     "rule": "no-advert",
-     "label": "Not an advert or appeal",
-     "pass": true,
-     "reason": "Not an advert, sponsored post or appeal"
-    },
-    {
-     "rule": "no-promo",
-     "label": "Not a promotion",
-     "pass": true,
-     "reason": "Not a press release, a product pitch or a business profile"
-    },
-    {
-     "rule": "no-roundup",
-     "label": "One story, not a list",
-     "pass": true,
-     "reason": "A single story, not a list, podcast or newsletter"
-    },
-    {
-     "rule": "no-harm",
-     "label": "Not about harm",
-     "pass": true,
-     "reason": "Not mainly about death, war, crime or abuse"
-    },
-    {
-     "rule": "good-outcome",
-     "label": "Something went right",
-     "pass": true,
-     "reason": "From a dedicated good-news source, and the headline is not about a problem"
-    },
-    {
-     "rule": "concrete",
-     "label": "A real event",
-     "pass": true,
-     "reason": "Names who or where (\"Gujarat\") and what happened (\"Turned\")"
-    }
-   ],
-   "addedAt": "2026-12-31T02:39:58.875Z",
-   "captions": [
-    "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
-    "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar’s education came to an abrupt end after Class 7."
-   ]
-  },
-  {
    "id": "d266043f4ef9",
    "slug": "from-past-due-to-forgiven-inside-north-carolinas-massive-medical-debt-d26604",
    "title": "From past-due to forgiven: inside North Carolina’s massive medical debt reset",
@@ -1657,6 +1657,91 @@
    "captions": [
     "The Year People Showed Up: 10 Stories of Kindness From 2026",
     "In 2026, people showed up for others in a packed convention center, on a snowy highway and outside prison gates."
+   ]
+  },
+  {
+   "id": "55dfcce3df7a",
+   "slug": "how-a-kutch-artisan-turned-traditional-soof-embroidery-into-a-rs-12-55dfcc",
+   "title": "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+   "excerpt": "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar’s education came to an abrupt end after Class 7.",
+   "url": "https://thebetterindia.com/culture/kutch-soof-embroidery-laxmi-puwar-women-artisan-business-12965025",
+   "source": "The Better India",
+   "author": "Partho Burman",
+   "published": "2026-12-31T02:30:37.000Z",
+   "language": "en",
+   "region": "Asia",
+   "regionFrom": "story",
+   "place": "Gujarat",
+   "country": "India",
+   "lat": 22.26,
+   "lon": 71.19,
+   "topic": "culture",
+   "checks": [
+    {
+     "rule": "fresh",
+     "label": "Recent",
+     "pass": true,
+     "reason": "Published 2026-12-31, within 14 days of being picked"
+    },
+    {
+     "rule": "source-link",
+     "label": "Source page opens",
+     "pass": true,
+     "reason": "Source page opened (HTTP 200) on 2026-12-31"
+    },
+    {
+     "rule": "not-duplicate",
+     "label": "Not a repeat",
+     "pass": true,
+     "reason": "No other story has the same link or headline"
+    },
+    {
+     "rule": "no-bait",
+     "label": "No bait",
+     "pass": true,
+     "reason": "Headline is free of bait wording and shouting"
+    },
+    {
+     "rule": "no-advert",
+     "label": "Not an advert or appeal",
+     "pass": true,
+     "reason": "Not an advert, sponsored post or appeal"
+    },
+    {
+     "rule": "no-promo",
+     "label": "Not a promotion",
+     "pass": true,
+     "reason": "Not a press release, a product pitch or a business profile"
+    },
+    {
+     "rule": "no-roundup",
+     "label": "One story, not a list",
+     "pass": true,
+     "reason": "A single story, not a list, podcast or newsletter"
+    },
+    {
+     "rule": "no-harm",
+     "label": "Not about harm",
+     "pass": true,
+     "reason": "Not mainly about death, war, crime or abuse"
+    },
+    {
+     "rule": "good-outcome",
+     "label": "Something went right",
+     "pass": true,
+     "reason": "From a dedicated good-news source, and the headline is not about a problem"
+    },
+    {
+     "rule": "concrete",
+     "label": "A real event",
+     "pass": true,
+     "reason": "Names who or where (\"Gujarat\") and what happened (\"Turned\")"
+    }
+   ],
+   "addedAt": "2026-12-31T02:39:58.875Z",
+   "captions": [
+    "How a Kutch Artisan Turned Traditional Soof Embroidery Into a Rs 12 Lakh Business",
+    "When the devastating 2001 Bhuj earthquake destroyed her village school, Laxmi Puwar’s education came to an abrupt end after Class 7."
    ]
   },
   {
